@@ -1,3 +1,5 @@
+/* Hallmark · v2 · Transformational · job: request service · signature: real engine photograph as full-height right panel · preserve: routes, proof, notices, forms */
+/* Hallmark · pre-emit critique: P5 H4 E3 S5 R4 V5 · weakest: execution; retain original source assets and narrow all layout changes to homepage */
 /* Tokens and type */
 @font-face {
   font-family: Archivo;
@@ -26,6 +28,10 @@
   --gutter: clamp(16px,4vw,48px);
   --section: clamp(64px,9vw,112px);
   --radius: 12px;
+  --home-paper: #e9e8e1;
+  --home-ink: #102a3a;
+  --home-accent: #a93f16;
+  --home-line: #a7b3b6;
 }
 /* Base */
 * { box-sizing: border-box; }
@@ -333,4 +339,57 @@ textarea { min-height: 100px; }
 .notice-hub .table-wrap { overflow-x: auto; }
 @media(min-width:900px) {
  .update-card:has(figure) { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 28px; }
+}
+/* Hallmark homepage: hangar dossier. Signature: the real engine, edge to edge against an ink-dark editorial masthead. */
+html,body { overflow-x: clip; }
+.home .site-header { background: var(--night); }
+.home main { margin-top: 0; }
+.home .flight-hero { display: grid; grid-template-columns: minmax(0,49fr) minmax(0,51fr); align-items: stretch; min-height: 660px; background: var(--night); color: var(--white); position: relative; isolation: isolate; }
+.home .flight-hero .backdrop { position: relative; grid-column: 2; grid-row: 1; z-index: 0; width: 100%; height: 100%; min-height: 660px; overflow: hidden; }
+.home .flight-hero .backdrop img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 58% center; filter: contrast(1.06) brightness(1.25) saturate(.98); }
+.home .flight-hero::after { display: none; }
+.home .hero-copy { grid-column: 1; grid-row: 1; width: 100%; max-width: none; margin: 0; padding: 48px clamp(36px,6vw,108px) 60px max(36px,calc((100vw - 1320px)/2)); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; position: relative; z-index: 1; }
+.home .hero-copy::before { content: ''; width: 84px; height: 7px; background: var(--home-accent); margin-bottom: 34px; }
+.home .flight-hero h1 { max-width: 15ch; font-size: clamp(3.1rem,4.7vw,5.35rem); line-height: 1.02; letter-spacing: -.045em; color: var(--white); overflow-wrap: break-word; min-width: 0; margin: 0; }
+.home .hero-copy .lead { max-width: 42ch; color: var(--white); line-height: 1.55; font-size: 1.08rem; margin-block: 24px 28px; }
+.home .flight-hero .button { color: var(--white); background: var(--home-accent); border-color: var(--home-accent); }
+.home .flight-hero .button.secondary { color: var(--white); background: transparent; border-color: var(--white); }
+.home .home-location { color: var(--white); border-top: 1px solid var(--home-line); padding-top: 16px; margin-top: 32px; font-size: .9rem; }
+.home .trust { background: var(--home-accent); color: var(--white); }
+.home .trust ul { grid-template-columns: repeat(5,minmax(0,1fr)); }
+.home .trust li { border-color: var(--home-line); }
+.home .trust a { color: var(--white); }
+.home .section { padding-block: clamp(76px,9vw,118px); }
+.home .intro h2 { font-size: clamp(2.6rem,5vw,5rem); line-height: 1.06; letter-spacing: -.04em; max-width: 14ch; }
+.home .tiles { grid-template-columns: repeat(12,minmax(0,1fr)); gap: 14px; }
+.home .tile { border-radius: 0; overflow: hidden; }
+.home .tile figure { border-radius: 0; overflow: hidden; }
+.home .tile img { aspect-ratio: 1.7; object-fit: cover; }
+.home .system-band { background: var(--night); color: var(--white); }
+.home .system-band h2 { color: var(--white); font-size: clamp(2.5rem,4.5vw,4.8rem); line-height: 1.05; letter-spacing: -.04em; }
+.home .system-band p { color: var(--white); }
+.home :is(a,button,input,textarea,select,summary):focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+@media(max-width:1020px) {
+  .home .flight-hero { min-height: auto; }
+  .home .flight-hero .backdrop { min-height: 540px; }
+  .home .hero-copy { padding: 44px 30px; }
+  .home .flight-hero h1 { font-size: clamp(2.65rem,5.2vw,4.5rem); }
+  .home .trust ul { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media(max-width:759px) {
+  .home .flight-hero { display: flex; flex-direction: column; }
+  .home .flight-hero .backdrop { min-height: 180px; height: 180px; flex: none; }
+  .home .hero-copy { padding: 28px var(--gutter) 38px; }
+  .home .hero-copy::before { margin-bottom: 18px; }
+  .home .hero-copy .lead { margin-block: 16px 20px; font-size: 1rem; }
+  .home .flight-hero h1 { font-size: clamp(2.3rem,9vw,3.2rem); }
+  .home .trust ul { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .home .tiles { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:390px) {
+  .home .flight-hero h1 { font-size: 2.3rem; }
+  .home .hero-copy .actions { align-items: stretch; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .home .tile img,.home .tile:hover img { transition: none; transform: none; }
 }
