@@ -51,7 +51,7 @@ def hero(p, key, images, actions):
 
 def home(p,site,img,actions,cases,notices):
     begin,end=p['heading'].split(', ',1)
-    first=f'<div class="container hero-copy"><p class="eyebrow">KAKH · Gastonia, North Carolina</p><h1>{E(begin)}, <em>{E(end)}</em></h1><p class="lead">{E(p["intro"])}</p><div class="actions"><a class="button" href="/support-request">Request Service</a><a class="button secondary" href="tel:{site["phone"]}">Call {site["display_phone"]}</a></div></div>'
+    first=f'<div class="container hero-copy"><h1>{E(begin)}, {E(end)}</h1><p class="lead">{E(p["intro"])}</p><div class="actions"><a class="button" href="/support-request">Request Service</a><a class="button secondary" href="tel:{site["phone"]}">Call {site["display_phone"]}</a></div><p class="home-location">By appointment at KAKH, Gastonia, North Carolina</p></div>'
     result=f'<section class="flight-hero">{img.home_picture(p["hero_id"])}{first}</section>'
     trust = []
     for item in p['trust']:

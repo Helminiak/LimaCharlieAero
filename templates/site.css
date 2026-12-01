@@ -1,3 +1,5 @@
+/* Hallmark · v2 · Evolutionary · job: request service · signature: authentic engine photograph · preserve: site routes, copy, proof, forms */
+/* Hallmark · pre-emit critique: P4 H4 E3 S5 R4 V4 · weakest: execution; limit redesign to homepage and keep established build pipeline */
 /* Tokens and type */
 @font-face {
   font-family: Archivo;
@@ -26,6 +28,9 @@
   --gutter: clamp(16px,4vw,48px);
   --section: clamp(64px,9vw,112px);
   --radius: 12px;
+  --home-glass: rgba(3,11,20,.82);
+  --home-rule: #53677a;
+  --home-muted: #dce7ee;
 }
 /* Base */
 * { box-sizing: border-box; }
@@ -333,4 +338,32 @@ textarea { min-height: 100px; }
 .notice-hub .table-wrap { overflow-x: auto; }
 @media(min-width:900px) {
  .update-card:has(figure) { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 28px; }
+}
+/* Hallmark homepage: evolutionary. Existing interior-page rules above are untouched. */
+html, body { overflow-x: clip; }
+.home .flight-hero { min-height: min(78svh,720px); align-items: center; }
+.home .flight-hero::after { background: linear-gradient(90deg,var(--home-glass),var(--home-glass) 32%,transparent 100%); }
+.home .hero-copy { padding-block: clamp(70px,9vw,125px); }
+.home .flight-hero h1 { max-width: 15ch; overflow-wrap: break-word; min-width: 0; font-size: clamp(2.65rem,5vw,4.6rem); line-height: 1.05; }
+.home .hero-copy .lead { max-width: 41ch; color: var(--home-muted); line-height: 1.5; }
+.home .home-location { margin-top: 28px; padding-top: 15px; border-top: 1px solid var(--home-rule); color: var(--home-muted); font-size: .9rem; }
+.home .trust ul { grid-template-columns: repeat(5,minmax(0,1fr)); gap: 20px; }
+.home .trust li { border-left: 1px solid var(--home-rule); padding-left: 12px; }
+.home .trust li:first-child { border: 0; padding-left: 0; }
+.home .intro { align-items: start; }
+.home .section { padding-block: clamp(76px,9vw,118px); }
+.home :is(a,button,input,textarea,select,summary):focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+@media(max-width:1020px) {
+  .home .trust ul { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media(max-width:759px) {
+  .home .flight-hero { min-height: auto; }
+  .home .flight-hero::after { background: var(--home-glass); }
+  .home .hero-copy { padding-block: 58px; }
+  .home .trust ul { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .home .trust li:first-child { border-left: 1px solid var(--home-rule); padding-left: 12px; }
+}
+@media(max-width:400px) {
+  .home .flight-hero h1 { font-size: 2.5rem; }
+  .home .hero-copy .actions { align-items: stretch; }
 }
