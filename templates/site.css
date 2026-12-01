@@ -1,3 +1,5 @@
+/* Hallmark · v2 · Transformational · job: request service · signature: real engine photograph as full-height right panel · preserve: routes, proof, notices, forms */
+/* Hallmark · pre-emit critique: P5 H4 E3 S5 R4 V5 · weakest: execution; retain original source assets and narrow all layout changes to homepage */
 /* Tokens and type */
 @font-face {
   font-family: Archivo;
@@ -26,6 +28,10 @@
   --gutter: clamp(16px,4vw,48px);
   --section: clamp(64px,9vw,112px);
   --radius: 12px;
+  --home-paper: #e9e8e1;
+  --home-ink: #102a3a;
+  --home-accent: #a93f16;
+  --home-line: #a7b3b6;
 }
 /* Base */
 * { box-sizing: border-box; }
@@ -333,4 +339,42 @@ textarea { min-height: 100px; }
 .notice-hub .table-wrap { overflow-x: auto; }
 @media(min-width:900px) {
  .update-card:has(figure) { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 28px; }
+}
+/* Hallmark homepage: transformational. An engine photograph, not a synthetic aviation motif. */
+html,body { overflow-x: clip; }
+.home .site-header { background: var(--night); }
+.home main { margin-top: 0; }
+.home .flight-hero { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: stretch; min-height: min(74svh,690px); background: var(--home-paper); color: var(--home-ink); }
+.home .flight-hero .backdrop { position: relative; grid-column: 2; grid-row: 1; z-index: 0; min-height: 550px; width: 100%; height: 100%; }
+.home .flight-hero .backdrop img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% center; }
+.home .flight-hero::after { display: none; }
+.home .hero-copy { grid-column: 1; grid-row: 1; width: 100%; max-width: none; margin: 0; padding: clamp(54px,6vw,110px) clamp(28px,5vw,110px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.home .flight-hero h1 { max-width: 15ch; font-size: clamp(2.8rem,4.1vw,4.5rem); line-height: 1.07; overflow-wrap: break-word; min-width: 0; }
+.home .hero-copy .lead { max-width: 42ch; color: var(--home-ink); line-height: 1.5; }
+.home .flight-hero .button { color: var(--white); background: var(--home-accent); }
+.home .flight-hero .button.secondary { color: var(--home-ink); background: transparent; border-color: var(--home-ink); }
+.home .home-location { color: var(--home-ink); border-top: 1px solid var(--home-line); padding-top: 15px; margin-top: 28px; font-size: .9rem; }
+.home .trust { background: var(--home-ink); }
+.home .trust ul { grid-template-columns: repeat(5,minmax(0,1fr)); }
+.home .section { padding-block: clamp(76px,9vw,118px); }
+.home .tiles { grid-template-columns: repeat(12,minmax(0,1fr)); }
+.home :is(a,button,input,textarea,select,summary):focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+@media(max-width:1020px) {
+  .home .flight-hero { min-height: auto; }
+  .home .flight-hero .backdrop { min-height: 470px; }
+  .home .hero-copy { padding: 48px 28px; }
+  .home .flight-hero h1 { font-size: clamp(2.5rem,5vw,4rem); }
+  .home .trust ul { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media(max-width:759px) {
+  .home .flight-hero { display: flex; flex-direction: column-reverse; }
+  .home .flight-hero .backdrop { min-height: 220px; height: 220px; flex: none; }
+  .home .hero-copy { padding: 38px var(--gutter) 44px; }
+  .home .flight-hero h1 { font-size: clamp(2.45rem,10vw,4rem); }
+  .home .trust ul { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .home .tiles { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:390px) {
+  .home .flight-hero h1 { font-size: 2.35rem; }
+  .home .hero-copy .actions { align-items: stretch; }
 }
