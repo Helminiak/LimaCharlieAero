@@ -3,7 +3,7 @@
 > **DRAFT ONLY — not deployed.** No production release, merge, DNS, deployment, external contact, or live form submission has occurred or is authorized by this packet. A future release requires independent exact-SHA sign-off and separate explicit owner permission.
 
 - **Branch:** `feat/eprops-national-market-draft` · **Baseline SHA:** `1a8576973d4ad5d1a7e15990461771025f6a9d58` · **Draft candidate:** see `docs/eprops-national-market/review/capture-manifest.json` and the draft commit on this branch (2026-12-18 ET)
-- **Campaign:** LCA-EPR-01 · Design brief: `docs/eprops-national-market/DESIGN-BRIEF.md` (owner-directed draft, not release authority)
+- **Campaign:** E-PROPS national market campaign · Design brief: `docs/eprops-national-market/DESIGN-BRIEF.md` (owner-directed draft, not release authority)
 
 ## 1. Purpose and scope
 
@@ -74,7 +74,7 @@ The three E-PROPS product-image proofs were **trimmed from the hub gallery** and
 
 ## 9. Test commands and actual results
 
-Commands run from `/home/joe/repos/LimaCharlieAero` with PATH including `lca-venv/bin` and `/home/joe/.local/tessroot/usr/bin`. Full outputs: `docs/eprops-national-market/review/TEST-EVIDENCE.md` (actual exits only; nothing unrun is reported as PASS).
+Commands run from the repository root with the project Python virtual environment and the local tesseract 5.5.0 toolchain on PATH. Full outputs: `docs/eprops-national-market/review/TEST-EVIDENCE.md` (actual exits only; nothing unrun is reported as PASS).
 
 | Command | Exit | Result |
 |---|---|---|
@@ -83,7 +83,7 @@ Commands run from `/home/joe/repos/LimaCharlieAero` with PATH including `lca-ven
 | `npm run verify:browser` | 0 | PASS — Chromium 153.0.8010.12 PASS; Firefox/WebKit BLOCKED (not installed); 145 route checks, 276 layout checks, 46 axe pages, 24 form checks, 0 failures |
 | `npm run verify:auxiliary` | 0 | PASS — local-mock event/topic capture, phone validation, enhancement fallback, legacy anchor |
 | `npm run verify:features` | 0 | PASS — independent rebuild SHA-256 match, draft/internal exclusion, unsafe URL rejection |
-| `python3 tools/verify_publication.py` | 0 | PASS — 82 injected faults rejected; clean controls passed (requires local tesseract 5.5.0 env: PATH `/home/joe/.local/tessroot/usr/bin`, LD_LIBRARY_PATH `.../usr/lib/x86_64-linux-gnu`, TESSDATA_PREFIX `.../share/tesseract-ocr/5/tessdata`; first attempt failed exit 1 on missing OCR env, rerun exit 0) |
+| `python3 tools/verify_publication.py` | 0 | PASS — 82 injected faults rejected; clean controls passed (requires local tesseract 5.5.0 env: PATH to the local tessroot `bin`, LD_LIBRARY_PATH `.../usr/lib/x86_64-linux-gnu`, TESSDATA_PREFIX `.../share/tesseract-ocr/5/tessdata`; first attempt failed exit 1 on missing OCR env, rerun exit 0) |
 | `npm run verify:performance` | 0 | PASS — Lighthouse 13.5.0, 9 representative routes desktop/mobile; accessibility/best-practices/SEO 100 throughout; performance 100 on every run except `/our-work` mobile 99; hub mobile LCP 1359 ms, desktop 384 ms, TBT 0; five new market routes are covered by browser/axe/screenshot checks but are not in the performance script's fixed representative route list |
 | `node tools/capture_eprops_review.mjs` | 0 | PASS — 27 captures, 0 hard failures, manifest status PASS |
 

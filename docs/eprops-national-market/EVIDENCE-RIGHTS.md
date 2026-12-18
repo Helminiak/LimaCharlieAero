@@ -1,6 +1,6 @@
 # E-PROPS / DynaVibe — Evidence & Asset Rights Inventory (DRAFT)
 
-**Document:** LCA-EPR-01 evidence & asset-rights inventory (draft research input, 2026-12-18 ET)
+**Document:** E-PROPS national market campaign evidence & asset-rights inventory (draft research input, 2026-12-18 ET)
 **Source SHA:** `1a8576973d4ad5d1a7e15990461771025f6a9d58` (branch `feat/eprops-national-market-draft`)
 **Owned path:** `docs/eprops-national-market/EVIDENCE-RIGHTS.md` (this file)
 **Status:** DRAFT ONLY — not release authority. No merge, deploy, external contact, purchase, or image fetch performed. Read-only except this file.

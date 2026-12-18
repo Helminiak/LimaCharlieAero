@@ -1,6 +1,6 @@
 # E-PROPS National Market — Source Inventory & Claim Register
 
-- **Document:** LCA-EPR-01 source inventory + claim register (draft research input, 2026-12-18 ET)
+- **Document:** E-PROPS national market campaign source inventory + claim register (draft research input, 2026-12-18 ET)
 - **Date:** 2026-12-18 (ET) · Source baseline: `1a8576973d4ad5d1a7e15990461771025f6a9d58`
 - **Scope:** Official E-PROPS product families (Durandal, Excalibur, Glorieuse, ASCALON, PLUG'n'FLY, Jabiru line status, higher-power/direct-drive offerings); FAA/EASA certification and installation limits; LCA local proof assets (DynaVibe, Sting Sport packet, blade damage/repair); rights/provenance. Owned path: this file only.
 - **Method:** HTTPS fetch (curl, HTML + PDF text extraction) of official e-props.fr / aircraft.e-props.fr / ppg.e-props.fr / blogen.e-props.fr / faa.gov sources on 2026-12-18; repo inspection of `content/pages.json`, `content/proof-assets.json`, `docs/eprops-national-market/DESIGN-BRIEF.md`, `assets-src/images/proof/` at source SHA. All fetches returned HTTP 200; nothing was blocked. Values below are recorded **only if stated on the fetched page**, with fetch status per reference.
