@@ -1,0 +1,19 @@
+[
+  {
+    "id": "mml-916-i-a-c24-ed0-rev3",
+    "document": "MML-916 i A/C24 Edition 0 Rev 3",
+    "kind": "Maintenance manual revision (not an AD or SB)",
+    "revision": "Edition 0 · Rev 3",
+    "document_date": "2026-12-01",
+    "catalog_date": "2026-12-16",
+    "part_number": "898869",
+    "pages": 184,
+    "engines": "916 i A/C24",
+    "url": "https://rotax.my.salesforce-sites.com/DocumentsSearch/sfc/servlet.shepherd/version/download/068Mm00000i3garIAA?asPdf=false",
+    "sha256": "e3bc338438512f058d246e1312efa769f1ac743ecaaa62eb5cc9b555dec15daf",
+    "bytes": 25061396,
+    "checked_on": "2026-12-18",
+    "source_check": "Complete public manufacturer index result for the all-engine/all-document English view: 626 primary records plus 11 related dated rows; the only entry after 10 November 2026 is this manual. Catalog listed 16 December 2026; PDF footer dated 1 December 2026. No post-10 November service bulletin in the separate public ASB/SB/SI/SL result. FAA/EASA authority records not queried separately; restricted/subscription documents not retrieved.",
+    "source_check_note": "PDF downloaded and title/revision/date/part number/pages confirmed on 5090FE and MINI-PC; link only, no manual content reproduced."
+  }
+]

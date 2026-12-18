@@ -1035,6 +1035,18 @@
   "focal": "50% 50%"
  },
  {
+  "id": "eprops-factory-air-creation-gte",
+  "source": "assets/images/eprops/factory/eprops-factory-air-creation-gte.webp",
+  "asset": "assets/images/eprops/factory/eprops-factory-air-creation-gte.webp",
+  "alt": "Single occupant flying an open Air Creation GTE weight-shift trike with an E-PROPS propeller over a valley",
+  "caption": "Air Creation GTE weight-shift trike with an E-PROPS propeller · Manufacturer gallery image — E-PROPS · gallery listing 'GTE / Rotax 582 / Arplast', alt naming an E-PROPS DURANDAL carbon three-blade propeller; single occupant visible; manufacturer context, not an LCA installation or fitment claim; US Part 103 eligibility not asserted.",
+  "redaction": "Metadata stripped; factory gallery photograph (600 px source).",
+  "permission": "CLEARED",
+  "provenance": "E-PROPS official gallery https://aircraft.e-props.fr/images/aeronefs/a/GTE-02.jpg accessed 2026-12-18; gallery card 'GTE / Rotax 582 / Arplast' with alt 'AIR CREATION GTE hélice tripale E-PROPS DURANDAL Carbone' (pictures.php?language=en&page=5); factory delta-trike catalogue https://aircraft.e-props.fr/index.php?cPath=1_44&language=en; owner-stated manufacturer permission for private-draft use (issue #30 comment 7846992687, 2026-12-18).",
+  "disposition": "Private draft under owner-stated factory permission; third-party photographer rights not independently established — resolve before release. Manufacturer gallery image, not LCA work; no US Part 103 claim.",
+  "focal": "50% 50%"
+ },
+ {
   "id": "eprops-factory-dar-solo",
   "source": "assets/images/eprops/factory/eprops-factory-dar-solo.webp",
   "asset": "assets/images/eprops/factory/eprops-factory-dar-solo.webp",

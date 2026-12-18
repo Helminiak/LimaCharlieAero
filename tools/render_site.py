@@ -37,8 +37,7 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
                         f'imagesrcset="{mset}" imagesizes="{mobile_sizes}" href="{mfallback}" fetchpriority="high">'
                         f'<link rel="preload" as="image" type="image/webp" media="(min-width:760px)" '
                         f'imagesrcset="{dset}" imagesizes="{desktop_sizes}" href="{amap[base]}" fetchpriority="high">')
-            return (make('eprops-factory-dova', (160, 352), (400, 640, 800), '100vw', '100vw')
-                    + make('eprops-factory-glorieuse-blades', (160, 352), (400, 640, 800), '50vw', '50vw'))
+            return make('eprops-factory-dova', (160, 352), (400, 640, 800), '100vw', '100vw')
         except Exception:
             return ''
     template = Template((ROOT / 'templates/page.html').read_text(encoding='utf-8'))
@@ -166,6 +165,8 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
                 advisory_block = ('<section id="external-advisories"><h2>External authority advisories</h2>'
                     '<p class="source-note">Separate from ROTAX bulletins and FAA airworthiness directives. These are external authority notices retained for reference; they do not replace or hide the active directives above and are not operational approvals.</p>'
                     '<div class="cards">' + advisory_cards + '</div>' + advisory_checks + '</section>')
-            body = hero+'<section class="section"><div class="container notice-hub">'+rotax_notices.hub(archive_records,images,card)+advisory_block+'<div class="prose">'+hub_content+'</div></div></section>'
+            refs_path = ROOT / 'content/rotax-references.json'
+            refs = json.loads(refs_path.read_text()) if refs_path.exists() else []
+            body = hero+'<section class="section"><div class="container notice-hub">'+rotax_notices.hub(archive_records,images,card,refs)+advisory_block+'<div class="prose">'+hub_content+'</div></div></section>'
         render(key, {'title': title, 'description': summary, 'last_modified': max([site['date']] + [r['last_modified'] for r in items])}, body)
     return routes

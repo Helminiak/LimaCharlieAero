@@ -103,15 +103,6 @@ P3_HUB = {
     'h1_accent': 'Carbon-titanium is the why.',
     'hero_lead': 'French-built E-PROPS propellers, matched to your aircraft and engine by a working maintenance shop in North Carolina.',
     'hero_secondary': ('#range', 'See the propellers'),
-    'macro': 'eprops-factory-glorieuse-blades',
-    'macro_alt': 'E-PROPS GLORIEUSE carbon blades with titanium leading edges shown in three views on grass',
-    'macro_caption': 'GLORIEUSE carbon-titanium blades · Manufacturer image — E-PROPS',
-    'macro_eyebrow': 'Why carbon, why titanium',
-    'macro_h2': 'The propeller is the part you feel.',
-    'macro_p': [
-        'Every bit of power your engine makes leaves through the blades. Less rotating mass and a profile shaped for your airframe can change how the same engine feels in climb, cruise and cockpit noise.',
-        'E-PROPS builds carbon blades with a titanium leading edge in France. The range runs from ground-adjustable DURANDAL and EXCALIBUR for geared engines, to in-flight variable-pitch GLORIEUSE, to ASCALON for direct-drive Lycoming and Continental engines.',
-    ],
     'range_eyebrow': 'Four families, two drive paths',
     'range_h2': 'Configured to your engine and aircraft.',
     'range_intro': 'DURANDAL and EXCALIBUR are geared ground-adjustable (clockwise / counter-clockwise). GLORIEUSE is geared in-flight variable pitch. ASCALON is direct drive for listed Lycoming and Continental engines, with certification in progress.',
@@ -194,26 +185,26 @@ P3_MARKETS = {
         'proof_extra': [],
     },
     'ultralights': {
-        'kicker': 'E-PROPS for ultralights & lightweight aircraft',
-        'h1': 'Every pound counts.',
-        'h1_accent': 'So does every RPM.',
-        'lead': 'European ULM and lightweight aircraft reward low mass and careful diameter choices; US Part 103 is a separate US regulatory category with its own limits, and no aircraft shown here is presented as Part 103-eligible. The propeller, hub, spinner and bolts all count — and each aircraft’s limitations and rules are checked individually.',
-        'hero': 'eprops-factory-dar-solo',
-        'hero_credit': 'Manufacturer gallery image — E-PROPS · DAR SOLO (Thor 250) open single-seat lightweight aircraft; European ULM/light category; not an LCA installation or fitment determination; US Part 103 eligibility not asserted',
-        'hero_alt': 'Yellow DAR SOLO open single-seat ultralight aircraft with an E-PROPS propeller in a workshop',
-        'section_image': 'eprops-factory-savannah',
-        'section_alt': 'ICP Savannah S high-wing aircraft in flight with an E-PROPS DURANDAL carbon propeller',
-        'section_caption': 'ICP Savannah S in flight · Manufacturer gallery image — E-PROPS; European ULM/light category; US Part 103 eligibility not asserted; not an LCA installation',
-        'why_h2': 'Weight, inertia and diameter are different conversations.',
+        'kicker': 'E-PROPS for U.S. ultralights · Part 103 context and European ULM',
+        'h1': 'U.S. ultralights (Part 103 context),',
+        'h1_accent': 'trikes and single-seat aircraft.',
+        'lead': 'American ultralight flying often brings to mind an open recreational single-seat powered hang glider or weight-shift trike, or a very light single-seat aircraft — and often a two-stroke engine — rather than the broader European ULM scene. U.S. Part 103 is a separate regulatory category: a qualifying ultralight is a recreational single-occupant vehicle under 14 CFR 103.1 limits, and 14 CFR 103.7 does not require an airworthiness certificate, registration, marks or a pilot certificate. That is not simply the absence of an N-number. European ULM and lightweight aircraft are a separate context; the DAR SOLO shown below is a European ULM example, not a Part 103 claim. Every engine, reduction drive and airframe must be checked individually, and no universal product eligibility or two-stroke compatibility is asserted.',
+        'hero': 'eprops-factory-air-creation-gte',
+        'hero_credit': 'Manufacturer gallery image — E-PROPS · Air Creation GTE weight-shift trike (gallery listing: Rotax 582; alt names an E-PROPS DURANDAL carbon three-blade propeller); single occupant visible; not an LCA installation, fitment or U.S. Part 103 eligibility determination',
+        'hero_alt': 'Single occupant flying an open Air Creation GTE weight-shift trike with an E-PROPS propeller above a valley',
+        'section_image': 'eprops-factory-dar-solo',
+        'section_alt': 'Yellow DAR SOLO open single-seat aircraft with an E-PROPS propeller in a workshop',
+        'section_caption': 'European ULM/light category context · Manufacturer gallery image — E-PROPS · DAR SOLO (Thor 250) open single-seat aircraft; European ULM example, not a U.S. Part 103 claim; not an LCA installation or fitment determination',
+        'why_h2': 'Part 103 limits, trikes and real U.S. example aircraft.',
         'range_h2': 'Light blades for light airframes.',
-        'range_lead': 'Published E-PROPS figures put a three-blade ground-adjustable propeller at about 2 kg (4.4 lb). Fit, diameter and drive ratio still decide what your aircraft can use.',
+        'range_lead': 'Published E-PROPS figures put a three-blade ground-adjustable propeller at about 2 kg (4.4 lb). Fit, diameter and drive ratio still decide what your aircraft can use; quote by exact engine, reduction drive and airframe configuration.',
         'family_images': {'durandal': 'eprops-factory-tetras', 'excalibur': 'eprops-factory-skyranger-flight'},
         'family_credits': {
             'durandal': 'Ultralight application context · Manufacturer gallery image — E-PROPS; Humbert Tétras (Rotax 912S) shown, European ULM/light category; not a DURANDAL installation or fitment claim; US Part 103 eligibility not asserted',
             'excalibur': 'Ultralight application context · Manufacturer image — E-PROPS; E-PROPS SkyRanger test ultralight shown on the ground; not an LCA installation, EXCALIBUR installation or fitment claim; US Part 103 eligibility not asserted',
         },
         'final_h2': 'Building or flying something light?',
-        'final_p': 'Send the aircraft, empty-weight budget, engine and current propeller. We will check the fit and the Part 103 or experimental path.',
+        'final_p': 'Send the aircraft, empty-weight budget, exact engine and reduction drive, and current propeller. We will check the configuration and the Part 103 or experimental path individually.',
         'proof_extra': [],
     },
     'experimental': {
@@ -705,15 +696,7 @@ def hub_page(key, p, pages, site, images, cases, notices):
         f'</div></section>'
     )
     out += market_nav('overview')
-    # Macro — product benefit first, bright detail image beside text
-    out += (
-        f'<section class="ep3-macro"><figure class="ep3-macro-media">{fimg(images, h["macro"], alt=h["macro_alt"], cls="ep3-macro-img", eager=True, sizes="(max-width:760px) 50vw, 50vw", mobile_sizes="50vw", mobile_max=352)}'
-        f'<figcaption class="ep3-tagcap">{E(h["macro_caption"])}</figcaption></figure>'
-        f'<div class="ep3-macro-copy"><p class="ep3-eyebrow">{E(h["macro_eyebrow"])}</p><h2>{E(h["macro_h2"])}</h2>'
-        + ''.join(f'<p>{E(x)}</p>' for x in h['macro_p']) +
-        f'<p class="ep3-credit">E-PROPS manufacturer information · aircraft.e-props.fr/design.php, accessed 18 December 2026</p></div></section>'
-    )
-    # Factory test band — directly after the propeller-feel section (owner flow)
+    # Factory test band — directly after the hero (P6 owner flow)
     reel = ''
     for rid, title, text, alt in h['test_reel']:
         reel += (f'<figure class="ep3-reel-item">{fimg(images, rid, alt=alt, cls="ep3-reel-img", sizes="(max-width:760px) 100vw, 33vw")}'
@@ -740,7 +723,20 @@ def hub_page(key, p, pages, site, images, cases, notices):
         f'<p class="ep3-acts"><a class="ep3-btn ep3-btn-ghost" href="/e-props-engineering">Open Engineering &amp; Technology</a></p></div>'
         f'</div></section>'
     )
-    # Compact range — concise grouping after factory proof
+    # Market mosaic
+    tiles = ''
+    for mkey, img, title, line, alt in h['markets']:
+        tiles += (f'<a href="{safe_link("/" + mkey)}">{fimg(images, img, alt=alt, cls="ep3-tile-img", sizes="(max-width:760px) 50vw, 33vw")}'
+                  f'<span><b>{E(title)}</b>{E(line)} →</span></a>')
+    out += (
+        f'<section class="ep3-sand ep3-pad" id="markets"><div class="ep3-wrap">'
+        f'<p class="ep3-eyebrow">{E(h["markets_eyebrow"])}</p><h2>{E(h["markets_h2"])}</h2>'
+        f'<div class="ep3-mosaic">{tiles}</div>'
+        f'<p class="ep3-warranty-cta"><a href="{safe_link("/e-props-warranty")}">Propeller damage, a return or a warranty question? Follow the Warranty work page &rarr;</a></p>'
+        f'<p class="ep3-credit">Manufacturer images — E-PROPS. Market names help you navigate; they do not state any aircraft&rsquo;s category or eligibility.</p>'
+        f'</div></section>'
+    )
+    # Compact range — concise grouping after the market mosaic (P6 owner flow)
     range_images = {'durandal': 'eprops-durandal', 'excalibur': 'eprops-factory-marco',
                     'glorieuse': 'eprops-glorieuse-912', 'ascalon': 'eprops-factory-pena-ascalon'}
     range_cards = ''
@@ -761,20 +757,7 @@ def hub_page(key, p, pages, site, images, cases, notices):
         f'FAA TCDS P00126IB covers the geared-only DURANDAL EPGU3 three-blade propeller; it is not approval of any particular installation. '
         f'<a href="#tech">Technical details</a> · <a href="/e-props-engineering">Engineering &amp; Technology</a> · <a href="/e-props-engineering#compare">Compare your propeller</a></p></div></section>'
     )
-    # Market mosaic
-    tiles = ''
-    for mkey, img, title, line, alt in h['markets']:
-        tiles += (f'<a href="{safe_link("/" + mkey)}">{fimg(images, img, alt=alt, cls="ep3-tile-img", sizes="(max-width:760px) 50vw, 33vw")}'
-                  f'<span><b>{E(title)}</b>{E(line)} →</span></a>')
-    out += (
-        f'<section class="ep3-sand ep3-pad" id="markets"><div class="ep3-wrap">'
-        f'<p class="ep3-eyebrow">{E(h["markets_eyebrow"])}</p><h2>{E(h["markets_h2"])}</h2>'
-        f'<div class="ep3-mosaic">{tiles}</div>'
-        f'<p class="ep3-warranty-cta"><a href="{safe_link("/e-props-warranty")}">Propeller damage, a return or a warranty question? Follow the Warranty work page &rarr;</a></p>'
-        f'<p class="ep3-credit">Manufacturer images — E-PROPS. Market names help you navigate; they do not state any aircraft&rsquo;s category or eligibility.</p>'
-        f'</div></section>'
-    )
-    # DynaVibe — prominent LCA measurement service, immediately after the market mosaic
+    # DynaVibe — prominent LCA measurement service, after the compact range
     out += (
         f'<section class="ep3-dyna"><div class="ep3-wrap">'
         f'<div class="ep3-dyna-figs">{proof_figure(images, MEASURE_BEFORE_ID, MEASURE_BEFORE_CAPTION, "ep3-dyna-fig")}'

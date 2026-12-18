@@ -1,633 +1,664 @@
 {
-  "e-props-light-sport": {
-    "title": "E-PROPS Propellers for Light-Sport Aircraft: S-LSA and E-LSA",
-    "heading": "E-PROPS for light-sport aircraft",
-    "description": "Choosing an E-PROPS propeller for an S-LSA or E-LSA starts with the aircraft's authorization path. Request a quote or fitment review.",
-    "intro": "On a light-sport aircraft, the aircraft's paperwork matters more than the catalogue when it comes to which propeller can be installed. An S-LSA is maintained to its manufacturer's documents, so a propeller change needs the airframe manufacturer's support before it can be treated as approved. An E-LSA follows its own operating limitations. We first establish which path your aircraft is on, then match the E-PROPS family and configuration to the engine and gearbox.",
-    "topic": "eprops",
-    "last_modified": "2026-12-18",
-    "hero_id": "eprops-glorieuse-912",
-    "hero_caption": "E-PROPS product image · GLORIEUSE 912 family product view. Manufacturer product context, not an LCA installation or a fitment for any particular aircraft.",
-    "hero_alt": "GLORIEUSE 912 propeller product view",
-    "proof": [
-      {
-        "proof_id": "eprops-engineering-packet-fanout-1200-clean",
-        "src": "assets/images/proof/eprops-engineering-packet-fanout-1200-clean.webp",
-        "alt": "E-PROPS Sting Sport engineering packet and compatibility statement",
-        "caption": "LCA job-file record (manufacturer document, redacted) · From our TL-2000 Sting Sport job file: the E-PROPS packet identifies the DUR-3-175-C4-T configuration, tightening torques and engineering compatibility reference EP-2026-398. Issuer details, signature and stamp are masked. A compatibility statement is not an installation authorization."
-      },
-      {
-        "proof_id": "eprops-install-checklist-preview-1200",
-        "src": "assets/images/proof/eprops-install-checklist-preview-1200.webp",
-        "alt": "Sting Sport installation and verification checklist",
-        "caption": "LCA job-file record (manufacturer document, redacted) · The installation and verification checklist for the same job sets torque, pitch, ground-run, flight RPM and vibration acceptance criteria. Registration and serial values are masked."
-      }
+ "e-props-light-sport": {
+  "title": "E-PROPS Propellers for Light-Sport Aircraft: S-LSA and E-LSA",
+  "heading": "E-PROPS for light-sport aircraft",
+  "description": "Choosing an E-PROPS propeller for an S-LSA or E-LSA starts with the aircraft's authorization path. Request a quote or fitment review.",
+  "intro": "On a light-sport aircraft, the aircraft's paperwork matters more than the catalogue when it comes to which propeller can be installed. An S-LSA is maintained to its manufacturer's documents, so a propeller change needs the airframe manufacturer's support before it can be treated as approved. An E-LSA follows its own operating limitations. We first establish which path your aircraft is on, then match the E-PROPS family and configuration to the engine and gearbox.",
+  "topic": "eprops",
+  "last_modified": "2026-12-18",
+  "hero_id": "eprops-glorieuse-912",
+  "hero_caption": "E-PROPS product image · GLORIEUSE 912 family product view. Manufacturer product context, not an LCA installation or a fitment for any particular aircraft.",
+  "hero_alt": "GLORIEUSE 912 propeller product view",
+  "proof": [
+   {
+    "proof_id": "eprops-engineering-packet-fanout-1200-clean",
+    "src": "assets/images/proof/eprops-engineering-packet-fanout-1200-clean.webp",
+    "alt": "E-PROPS Sting Sport engineering packet and compatibility statement",
+    "caption": "LCA job-file record (manufacturer document, redacted) · From our TL-2000 Sting Sport job file: the E-PROPS packet identifies the DUR-3-175-C4-T configuration, tightening torques and engineering compatibility reference EP-2026-398. Issuer details, signature and stamp are masked. A compatibility statement is not an installation authorization."
+   },
+   {
+    "proof_id": "eprops-install-checklist-preview-1200",
+    "src": "assets/images/proof/eprops-install-checklist-preview-1200.webp",
+    "alt": "Sting Sport installation and verification checklist",
+    "caption": "LCA job-file record (manufacturer document, redacted) · The installation and verification checklist for the same job sets torque, pitch, ground-run, flight RPM and vibration acceptance criteria. Registration and serial values are masked."
+   }
+  ],
+  "eprops": {
+   "market": "light-sport",
+   "nav_label": "Light Sport",
+   "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
+   "hero_points": [
+    "Authorization path confirmed before a configuration is quoted as ready",
+    "DURANDAL, EXCALIBUR and GLORIEUSE for geared engines such as the ROTAX 9-series",
+    "Torque, pitch, RPM and vibration criteria written down before installation"
+   ],
+   "hero_mode": "photo",
+   "diagram": "gearing",
+   "angle": "On a light-sport aircraft, the authorization path decides which propeller can be installed, and the catalogue comes second.",
+   "index_line": "S-LSA and E-LSA: confirm the authorization path, then choose the family and configuration.",
+   "audience": {
+    "heading": "Is this your aircraft?",
+    "includes": [
+     "Special light-sport aircraft (S-LSA), where the airframe manufacturer's documents govern configuration changes",
+     "Experimental light-sport aircraft (E-LSA), operating under their own operating limitations",
+     "Light-sport aircraft with a geared ROTAX 9-series engine, where the gearbox sets propeller RPM",
+     "Owners comparing ground-adjustable pitch with in-flight variable pitch"
     ],
-    "eprops": {
-      "market": "light-sport",
-      "nav_label": "Light Sport",
-      "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
-      "hero_points": [
-        "Authorization path confirmed before a configuration is quoted as ready",
-        "DURANDAL, EXCALIBUR and GLORIEUSE for geared engines such as the ROTAX 9-series",
-        "Torque, pitch, RPM and vibration criteria written down before installation"
-      ],
-      "hero_mode": "photo",
-      "diagram": "gearing",
-      "angle": "On a light-sport aircraft, the authorization path decides which propeller can be installed, and the catalogue comes second.",
-      "index_line": "S-LSA and E-LSA: confirm the authorization path, then choose the family and configuration.",
-      "audience": {
-        "heading": "Is this your aircraft?",
-        "includes": [
-          "Special light-sport aircraft (S-LSA), where the airframe manufacturer's documents govern configuration changes",
-          "Experimental light-sport aircraft (E-LSA), operating under their own operating limitations",
-          "Light-sport aircraft with a geared ROTAX 9-series engine, where the gearbox sets propeller RPM",
-          "Owners comparing ground-adjustable pitch with in-flight variable pitch"
-        ],
-        "excludes": [
-          "Type-certificated aircraft: start with the certified-aircraft path on the E-PROPS overview page",
-          "Amateur-built and direct-drive aircraft: see the experimental page",
-          "Part 103 ultralight vehicles: see the ultralights page"
-        ]
-      },
-      "why": [
-        {
-          "heading": "The S-LSA manufacturer decides",
-          "text": "An S-LSA is maintained to its manufacturer's instructions, so a different propeller is a configuration change the airframe manufacturer has to support, often through a Letter of Authorization. If the manufacturer will not or cannot respond, the question stays open and needs an aircraft-specific regulatory review. For a Sling 2 with a ROTAX 912 iS, we submitted the E-PROPS technical package to Sling's technical, airworthiness and engineering staff. That case is awaiting Sling Aircraft manufacturer testing in South Africa, and final approval is pending."
-        },
-        {
-          "heading": "The gearbox sets the propeller's working speed",
-          "text": "On a ROTAX 9-series, the reduction gearbox turns engine speed into propeller speed, so diameter, pitch and blade count are chosen for the RPM the propeller actually sees. Mass and inertia matter as well, because the ROTAX installation manual limits what the gearbox may carry. For our TL-2000 Sting Sport job, with a ROTAX 912 and a 2.27 gearbox, the engineering review covered mass, inertia, operating limits, interfaces and torsional background before the installation criteria were written."
-        },
-        {
-          "heading": "Ground-adjustable or in-flight variable pitch",
-          "text": "DURANDAL and EXCALIBUR are ground-adjustable. Pitch is set on the ground and then checked against ground-run and flight RPM. GLORIEUSE is a three-blade in-flight variable-pitch (constant-speed) propeller for geared ROTAX 9-series engines up to 160 hp. It adds a governor and regulator to the installation and to the records. E-PROPS gives its total weight as 4 kg, covering blades, governor, regulator and spinner."
-        }
-      ],
-      "families": [
-        "durandal",
-        "excalibur",
-        "glorieuse"
-      ],
-      "authorization_heading": "The authorization path for a light-sport propeller change",
-      "authorization": "For an S-LSA, we confirm the airframe manufacturer's position before the order is treated as final: whether it supports the proposed E-PROPS configuration, what documentation it issues, and what the records must show afterwards. For an E-LSA, the aircraft's operating limitations and records govern the change. E-PROPS compatibility data, a technical packet or a quote does not authorize installation or return to service for either. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
-      "evidence_heading": "From our light-sport propeller work",
-      "evidence_none": null,
-      "questions": [
-        "Is the aircraft an S-LSA or an E-LSA, and what do its airworthiness certificate and operating limitations say?",
-        "Does the airframe manufacturer support an E-PROPS propeller on this model, and what document will it issue?",
-        "Which engine and gearbox ratio are installed, and are the proposed propeller's mass and inertia within the ROTAX installation manual limits?",
-        "Do you want the simplicity of ground-adjustable pitch, or in-flight variable pitch with a governor and regulator?",
-        "What must the weight and balance, equipment list and logbook entries show after the change?"
-      ],
-      "send": [
-        "Aircraft make and model, and whether it is an S-LSA or an E-LSA",
-        "Engine model and gearbox ratio, if known",
-        "Current propeller make, model, diameter and pitch setting",
-        "Any airframe manufacturer correspondence or Letter of Authorization you already have",
-        "Photos of the current propeller, spinner and cowling opening",
-        "What you want to improve: climb, cruise, smoothness or weight"
-      ],
-      "limits": "Light Sport is a navigation label on this site, not a statement of any aircraft's airworthiness category or eligibility. A quote, an E-PROPS compatibility statement or a technical packet does not authorize installation. The aircraft's own documents, the airframe manufacturer's position, and the current E-PROPS and ROTAX manuals and approved data govern the work.",
-      "links": [
-        [
-          "/e-props-dealer-support",
-          "E-PROPS overview and certified-aircraft path"
-        ],
-        [
-          "/our-work#sling-propeller",
-          "Sling 2 / ROTAX 912 iS: final approval pending"
-        ],
-        [
-          "/our-work#sting-propeller",
-          "TL-2000 Sting Sport / ROTAX 912: installation control"
-        ],
-        [
-          "/s-lsa-e-lsa-maintenance",
-          "Light-sport inspection and maintenance"
-        ],
-        [
-          "/rotax-gearbox-propeller-vibration",
-          "ROTAX propeller vibration and gearbox concerns"
-        ],
-        [
-          "/e-props-experimental",
-          "E-PROPS for experimental aircraft"
-        ]
-      ]
+    "excludes": [
+     "Type-certificated aircraft: start with the certified-aircraft path on the E-PROPS overview page",
+     "Amateur-built and direct-drive aircraft: see the experimental page",
+     "Part 103 ultralight vehicles: see the ultralights page"
+    ]
+   },
+   "why": [
+    {
+     "heading": "The S-LSA manufacturer decides",
+     "text": "An S-LSA is maintained to its manufacturer's instructions, so a different propeller is a configuration change the airframe manufacturer has to support, often through a Letter of Authorization. If the manufacturer will not or cannot respond, the question stays open and needs an aircraft-specific regulatory review. For a Sling 2 with a ROTAX 912 iS, we submitted the E-PROPS technical package to Sling's technical, airworthiness and engineering staff. That case is awaiting Sling Aircraft manufacturer testing in South Africa, and final approval is pending."
+    },
+    {
+     "heading": "The gearbox sets the propeller's working speed",
+     "text": "On a ROTAX 9-series, the reduction gearbox turns engine speed into propeller speed, so diameter, pitch and blade count are chosen for the RPM the propeller actually sees. Mass and inertia matter as well, because the ROTAX installation manual limits what the gearbox may carry. For our TL-2000 Sting Sport job, with a ROTAX 912 and a 2.27 gearbox, the engineering review covered mass, inertia, operating limits, interfaces and torsional background before the installation criteria were written."
+    },
+    {
+     "heading": "Ground-adjustable or in-flight variable pitch",
+     "text": "DURANDAL and EXCALIBUR are ground-adjustable. Pitch is set on the ground and then checked against ground-run and flight RPM. GLORIEUSE is a three-blade in-flight variable-pitch (constant-speed) propeller for geared ROTAX 9-series engines up to 160 hp. It adds a governor and regulator to the installation and to the records. E-PROPS gives its total weight as 4 kg, covering blades, governor, regulator and spinner."
     }
-  },
-  "e-props-gyroplanes": {
-    "title": "E-PROPS Propellers for Gyroplanes: Pusher Clearance and Fitment",
-    "heading": "E-PROPS for gyroplanes",
-    "description": "Fitting an E-PROPS propeller to a gyroplane starts with geometry: pusher clearance, rotation direction and thrust line. Request a quote or fitment review.",
-    "intro": "On most gyroplanes the propeller sits behind the pilot, in a space it shares with the rotor, mast, keel, tail and, at flare attitude, the ground. Before diameter or pitch is discussed, the proposed propeller has to fit that space with margin in every attitude the aircraft will see. We review the geometry with you and confirm what the airframe designer allows. Then we look at which E-PROPS configurations the manufacturer lists for pusher use on your engine.",
-    "topic": "eprops",
-    "last_modified": "2026-12-18",
-    "hero_id": null,
-    "proof": [
-      {
-        "proof_id": "eprops-durandal",
-        "src": "assets/images/proof/eprops-durandal.webp",
-        "alt": "Three-blade DURANDAL propeller product view",
-        "caption": "E-PROPS product image · DURANDAL three-blade product view. E-PROPS lists DURANDAL for tractor applications on geared engines; pusher fitment needs separate review. Manufacturer product context; not a gyroplane installation and not LCA work."
-      }
+   ],
+   "families": [
+    "durandal",
+    "excalibur",
+    "glorieuse"
+   ],
+   "authorization_heading": "The authorization path for a light-sport propeller change",
+   "authorization": "For an S-LSA, we confirm the airframe manufacturer's position before the order is treated as final: whether it supports the proposed E-PROPS configuration, what documentation it issues, and what the records must show afterwards. For an E-LSA, the aircraft's operating limitations and records govern the change. E-PROPS compatibility data, a technical packet or a quote does not authorize installation or return to service for either. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
+   "evidence_heading": "From our light-sport propeller work",
+   "evidence_none": null,
+   "questions": [
+    "Is the aircraft an S-LSA or an E-LSA, and what do its airworthiness certificate and operating limitations say?",
+    "Does the airframe manufacturer support an E-PROPS propeller on this model, and what document will it issue?",
+    "Which engine and gearbox ratio are installed, and are the proposed propeller's mass and inertia within the ROTAX installation manual limits?",
+    "Do you want the simplicity of ground-adjustable pitch, or in-flight variable pitch with a governor and regulator?",
+    "What must the weight and balance, equipment list and logbook entries show after the change?"
+   ],
+   "send": [
+    "Aircraft make and model, and whether it is an S-LSA or an E-LSA",
+    "Engine model and gearbox ratio, if known",
+    "Current propeller make, model, diameter and pitch setting",
+    "Any airframe manufacturer correspondence or Letter of Authorization you already have",
+    "Photos of the current propeller, spinner and cowling opening",
+    "What you want to improve: climb, cruise, smoothness or weight"
+   ],
+   "limits": "Light Sport is a navigation label on this site, not a statement of any aircraft's airworthiness category or eligibility. A quote, an E-PROPS compatibility statement or a technical packet does not authorize installation. The aircraft's own documents, the airframe manufacturer's position, and the current E-PROPS and ROTAX manuals and approved data govern the work.",
+   "links": [
+    [
+     "/e-props-dealer-support",
+     "E-PROPS overview and certified-aircraft path"
     ],
-    "eprops": {
-      "market": "gyroplanes",
-      "nav_label": "Gyroplanes",
-      "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
-      "hero_points": [
-        "Clearance to rotor, keel, tail and ground reviewed first",
-        "Rotation direction and pusher hub orientation confirmed before ordering",
-        "DURANDAL and EXCALIBUR are listed by E-PROPS for tractor applications on geared engines; pusher fitment needs separate review"
-      ],
-      "hero_mode": "diagram",
-      "diagram": "clearance",
-      "angle": "On a gyroplane, the propeller has to fit the airframe's geometry before its performance is worth discussing.",
-      "index_line": "Gyroplanes: pusher clearance, rotation direction and thrust line come before diameter and pitch.",
-      "audience": {
-        "heading": "Is this your aircraft?",
-        "includes": [
-          "Gyroplanes with a pusher propeller behind a geared engine",
-          "Owners replacing a damaged or worn propeller who want the configuration reviewed at the same time",
-          "Builders choosing a propeller for a gyroplane under construction",
-          "Owners considering a change of diameter or blade count"
-        ],
-        "excludes": [
-          "Gyroplanes with direct-drive engines: CLARENT and BELISANDRE, the E-PROPS direct-drive pusher series, are under development per E-PROPS",
-          "Weight-shift trikes: see the specialized page",
-          "Type-certificated aircraft: start with the certified-aircraft path on the E-PROPS overview page"
-        ]
-      },
-      "why": [
-        {
-          "heading": "Clearance has to hold in every attitude",
-          "text": "The rotor disc moves in flight, and at flare attitude the propeller arc comes closest to the ground. A larger diameter generally helps static thrust, but it uses up that margin. We work from the clearances the airframe designer specifies to the rotor, mast, keel, tail surfaces and ground, and treat those figures as limits."
-        },
-        {
-          "heading": "The thrust line belongs to the airframe designer",
-          "text": "On a pusher gyroplane, where the thrust line sits relative to the center of gravity affects pitch stability. That relationship is set by the airframe design and the designer's data. A propeller change should leave it where the designer put it, and propeller selection is not a way to correct a stability concern."
-        },
-        {
-          "heading": "Rotation direction and hub orientation",
-          "text": "E-PROPS lists DURANDAL as a clockwise family and EXCALIBUR as counterclockwise; published E-PROPS material shows tractor applications on geared engines, so pusher fitment needs separate review. The right one depends on the engine's output rotation and on how the propeller mounts in pusher form. We confirm hub orientation and blade direction against the engine and gearbox documents before anything is ordered."
-        }
-      ],
-      "families": [
-        "durandal",
-        "excalibur"
-      ],
-      "authorization_heading": "Who approves a gyroplane propeller change",
-      "authorization": "The certification basis shown on your gyroplane's airworthiness certificate and operating limitations decides how a propeller change is handled, so we start there. Then we check what the airframe designer or kit manufacturer specifies for propeller diameter, clearance and rotation. A gyroplane category in the E-PROPS catalogue is not fitment approval for any particular gyroplane. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
-      "evidence_heading": "Gyroplane work evidence",
-      "evidence_none": "We have not yet published a gyroplane-specific Lima Charlie Aero installation here. The blade detail and factory photographs on this page are E-PROPS manufacturer images, not gyroplane installations or fitment claims. Our light-sport page shows how we document a propeller job.",
-      "questions": [
-        "What propeller diameter and clearances does the airframe designer or kit manufacturer specify for this gyroplane?",
-        "Which engine and gearbox are installed, and which way does the propeller turn in pusher form?",
-        "Where is the closest point between the propeller arc and the rotor, keel or tail, and at what attitude?",
-        "Is the current propeller being replaced because of damage, wear or a performance goal?",
-        "Will a different spinner or hub extension move the propeller's position on the engine?"
-      ],
-      "send": [
-        "Gyroplane make and model, and how it is certificated",
-        "Engine model, gearbox ratio and direction of propeller rotation",
-        "Current propeller make, diameter, blade count and pitch setting",
-        "Side and rear photos showing the propeller, rotor, keel and tail",
-        "Any propeller specifications from the designer or kit manufacturer"
-      ],
-      "limits": "Gyroplanes is a navigation label on this site, not a statement about any aircraft's airworthiness category or eligibility. A quote or compatibility statement does not authorize installation. Each gyroplane configuration requires configuration review against the designer's data and the current E-PROPS manuals and approved data. Thrust line and clearance limits belong to the airframe designer.",
-      "links": [
-        [
-          "/e-props-dealer-support",
-          "E-PROPS overview and certified-aircraft path"
-        ],
-        [
-          "/e-props-specialized",
-          "Trikes and other pusher configurations"
-        ],
-        [
-          "/e-props-light-sport",
-          "How we document a propeller installation"
-        ],
-        [
-          "/rotax-installation-review",
-          "ROTAX engine installation review"
-        ],
-        [
-          "/rotax-gearbox-propeller-vibration",
-          "ROTAX propeller vibration and gearbox concerns"
-        ]
-      ]
-    }
-  },
-  "e-props-ultralights": {
-    "title": "E-PROPS Propellers for Ultralights and Lightweight Aircraft",
-    "heading": "E-PROPS for ultralights and lightweight aircraft",
-    "description": "European ULM and lightweight aircraft reward low mass. DAR SOLO is shown as an open single-seat example; US Part 103 is a separate regulatory category. Request a fitment review.",
-    "intro": "European ULM and lightweight aircraft reward low mass and careful diameter choices; US Part 103 is a separate US regulatory category with its own limits, and no aircraft shown here is presented as Part 103-eligible. The propeller, hub, spinner and bolts all count. We work from your weighed figures, not brochure numbers. Lightweight experimental aircraft are a separate question, and each aircraft's limitations and rules are checked individually.",
-    "topic": "eprops",
-    "last_modified": "2026-12-18",
-    "hero_id": "eprops-factory-dar-solo",
-    "hero_caption": "Manufacturer gallery image — E-PROPS · DAR SOLO (Thor 250) open single-seat lightweight aircraft; European ULM/light category; not an LCA installation or fitment determination; US Part 103 eligibility not asserted.",
-    "hero_alt": "Yellow DAR SOLO open single-seat ultralight aircraft with an E-PROPS propeller in a workshop",
-    "proof": [
-      {
-        "proof_id": "eprops-durandal",
-        "src": "assets/images/proof/eprops-durandal.webp",
-        "alt": "Three-blade DURANDAL propeller product view",
-        "caption": "E-PROPS product image · DURANDAL three-blade product view, a ground-adjustable family for geared engines. Manufacturer product context; not an ultralight installation and not LCA work."
-      }
+    [
+     "/our-work#sling-propeller",
+     "Sling 2 / ROTAX 912 iS: final approval pending"
     ],
-    "eprops": {
-      "market": "ultralights",
-      "nav_label": "Ultralights",
-      "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
-      "hero_points": [
-        "Propeller mass checked against the 14 CFR 103.1 empty-weight limit",
-        "Mass, inertia and diameter compared for your reduction drive",
-        "Lightweight experimental aircraft handled as a separate case"
-      ],
-      "hero_mode": "photo",
-      "diagram": "weight",
-      "angle": "On a Part 103 ultralight, the propeller is an entry in a regulated weight budget before it is a performance choice.",
-      "index_line": "Part 103 ultralights and lightweight aircraft: propeller mass against the empty-weight limit.",
-      "audience": {
-        "heading": "Is this your aircraft?",
-        "includes": [
-          "Part 103 ultralight vehicles whose empty weight is close to the regulatory limit",
-          "Lightweight experimental aircraft, reviewed under their own operating limitations rather than Part 103",
-          "Vehicles with a geared engine, where the reduction drive sets propeller RPM"
-        ],
-        "excludes": [
-          "Paramotors: E-PROPS sells its fixed-pitch PLUG'n'FLY series through a separate paramotor line",
-          "Engines outside the power range E-PROPS states for a family: ask before assuming a fit",
-          "Light-sport aircraft: see the light-sport page"
-        ]
-      },
-      "why": [
-        {
-          "heading": "The weight limit comes from the regulation",
-          "text": "14 CFR 103.1 sets the empty-weight limit for an ultralight vehicle, and the current eCFR text is the reference. A propeller change moves the vehicle's empty weight. We compare your weighed empty weight with the change in propeller, hub, spinner and hardware mass, and tell you plainly if the margin is thin. This is a weight comparison, not a Part 103 compliance determination."
-        },
-        {
-          "heading": "Mass and inertia are different numbers",
-          "text": "Two propellers of similar mass can behave differently on the same engine. Rotational inertia depends on how the mass is spread along the blade, and it rises quickly with diameter. Inertia affects how the reduction drive and engine respond, so a lighter propeller is only the better choice if its inertia and diameter also suit the drive and stay inside the engine manufacturer's limits."
-        },
-        {
-          "heading": "Drive ratio and diameter set what the blades can do",
-          "text": "The reduction ratio decides how fast the propeller turns for a given engine speed. Diameter sets tip speed and ground clearance. A light, slow vehicle needs static thrust for takeoff, and tip speed affects noise, so the choice is usually a balance between the two. Blade count shifts that balance as well. We discuss it for your specific engine rather than quoting a general rule."
-        }
-      ],
-      "families": [
-        "durandal",
-        "excalibur"
-      ],
-      "authorization_heading": "Part 103 and the lightweight experimental path",
-      "authorization": "Under 14 CFR 103.7, ultralight vehicles are not required to have airworthiness certificates, so no approval document is issued for a propeller change. The operator remains responsible for keeping the vehicle within the 14 CFR 103.1 limits, and we can help with the propeller part of that check. A lightweight experimental aircraft is different: its airworthiness certificate and operating limitations govern the change. FAA Advisory Circular 90-89C (14 February 2023) includes flight-testing guidance for ultralights, but it is guidance, not an approval. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
-      "evidence_heading": "Ultralight work evidence",
-      "evidence_none": "We have not yet published a Part 103 or other ultralight installation by Lima Charlie Aero here. The factory SkyRanger image is E-PROPS manufacturer photography of its own flight-test aircraft, not our work and not an ultralight installation. The DURANDAL image is an E-PROPS product view.",
-      "questions": [
-        "What is the vehicle's current weighed empty weight, and when was it last weighed?",
-        "What do the current propeller, hub, spinner and bolts weigh together?",
-        "Which engine and reduction drive are fitted, and is the engine's power within the range E-PROPS states for the proposed family?",
-        "Is the vehicle operated under Part 103, or is it a lightweight experimental aircraft?",
-        "Is the goal to save weight, improve climb, reduce noise or replace a damaged propeller?"
-      ],
-      "send": [
-        "Vehicle make and model, and whether it operates under Part 103 or holds an airworthiness certificate",
-        "Weighed empty weight, with the date and method",
-        "Engine model and reduction-drive ratio",
-        "Current propeller make, diameter, blade count and weight, if known",
-        "Photos of the propeller, spinner and the space around the propeller arc"
-      ],
-      "limits": "Ultralights is a navigation label on this site, not a statement about any vehicle's eligibility under Part 103 or any aircraft's airworthiness category. Our weight comparison is not a Part 103 compliance determination, and a quote or compatibility statement does not authorize installation. Use the current E-PROPS and engine manuals and approved data, and the current eCFR text of 14 CFR Part 103.",
-      "links": [
-        [
-          "/e-props-dealer-support",
-          "E-PROPS overview"
-        ],
-        [
-          "/e-props-experimental",
-          "E-PROPS for experimental aircraft"
-        ],
-        [
-          "/e-props-specialized",
-          "Trikes and other specialized configurations"
-        ],
-        [
-          "/rotax-gearbox-propeller-vibration",
-          "ROTAX propeller vibration and gearbox concerns"
-        ]
-      ]
-    }
-  },
-  "e-props-experimental": {
-    "title": "E-PROPS Propellers for Experimental Aircraft and Direct-Drive Engines",
-    "heading": "E-PROPS for experimental aircraft",
-    "description": "Experimental aircraft follow their operating limitations, and direct-drive engines need a propeller listed for that engine. Request a quote or fitment review.",
-    "intro": "On an experimental aircraft, the operating limitations decide what a propeller change involves and whether a new flight-test period applies. The engine type matters just as much. A geared ROTAX has a gearbox between crankshaft and propeller, while on a direct-drive Lycoming or Continental the propeller mounts on the crankshaft flange. E-PROPS treats those as separate product lines with separate limits, and we read both sets before recommending a configuration.",
-    "topic": "eprops",
-    "last_modified": "2026-12-18",
-    "hero_id": "eprops-glorieuse-916",
-    "hero_caption": "E-PROPS product image · GLORIEUSE 916 family product view, the in-flight variable-pitch family for geared ROTAX 9-series engines. Manufacturer product context; not an LCA installation.",
-    "hero_alt": "GLORIEUSE 916 propeller product view",
-    "proof": [
-      {
-        "proof_id": "eprops-durandal",
-        "src": "assets/images/proof/eprops-durandal.webp",
-        "alt": "Three-blade DURANDAL propeller product view",
-        "caption": "E-PROPS product image · DURANDAL three-blade product view, a ground-adjustable family for geared engines. Manufacturer product context; not an experimental-aircraft installation and not for direct-drive engines."
-      }
+    [
+     "/our-work#sting-propeller",
+     "TL-2000 Sting Sport / ROTAX 912: installation control"
     ],
-    "eprops": {
-      "market": "experimental",
-      "nav_label": "Experimental",
-      "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
-      "hero_points": [
-        "Operating limitations read before the change is planned",
-        "ASCALON for the direct-drive Lycoming and Continental engines E-PROPS lists",
-        "Geared ROTAX options from ground-adjustable DURANDAL to in-flight variable-pitch GLORIEUSE"
-      ],
-      "hero_mode": "photo",
-      "diagram": "directdrive",
-      "angle": "On an experimental aircraft, the operating limitations govern a propeller change, and on a direct-drive engine the manufacturer's engine list governs the propeller.",
-      "index_line": "Experimental and higher-power aircraft: operating limitations and direct-drive compatibility.",
-      "audience": {
-        "heading": "Is this your aircraft?",
-        "includes": [
-          "Amateur-built aircraft with geared ROTAX 9-series engines, including the 915 iS and 916 iS",
-          "Amateur-built aircraft with direct-drive Lycoming or Continental engines in the 100 to 270 hp range E-PROPS states for ASCALON",
-          "ROTAX conversions up to 185 hp, where E-PROPS asks to be contacted before a GLORIEUSE is specified",
-          "Builders choosing a first propeller during construction"
-        ],
-        "excludes": [
-          "Direct-drive engines that are not on the E-PROPS engine list for ASCALON",
-          "Direct-drive pusher installations: CLARENT, the ASCALON pusher, is under development per E-PROPS",
-          "Type-certificated aircraft: see the certified-aircraft path on the E-PROPS overview page"
-        ]
-      },
-      "why": [
-        {
-          "heading": "Your operating limitations set the test requirement",
-          "text": "No single flight-test figure applies to every propeller change on an experimental aircraft. The operating limitations issued with your airworthiness certificate say what a change requires and whether the aircraft must return to a flight-test period. FAA Advisory Circular 90-89C is useful background for amateur-built flight testing, but it is guidance. We read your limitations with you before the propeller is ordered."
-        },
-        {
-          "heading": "Direct drive sends every power pulse to the blades",
-          "text": "With no gearbox in between, each power pulse of a direct-drive engine reaches the propeller directly, and the propeller becomes part of the engine's vibration behavior. That is why E-PROPS approves ASCALON only on the direct-drive engine models listed in its manual. It is also why FAA type certificate P00126IB, covering the DURANDAL EPGU3 three-blade propeller, limits it to geared engines: it must not be operated on direct-drive engines. Similar power ratings do not make two engines interchangeable for a propeller."
-        },
-        {
-          "heading": "What E-PROPS publishes for ASCALON",
-          "text": "E-PROPS lists ASCALON in 183, 188 and 193 cm diameters, with a maximum of 3,300 RPM. The website lists 6 kg as a two-blade and 7 kg as a three-blade and mentions a 2,500-hour inspection interval. The installation manual (Rev 01.00) lists 6.5 kg at 190 cm as a two-blade, gives maximum power as 157 kW for the two-blade and 201 kW for the three-blade, and separately lists a 200-flight-hour or 12-month periodic inspection. Manual Rev 01.00 contains unresolved placeholders, so these manual values are provisional; the weight and interval wording differs between the website and the manual and each is attributed to its source. For experimental installations, the manual asks the owner or operator to acknowledge that the propeller, engine and airframe combination may not have been demonstrated under certification standards. E-PROPS states ASCALON is undergoing EASA certification, with FAA certification to follow (manufacturer site, accessed 18 December 2026)."
-        }
-      ],
-      "families": [
-        "ascalon",
-        "durandal",
-        "excalibur",
-        "glorieuse",
-        "vorpaline"
-      ],
-      "authorization_heading": "Operating limitations and the approval path",
-      "authorization": "Start with the operating limitations and the aircraft's records. They set what a propeller change requires, what must be recorded, and whether a new flight-test period applies. If the aircraft is type-certificated rather than experimental, the certified-aircraft path on our E-PROPS overview page applies instead, and approval of a propeller design is not approval of its installation on a particular aircraft. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
-      "evidence_heading": "Experimental work evidence",
-      "evidence_none": null,
-      "questions": [
-        "What do your operating limitations require after a propeller change, and does a new flight-test period apply?",
-        "Is the engine geared or direct drive, and exactly which model and variant is it?",
-        "For a direct-drive engine, is that model on the E-PROPS engine list for ASCALON, and does the flange, hub and spinner arrangement match the manual?",
-        "Has the engine been modified or converted above its standard rating?",
-        "What does the engine manufacturer say about propeller mass and inertia for this engine?",
-        "Is the goal climb, cruise, smoothness or weight, and which propeller is the baseline?"
-      ],
-      "send": [
-        "Aircraft make and model, and its airworthiness certificate category",
-        "A copy or photo of the current operating limitations",
-        "Engine make, model and variant, with any modifications",
-        "Current propeller make, diameter, blade count, pitch and hub extension",
-        "Photos of the propeller flange, spinner and cowling opening",
-        "Your goal for the change"
-      ],
-      "limits": "Experimental is a navigation label on this site, not a statement about any aircraft's airworthiness category or eligibility. A quote or compatibility statement does not authorize installation. Your operating limitations and records, and the current E-PROPS and engine manuals and approved data, govern the change. ASCALON is outside the scope of FAA type certificate P00126IB.",
-      "links": [
-        [
-          "/e-props-dealer-support",
-          "E-PROPS overview and certified-aircraft path"
-        ],
-        [
-          "/rotax-installation-review",
-          "ROTAX engine installation review"
-        ],
-        [
-          "/aircraft-records-review",
-          "Aircraft records review"
-        ],
-        [
-          "/rotax-gearbox-propeller-vibration",
-          "ROTAX propeller vibration and gearbox concerns"
-        ],
-        [
-          "/e-props-light-sport",
-          "E-PROPS for light-sport aircraft"
-        ],
-        [
-          "/e-props-ultralights",
-          "Lightweight aircraft and propeller weight"
-        ]
-      ]
-    }
-  },
-  "e-props-specialized": {
-    "title": "E-PROPS Propellers for Gliders, Motorgliders, ICON and Special Missions",
-    "heading": "E-PROPS for gliders, motorgliders and special missions",
-    "description": "Gliders, motorgliders, ICON aircraft and special-mission aircraft ask different things of a propeller. Factory application images show glider/motorglider and ICON context; request a fitment review.",
-    "intro": "A glider or motorglider, an ICON amphibious light aircraft and a weight-shift trike can carry similar engines and still need very different propellers. Factory application images here show a glider/motorglider and an ICON A5 in context — not LCA installations, endorsements or fitment claims. The tug spends much of each flight at high power and low airspeed; the motorglider often flies at cruise power or with the engine shut down; the trike runs a pusher propeller close to the wing keel and cart. We start with what the aircraft actually does, then look for a configuration E-PROPS lists for that job.",
-    "topic": "eprops",
-    "last_modified": "2026-12-18",
-    "hero_id": null,
-    "proof": [],
-    "eprops": {
-      "market": "specialized",
-      "nav_label": "Specialized",
-      "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
-      "hero_points": [
-        "Propeller chosen for the aircraft's mission",
-        "Motorgliders and glider tugs reviewed as separate questions",
-        "Each tug, motorglider and trike configuration reviewed individually"
-      ],
-      "hero_mode": "diagram",
-      "diagram": "mission",
-      "angle": "On a specialized aircraft, the mission sets the propeller: climb and cooling for a tug, efficiency for a motorglider, clearance for a trike.",
-      "index_line": "Motorgliders, glider tugs and trikes: the mission sets the propeller, one configuration at a time.",
-      "audience": {
-        "heading": "Is this your aircraft?",
-        "includes": [
-          "Glider tug operators concerned with climb rate and engine temperatures on tow",
-          "Motorglider owners weighing climb against cruise and glide",
-          "Weight-shift trike owners with a pusher propeller near the wing keel and cart",
-          "Other unusual configurations, such as seaplanes and biplanes, reviewed individually"
-        ],
-        "excludes": [
-          "Folding propellers: we have found no E-PROPS folding product in the manufacturer sources we checked",
-          "Gyroplanes: see the gyroplanes page",
-          "Paramotors: E-PROPS sells these through its separate PLUG'n'FLY line"
-        ]
-      },
-      "why": [
-        {
-          "heading": "A tug works at high power and low speed",
-          "text": "A tug climbs at full power with a glider on the rope, at an airspeed set by the glider, and may repeat that many times a day. The propeller has to produce thrust at that low speed while the engine stays within its temperature limits. E-PROPS lists dedicated three- and four-blade tow-aircraft propellers in its special-propeller catalogue (accessed 18 December 2026). A catalogue listing is not fitment approval for your tug."
-        },
-        {
-          "heading": "A motorglider trades climb for cruise and glide",
-          "text": "A motorglider propeller is a compromise between climb, cruise and the drag it adds when the engine is idling or stopped. The type certificate data sheet for the certified EPGU3 names powered sailplanes among the aircraft it is eligible for, but that does not approve it for a particular motorglider: the installation still has to be approved for that aircraft. A motorglider and a glider tug are different questions, and we answer each on its own terms."
-        },
-        {
-          "heading": "A trike puts the propeller next to the wing keel",
-          "text": "On a weight-shift trike, the pusher propeller turns close to the wing keel, the rigging and the rear of the cart, and the wing moves relative to the cart in flight. Clearance has to hold across that range of motion and on the ground. The E-PROPS catalogue includes a delta-trike category, but that is not a blanket trike fitment. Each trike requires configuration review."
-        }
-      ],
-      "families": [
-        "durandal",
-        "excalibur"
-      ],
-      "authorization_heading": "Approval paths differ by aircraft",
-      "authorization": "Tugs, motorgliders and trikes may be type-certificated, light-sport or experimental, depending on the aircraft. The approval path follows the aircraft, not its mission, so we confirm it before quoting. For a type-certificated aircraft, the certified-aircraft path on our E-PROPS overview page applies, and approval of a propeller design is not approval of its installation on a particular aircraft. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
-      "evidence_heading": "Specialized work evidence",
-      "evidence_none": "We have not yet published a glider, motorglider or specialized installation by Lima Charlie Aero here. The ICON A5 and Pipistrel Taurus motorglider photographs are E-PROPS manufacturer gallery/application images shown in context; they are not LCA installations, endorsements or fitment claims.",
-      "questions": [
-        "What is the aircraft's main job: towing, soaring, touring or training?",
-        "For a tug, what glider weights and tow speeds do you fly, and how do engine temperatures behave in a tow climb now?",
-        "For a motorglider, how much of each flight is under power, and which matters more: climb, cruise or glide?",
-        "For a trike, how much clearance is there between the propeller arc and the wing keel, rigging and cart?",
-        "How is the aircraft certificated, and what do its documents say about propeller changes?"
-      ],
-      "send": [
-        "Aircraft make and model, and its certification category",
-        "Engine model and gearbox ratio",
-        "Current propeller make, diameter, blade count and pitch",
-        "A short description of a typical flight or tow cycle",
-        "Photos of the propeller and the structure around its arc",
-        "Any climb or engine temperature figures you have recorded"
-      ],
-      "limits": "Specialized is a navigation label on this site, not a statement about any aircraft's airworthiness category or eligibility. A quote or compatibility statement does not authorize installation. Each tug, motorglider, trike or other specialized configuration requires configuration review against the aircraft's documents and the current E-PROPS manuals and approved data. This page makes no claim about folding propellers.",
-      "links": [
-        [
-          "/e-props-dealer-support",
-          "E-PROPS overview and certified-aircraft path"
-        ],
-        [
-          "/e-props-gyroplanes",
-          "Pusher clearance on gyroplanes"
-        ],
-        [
-          "/e-props-light-sport",
-          "E-PROPS for light-sport aircraft"
-        ],
-        [
-          "/rotax-cooling-oil-temperature-problems",
-          "ROTAX cooling and oil temperature problems"
-        ],
-        [
-          "/rotax-gearbox-propeller-vibration",
-          "ROTAX propeller vibration and gearbox concerns"
-        ]
-      ]
-    }
-  },
-  "e-props-warranty": {
-    "title": "E-PROPS Warranty Work: Damage Intake, Factory Claim and Return",
-    "heading": "E-PROPS warranty work",
-    "description": "How Lima Charlie Aero handles a damaged or questionable E-PROPS propeller: intake, documentation, a factory-routed claim, the manufacturer's decision and the return.",
-    "intro": "When an E-PROPS propeller is damaged or a question arises about it, the path runs through the manufacturer. Lima Charlie Aero collects the aircraft, configuration and condition details, organizes the claim with photographs and documentation, and routes it to E-PROPS. E-PROPS evaluates the case and determines any remedy. This page shows how that work is documented, using redacted records from a propeller return. It is not a warranty promise: the manufacturer decides, and outcomes depend on the case.",
-    "topic": "eprops",
-    "last_modified": "2026-12-18",
-    "hero_id": "eprops-blades-box-documents",
-    "hero_caption": "LCA work record · Sleeved blades, shipping documents and the carton are kept together for a return. Packing and documentation context only.",
-    "hero_alt": "Three sleeved E-PROPS blades beside a shipping carton and customs pouch",
-    "proof": [
-      {
-        "proof_id": "eprops-blade-damage-closeup-800",
-        "src": "assets/images/proof/eprops-blade-damage-closeup-800.webp",
-        "alt": "Close view of visible propeller blade surface damage",
-        "caption": "LCA work record · The close view shows the damaged surface at the blade edge, the kind of condition intake starts from."
-      },
-      {
-        "proof_id": "eprops-engineering-packet-fanout-1200-clean",
-        "src": "assets/images/proof/eprops-engineering-packet-fanout-1200-clean.webp",
-        "alt": "E-PROPS engineering packet and compatibility statement",
-        "caption": "LCA job-file record (manufacturer document, redacted) · Configuration and compatibility documentation travels with the claim; issuer details, signature and stamp are masked."
-      },
-      {
-        "proof_id": "eprops-install-checklist-preview-1200",
-        "src": "assets/images/proof/eprops-install-checklist-preview-1200.webp",
-        "alt": "Installation and verification checklist",
-        "caption": "LCA job-file record (manufacturer document, redacted) · The kind of verification record kept with the work; registration and serial values are masked."
-      }
+    [
+     "/s-lsa-e-lsa-maintenance",
+     "Light-sport inspection and maintenance"
     ],
-    "eprops": {
-      "market": "warranty",
-      "nav_label": "Warranty work",
-      "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
-      "hero_points": [
-        "Intake, documentation and a factory-routed claim, step by step",
-        "Redacted records from a documented propeller return",
-        "The manufacturer evaluates and decides; LCA does not promise an outcome"
-      ],
-      "journey_heading": "How a warranty case moves",
-      "journey": [
-        {
-          "title": "Damage or concern intake",
-          "text": "You send the aircraft, engine and propeller details, the condition you are seeing and photographs. We start from what is documented, not from an assumption."
-        },
-        {
-          "title": "Serial, configuration and documentation",
-          "text": "We collect the serial and configuration records, the installation history and the paperwork that identifies the propeller. Private values are masked in anything we publish."
-        },
-        {
-          "title": "LCA collects, organizes and routes the claim",
-          "text": "We organize the claim with the photographs and documentation and route it to E-PROPS. Sleeves, documents and the carton stay together so the return stays traceable."
-        },
-        {
-          "title": "The manufacturer evaluates and determines the remedy",
-          "text": "E-PROPS evaluates the case and determines any remedy. That decision belongs to the manufacturer; we do not decide it and we do not promise it in advance."
-        },
-        {
-          "title": "Return and next steps",
-          "text": "The return and any follow-up work are documented as they happen. What is verified is written down; what is not yet known is left open."
-        }
-      ],
-      "evidence_heading": "From a documented propeller return",
-      "evidence_none": null,
-      "limits": "This page is not a warranty promise and not an unconditional guarantee. E-PROPS evaluates each case and determines any remedy; outcomes depend on the manufacturer's decision and the specifics of the case. Lima Charlie Aero does not decide warranty outcomes, does not publish private customer information, and does not present a claimed result as a guaranteed one. Any guarantee wording must match the actual documented LCA and factory terms in force.",
-      "questions": [
-        "What is the propeller model, serial and configuration, and where are those records?",
-        "What damage or condition is visible, and how did it occur?",
-        "What installation and service history is documented?",
-        "What photographs and paperwork can you provide?",
-        "Is the aircraft under a manufacturer or inspector process that also needs to see the claim?"
-      ],
-      "send": [
-        "Propeller model, serial and configuration records",
-        "Aircraft and engine make, model and installation history",
-        "Clear photographs of the damage or condition",
-        "Any existing correspondence with the manufacturer or inspector",
-        "How and when the propeller was last inspected or worked on"
-      ],
-      "links": [
-        [
-          "/e-props-dealer-support",
-          "E-PROPS overview and shop support"
-        ],
-        [
-          "/rotax-gearbox-propeller-vibration",
-          "ROTAX propeller vibration and gearbox concerns"
-        ],
-        [
-          "/aircraft-records-review",
-          "Aircraft records review"
-        ]
-      ]
-    }
+    [
+     "/rotax-gearbox-propeller-vibration",
+     "ROTAX propeller vibration and gearbox concerns"
+    ],
+    [
+     "/e-props-experimental",
+     "E-PROPS for experimental aircraft"
+    ]
+   ]
   }
+ },
+ "e-props-gyroplanes": {
+  "title": "E-PROPS Propellers for Gyroplanes: Pusher Clearance and Fitment",
+  "heading": "E-PROPS for gyroplanes",
+  "description": "Fitting an E-PROPS propeller to a gyroplane starts with geometry: pusher clearance, rotation direction and thrust line. Request a quote or fitment review.",
+  "intro": "On most gyroplanes the propeller sits behind the pilot, in a space it shares with the rotor, mast, keel, tail and, at flare attitude, the ground. Before diameter or pitch is discussed, the proposed propeller has to fit that space with margin in every attitude the aircraft will see. We review the geometry with you and confirm what the airframe designer allows. Then we look at which E-PROPS configurations the manufacturer lists for pusher use on your engine.",
+  "topic": "eprops",
+  "last_modified": "2026-12-18",
+  "hero_id": null,
+  "proof": [
+   {
+    "proof_id": "eprops-durandal",
+    "src": "assets/images/proof/eprops-durandal.webp",
+    "alt": "Three-blade DURANDAL propeller product view",
+    "caption": "E-PROPS product image · DURANDAL three-blade product view. E-PROPS lists DURANDAL for tractor applications on geared engines; pusher fitment needs separate review. Manufacturer product context; not a gyroplane installation and not LCA work."
+   }
+  ],
+  "eprops": {
+   "market": "gyroplanes",
+   "nav_label": "Gyroplanes",
+   "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
+   "hero_points": [
+    "Clearance to rotor, keel, tail and ground reviewed first",
+    "Rotation direction and pusher hub orientation confirmed before ordering",
+    "DURANDAL and EXCALIBUR are listed by E-PROPS for tractor applications on geared engines; pusher fitment needs separate review"
+   ],
+   "hero_mode": "diagram",
+   "diagram": "clearance",
+   "angle": "On a gyroplane, the propeller has to fit the airframe's geometry before its performance is worth discussing.",
+   "index_line": "Gyroplanes: pusher clearance, rotation direction and thrust line come before diameter and pitch.",
+   "audience": {
+    "heading": "Is this your aircraft?",
+    "includes": [
+     "Gyroplanes with a pusher propeller behind a geared engine",
+     "Owners replacing a damaged or worn propeller who want the configuration reviewed at the same time",
+     "Builders choosing a propeller for a gyroplane under construction",
+     "Owners considering a change of diameter or blade count"
+    ],
+    "excludes": [
+     "Gyroplanes with direct-drive engines: CLARENT and BELISANDRE, the E-PROPS direct-drive pusher series, are under development per E-PROPS",
+     "Weight-shift trikes: see the specialized page",
+     "Type-certificated aircraft: start with the certified-aircraft path on the E-PROPS overview page"
+    ]
+   },
+   "why": [
+    {
+     "heading": "Clearance has to hold in every attitude",
+     "text": "The rotor disc moves in flight, and at flare attitude the propeller arc comes closest to the ground. A larger diameter generally helps static thrust, but it uses up that margin. We work from the clearances the airframe designer specifies to the rotor, mast, keel, tail surfaces and ground, and treat those figures as limits."
+    },
+    {
+     "heading": "The thrust line belongs to the airframe designer",
+     "text": "On a pusher gyroplane, where the thrust line sits relative to the center of gravity affects pitch stability. That relationship is set by the airframe design and the designer's data. A propeller change should leave it where the designer put it, and propeller selection is not a way to correct a stability concern."
+    },
+    {
+     "heading": "Rotation direction and hub orientation",
+     "text": "E-PROPS lists DURANDAL as a clockwise family and EXCALIBUR as counterclockwise; published E-PROPS material shows tractor applications on geared engines, so pusher fitment needs separate review. The right one depends on the engine's output rotation and on how the propeller mounts in pusher form. We confirm hub orientation and blade direction against the engine and gearbox documents before anything is ordered."
+    }
+   ],
+   "families": [
+    "durandal",
+    "excalibur"
+   ],
+   "authorization_heading": "Who approves a gyroplane propeller change",
+   "authorization": "The certification basis shown on your gyroplane's airworthiness certificate and operating limitations decides how a propeller change is handled, so we start there. Then we check what the airframe designer or kit manufacturer specifies for propeller diameter, clearance and rotation. A gyroplane category in the E-PROPS catalogue is not fitment approval for any particular gyroplane. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
+   "evidence_heading": "Gyroplane work evidence",
+   "evidence_none": "We have not yet published a gyroplane-specific Lima Charlie Aero installation here. The blade detail and factory photographs on this page are E-PROPS manufacturer images, not gyroplane installations or fitment claims. Our light-sport page shows how we document a propeller job.",
+   "questions": [
+    "What propeller diameter and clearances does the airframe designer or kit manufacturer specify for this gyroplane?",
+    "Which engine and gearbox are installed, and which way does the propeller turn in pusher form?",
+    "Where is the closest point between the propeller arc and the rotor, keel or tail, and at what attitude?",
+    "Is the current propeller being replaced because of damage, wear or a performance goal?",
+    "Will a different spinner or hub extension move the propeller's position on the engine?"
+   ],
+   "send": [
+    "Gyroplane make and model, and how it is certificated",
+    "Engine model, gearbox ratio and direction of propeller rotation",
+    "Current propeller make, diameter, blade count and pitch setting",
+    "Side and rear photos showing the propeller, rotor, keel and tail",
+    "Any propeller specifications from the designer or kit manufacturer"
+   ],
+   "limits": "Gyroplanes is a navigation label on this site, not a statement about any aircraft's airworthiness category or eligibility. A quote or compatibility statement does not authorize installation. Each gyroplane configuration requires configuration review against the designer's data and the current E-PROPS manuals and approved data. Thrust line and clearance limits belong to the airframe designer.",
+   "links": [
+    [
+     "/e-props-dealer-support",
+     "E-PROPS overview and certified-aircraft path"
+    ],
+    [
+     "/e-props-specialized",
+     "Trikes and other pusher configurations"
+    ],
+    [
+     "/e-props-light-sport",
+     "How we document a propeller installation"
+    ],
+    [
+     "/rotax-installation-review",
+     "ROTAX engine installation review"
+    ],
+    [
+     "/rotax-gearbox-propeller-vibration",
+     "ROTAX propeller vibration and gearbox concerns"
+    ]
+   ]
+  }
+ },
+ "e-props-ultralights": {
+  "title": "E-PROPS Propellers for U.S. Ultralights (Part 103 Context) and European ULM",
+  "heading": "E-PROPS for U.S. ultralights (Part 103 context) and European ULM",
+  "description": "U.S. ultralights (Part 103 context): powered hang-glider/weight-shift trikes and lightweight single-seat aircraft, with European ULM examples kept separate. Check exact engine, reduction drive and configuration.",
+  "intro": "American ultralight flying often means an open recreational single-seat powered hang glider or weight-shift trike, or a very light single-seat aircraft, rather than the broader European ULM scene. U.S. Part 103 is a separate regulatory category with its own 14 CFR 103.1 limits and 103.7 exemptions; European ULM examples such as DAR SOLO are kept separate. Every engine, reduction drive and airframe must be checked individually.",
+  "topic": "eprops",
+  "last_modified": "2026-12-18",
+  "hero_id": "eprops-factory-air-creation-gte",
+  "hero_caption": "Manufacturer gallery image — E-PROPS · Air Creation GTE weight-shift trike (gallery listing: Rotax 582; alt names an E-PROPS DURANDAL carbon three-blade propeller); single occupant visible; not an LCA installation, fitment or U.S. Part 103 eligibility determination",
+  "hero_alt": "Single occupant flying an open Air Creation GTE weight-shift trike with an E-PROPS propeller over a valley",
+  "proof": [
+   {
+    "proof_id": "eprops-durandal",
+    "src": "assets/images/proof/eprops-durandal.webp",
+    "alt": "Three-blade DURANDAL propeller product view",
+    "caption": "E-PROPS product image · DURANDAL three-blade product view, a ground-adjustable family for geared engines. Manufacturer product context; not an ultralight installation and not LCA work."
+   }
+  ],
+  "eprops": {
+   "market": "ultralights",
+   "nav_label": "Ultralights",
+   "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
+   "hero_points": [
+    "U.S. Part 103 context: recreational single occupant, empty weight under 254 lb with specified exceptions",
+    "Direct links to 14 CFR 103.1 and 103.7 instead of a blanket eligibility claim",
+    "European ULM examples kept separate; exact engine, reduction drive and configuration checked"
+   ],
+   "hero_mode": "photo",
+   "diagram": "weight",
+   "angle": "On a U.S. ultralight or a European ULM, the propeller is an entry in a weight and configuration check before it is a performance choice.",
+   "index_line": "U.S. Part 103 context ultralights, trikes and lightweight single-seat aircraft; European ULM examples separate.",
+   "audience": {
+    "heading": "Is this your aircraft?",
+    "includes": [
+     "U.S. ultralight (Part 103 context) trikes, powered hang gliders and lightweight single-seat aircraft",
+     "European ULM and light aircraft whose owners want an explicitly ULM-context review",
+     "Vehicles with a geared engine, where the reduction drive sets propeller RPM; quoted by exact engine, reduction drive and model"
+    ],
+    "excludes": [
+     "Paramotors: E-PROPS sells its fixed-pitch PLUG'n'FLY series through a separate paramotor line",
+     "Any assumption of universal Part 103 eligibility or two-stroke compatibility without configuration-specific verification",
+     "Light-sport aircraft: see the light-sport page"
+    ]
+   },
+   "why": [
+    {
+     "heading": "What Part 103 says — and what it does not decide",
+     "text": "14 CFR 103.1 defines an ultralight vehicle as a single-occupant vehicle used only for recreational purposes, with powered empty weight under 254 lb (with specified exceptions), fuel capacity of no more than 5 U.S. gallons, maximum level-flight calibrated airspeed of no more than 55 knots at full power, and power-off stall speed of no more than 24 knots calibrated. Under 14 CFR 103.7 an ultralight vehicle is not required to have an airworthiness certificate, and a qualifying ultralight is not required to be registered or to bear marks, nor is the operator required to hold a certificate. That is not merely the absence of an N-number. These are limits to check on the actual aircraft; we do not determine Part 103 eligibility from a model name or product listing."
+    },
+    {
+     "heading": "Real U.S. example aircraft — REV and REV X are distinct",
+     "text": "Evolution Trikes' manufacturer pages describe the REV as a single-seat trike with a Polini Thor 250 engine and list 251 lb empty weight. The REV X is a different, higher-performance model: E-PROPS publishes a REV X single-seat Rotax 582 four-blade E-PROPS reference, and Evolution Trikes keeps a separate REV X page. We do not reuse an Evolution Trikes photo; the manufacturer and E-PROPS pages are linked below as sources. A blog reference alone is not a Part 103 representation, and none of this establishes that any particular trike, engine or propeller is Part 103-eligible."
+    },
+    {
+     "heading": "Mass, inertia, diameter and exact configuration",
+     "text": "Two propellers of similar mass can behave differently on the same engine. Rotational inertia depends on how mass is spread along the blade and rises quickly with diameter; the reduction drive and engine set acceptable limits. A lighter propeller is only the better choice if inertia, diameter, reduction ratio, clearance and ground handling suit the exact airframe. Quote requests should name the exact engine, reduction drive, airframe model and current propeller; this is a configuration discussion, not flight or repair instruction."
+    }
+   ],
+   "families": [
+    "durandal",
+    "excalibur"
+   ],
+   "authorization_heading": "Part 103, ULM context and configuration-specific eligibility",
+   "authorization": "Under 14 CFR 103.7 an ultralight vehicle does not require an airworthiness certificate, so no approval document is issued for a propeller change; the operator remains responsible for staying within 14 CFR 103.1 limits. That applies only if the actual aircraft and configuration qualify; we do not assert universal product eligibility or two-stroke compatibility. A lightweight experimental aircraft is different: its airworthiness certificate and operating limitations govern the change. FAA Advisory Circular 90-89C (14 February 2023) includes flight-testing guidance for ultralights, but it is guidance, not an approval. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement. European ULM examples on this page, including DAR SOLO, are separate from U.S. Part 103.",
+   "evidence_heading": "Ultralight work evidence",
+   "evidence_none": "We have not yet published a Part 103, ULM or other ultralight installation by Lima Charlie Aero here. The Air Creation GTE hero and DAR SOLO images are E-PROPS manufacturer gallery photography shown as application context, not our work and not fitment or Part 103 eligibility claims. The DURANDAL image is an E-PROPS product view.",
+   "questions": [
+    "What is the aircraft make and exact configuration, and is it flown under U.S. Part 103, a European ULM regime or as a lightweight experimental aircraft?",
+    "For Part 103 context, what are the current weighed empty weight, fuel capacity, full-power level speed and power-off stall speed?",
+    "Which exact engine model, reduction-drive ratio and propeller are fitted?",
+    "Is the goal to save weight, improve climb, reduce noise or replace a damaged propeller?",
+    "Has configuration-specific eligibility been checked against the current rule and manufacturer data?"
+   ],
+   "send": [
+    "Aircraft make, model and whether it operates under U.S. Part 103, European ULM or another path",
+    "Weighed empty weight, fuel capacity, speed figures and measurement date/method",
+    "Exact engine model, reduction-drive ratio, and current propeller make, diameter, blade count and weight",
+    "Photos of the propeller, spinner and space around the propeller arc"
+   ],
+   "limits": "Ultralights is a navigation label on this site, not a statement that any aircraft, engine or propeller is eligible under U.S. Part 103 or any other category. Citing FAA 103.1 or 103.7 is context, not an eligibility or compliance determination; the current eCFR text and aircraft records govern. Our weight and diameter comparison is not a compliance determination, and a quote or compatibility statement does not authorize installation. No universal product eligibility or two-stroke compatibility is claimed; use the current E-PROPS, engine and airframe manuals and approved data.",
+   "links": [
+    [
+     "/e-props-dealer-support",
+     "E-PROPS overview"
+    ],
+    [
+     "/e-props-experimental",
+     "E-PROPS for experimental aircraft"
+    ],
+    [
+     "/e-props-specialized",
+     "Trikes and other specialized configurations"
+    ],
+    [
+     "/rotax-gearbox-propeller-vibration",
+     "ROTAX propeller vibration and gearbox concerns"
+    ],
+    [
+     "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103/subpart-A/section-103.1",
+     "eCFR · 14 CFR 103.1 — ultralight vehicle definition and limits"
+    ],
+    [
+     "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103/subpart-A/section-103.7",
+     "eCFR · 14 CFR 103.7 — airworthiness certificate and registration exemptions"
+    ],
+    [
+     "https://aircraft.e-props.fr/index.php?cPath=1_44&language=en",
+     "E-PROPS delta-trike fitment catalogue (manufacturer)"
+    ],
+    [
+     "https://evolutiontrikes.com/rev/",
+     "Evolution Trikes REV — manufacturer page"
+    ],
+    [
+     "https://evolutiontrikes.com/rev-engine/",
+     "Evolution Trikes REV engine — manufacturer page"
+    ],
+    [
+     "https://evolutiontrikes.com/rev-dimensions-specs/",
+     "Evolution Trikes REV dimensions and specs — manufacturer page (lists 251 lb empty)"
+    ],
+    [
+     "https://evolutiontrikes.com/rev-x/",
+     "Evolution Trikes REV X — manufacturer page"
+    ],
+    [
+     "https://blogen.e-props.fr/archives/9864/evolution-trikes-rev-x-single-seat-rotax-582-4-blade-e-props/",
+     "E-PROPS blog — Evolution Trikes REV X single-seat Rotax 582 reference"
+    ]
+   ]
+  }
+ },
+ "e-props-experimental": {
+  "title": "E-PROPS Propellers for Experimental Aircraft and Direct-Drive Engines",
+  "heading": "E-PROPS for experimental aircraft",
+  "description": "Experimental aircraft follow their operating limitations, and direct-drive engines need a propeller listed for that engine. Request a quote or fitment review.",
+  "intro": "On an experimental aircraft, the operating limitations decide what a propeller change involves and whether a new flight-test period applies. The engine type matters just as much. A geared ROTAX has a gearbox between crankshaft and propeller, while on a direct-drive Lycoming or Continental the propeller mounts on the crankshaft flange. E-PROPS treats those as separate product lines with separate limits, and we read both sets before recommending a configuration.",
+  "topic": "eprops",
+  "last_modified": "2026-12-18",
+  "hero_id": "eprops-glorieuse-916",
+  "hero_caption": "E-PROPS product image · GLORIEUSE 916 family product view, the in-flight variable-pitch family for geared ROTAX 9-series engines. Manufacturer product context; not an LCA installation.",
+  "hero_alt": "GLORIEUSE 916 propeller product view",
+  "proof": [
+   {
+    "proof_id": "eprops-durandal",
+    "src": "assets/images/proof/eprops-durandal.webp",
+    "alt": "Three-blade DURANDAL propeller product view",
+    "caption": "E-PROPS product image · DURANDAL three-blade product view, a ground-adjustable family for geared engines. Manufacturer product context; not an experimental-aircraft installation and not for direct-drive engines."
+   }
+  ],
+  "eprops": {
+   "market": "experimental",
+   "nav_label": "Experimental",
+   "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
+   "hero_points": [
+    "Operating limitations read before the change is planned",
+    "ASCALON for the direct-drive Lycoming and Continental engines E-PROPS lists",
+    "Geared ROTAX options from ground-adjustable DURANDAL to in-flight variable-pitch GLORIEUSE"
+   ],
+   "hero_mode": "photo",
+   "diagram": "directdrive",
+   "angle": "On an experimental aircraft, the operating limitations govern a propeller change, and on a direct-drive engine the manufacturer's engine list governs the propeller.",
+   "index_line": "Experimental and higher-power aircraft: operating limitations and direct-drive compatibility.",
+   "audience": {
+    "heading": "Is this your aircraft?",
+    "includes": [
+     "Amateur-built aircraft with geared ROTAX 9-series engines, including the 915 iS and 916 iS",
+     "Amateur-built aircraft with direct-drive Lycoming or Continental engines in the 100 to 270 hp range E-PROPS states for ASCALON",
+     "ROTAX conversions up to 185 hp, where E-PROPS asks to be contacted before a GLORIEUSE is specified",
+     "Builders choosing a first propeller during construction"
+    ],
+    "excludes": [
+     "Direct-drive engines that are not on the E-PROPS engine list for ASCALON",
+     "Direct-drive pusher installations: CLARENT, the ASCALON pusher, is under development per E-PROPS",
+     "Type-certificated aircraft: see the certified-aircraft path on the E-PROPS overview page"
+    ]
+   },
+   "why": [
+    {
+     "heading": "Your operating limitations set the test requirement",
+     "text": "No single flight-test figure applies to every propeller change on an experimental aircraft. The operating limitations issued with your airworthiness certificate say what a change requires and whether the aircraft must return to a flight-test period. FAA Advisory Circular 90-89C is useful background for amateur-built flight testing, but it is guidance. We read your limitations with you before the propeller is ordered."
+    },
+    {
+     "heading": "Direct drive sends every power pulse to the blades",
+     "text": "With no gearbox in between, each power pulse of a direct-drive engine reaches the propeller directly, and the propeller becomes part of the engine's vibration behavior. That is why E-PROPS approves ASCALON only on the direct-drive engine models listed in its manual. It is also why FAA type certificate P00126IB, covering the DURANDAL EPGU3 three-blade propeller, limits it to geared engines: it must not be operated on direct-drive engines. Similar power ratings do not make two engines interchangeable for a propeller."
+    },
+    {
+     "heading": "What E-PROPS publishes for ASCALON",
+     "text": "E-PROPS lists ASCALON in 183, 188 and 193 cm diameters, with a maximum of 3,300 RPM. The website lists 6 kg as a two-blade and 7 kg as a three-blade and mentions a 2,500-hour inspection interval. The installation manual (Rev 01.00) lists 6.5 kg at 190 cm as a two-blade, gives maximum power as 157 kW for the two-blade and 201 kW for the three-blade, and separately lists a 200-flight-hour or 12-month periodic inspection. Manual Rev 01.00 contains unresolved placeholders, so these manual values are provisional; the weight and interval wording differs between the website and the manual and each is attributed to its source. For experimental installations, the manual asks the owner or operator to acknowledge that the propeller, engine and airframe combination may not have been demonstrated under certification standards. E-PROPS states ASCALON is undergoing EASA certification, with FAA certification to follow (manufacturer site, accessed 18 December 2026)."
+    }
+   ],
+   "families": [
+    "ascalon",
+    "durandal",
+    "excalibur",
+    "glorieuse",
+    "vorpaline"
+   ],
+   "authorization_heading": "Operating limitations and the approval path",
+   "authorization": "Start with the operating limitations and the aircraft's records. They set what a propeller change requires, what must be recorded, and whether a new flight-test period applies. If the aircraft is type-certificated rather than experimental, the certified-aircraft path on our E-PROPS overview page applies instead, and approval of a propeller design is not approval of its installation on a particular aircraft. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
+   "evidence_heading": "Experimental work evidence",
+   "evidence_none": null,
+   "questions": [
+    "What do your operating limitations require after a propeller change, and does a new flight-test period apply?",
+    "Is the engine geared or direct drive, and exactly which model and variant is it?",
+    "For a direct-drive engine, is that model on the E-PROPS engine list for ASCALON, and does the flange, hub and spinner arrangement match the manual?",
+    "Has the engine been modified or converted above its standard rating?",
+    "What does the engine manufacturer say about propeller mass and inertia for this engine?",
+    "Is the goal climb, cruise, smoothness or weight, and which propeller is the baseline?"
+   ],
+   "send": [
+    "Aircraft make and model, and its airworthiness certificate category",
+    "A copy or photo of the current operating limitations",
+    "Engine make, model and variant, with any modifications",
+    "Current propeller make, diameter, blade count, pitch and hub extension",
+    "Photos of the propeller flange, spinner and cowling opening",
+    "Your goal for the change"
+   ],
+   "limits": "Experimental is a navigation label on this site, not a statement about any aircraft's airworthiness category or eligibility. A quote or compatibility statement does not authorize installation. Your operating limitations and records, and the current E-PROPS and engine manuals and approved data, govern the change. ASCALON is outside the scope of FAA type certificate P00126IB.",
+   "links": [
+    [
+     "/e-props-dealer-support",
+     "E-PROPS overview and certified-aircraft path"
+    ],
+    [
+     "/rotax-installation-review",
+     "ROTAX engine installation review"
+    ],
+    [
+     "/aircraft-records-review",
+     "Aircraft records review"
+    ],
+    [
+     "/rotax-gearbox-propeller-vibration",
+     "ROTAX propeller vibration and gearbox concerns"
+    ],
+    [
+     "/e-props-light-sport",
+     "E-PROPS for light-sport aircraft"
+    ],
+    [
+     "/e-props-ultralights",
+     "Lightweight aircraft and propeller weight"
+    ]
+   ]
+  }
+ },
+ "e-props-specialized": {
+  "title": "E-PROPS Propellers for Gliders, Motorgliders, ICON and Special Missions",
+  "heading": "E-PROPS for gliders, motorgliders and special missions",
+  "description": "Gliders, motorgliders, ICON aircraft and special-mission aircraft ask different things of a propeller. Factory application images show glider/motorglider and ICON context; request a fitment review.",
+  "intro": "A glider or motorglider, an ICON amphibious light aircraft and a weight-shift trike can carry similar engines and still need very different propellers. Factory application images here show a glider/motorglider and an ICON A5 in context — not LCA installations, endorsements or fitment claims. The tug spends much of each flight at high power and low airspeed; the motorglider often flies at cruise power or with the engine shut down; the trike runs a pusher propeller close to the wing keel and cart. We start with what the aircraft actually does, then look for a configuration E-PROPS lists for that job.",
+  "topic": "eprops",
+  "last_modified": "2026-12-18",
+  "hero_id": null,
+  "proof": [],
+  "eprops": {
+   "market": "specialized",
+   "nav_label": "Specialized",
+   "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
+   "hero_points": [
+    "Propeller chosen for the aircraft's mission",
+    "Motorgliders and glider tugs reviewed as separate questions",
+    "Each tug, motorglider and trike configuration reviewed individually"
+   ],
+   "hero_mode": "diagram",
+   "diagram": "mission",
+   "angle": "On a specialized aircraft, the mission sets the propeller: climb and cooling for a tug, efficiency for a motorglider, clearance for a trike.",
+   "index_line": "Motorgliders, glider tugs and trikes: the mission sets the propeller, one configuration at a time.",
+   "audience": {
+    "heading": "Is this your aircraft?",
+    "includes": [
+     "Glider tug operators concerned with climb rate and engine temperatures on tow",
+     "Motorglider owners weighing climb against cruise and glide",
+     "Weight-shift trike owners with a pusher propeller near the wing keel and cart",
+     "Other unusual configurations, such as seaplanes and biplanes, reviewed individually"
+    ],
+    "excludes": [
+     "Folding propellers: we have found no E-PROPS folding product in the manufacturer sources we checked",
+     "Gyroplanes: see the gyroplanes page",
+     "Paramotors: E-PROPS sells these through its separate PLUG'n'FLY line"
+    ]
+   },
+   "why": [
+    {
+     "heading": "A tug works at high power and low speed",
+     "text": "A tug climbs at full power with a glider on the rope, at an airspeed set by the glider, and may repeat that many times a day. The propeller has to produce thrust at that low speed while the engine stays within its temperature limits. E-PROPS lists dedicated three- and four-blade tow-aircraft propellers in its special-propeller catalogue (accessed 18 December 2026). A catalogue listing is not fitment approval for your tug."
+    },
+    {
+     "heading": "A motorglider trades climb for cruise and glide",
+     "text": "A motorglider propeller is a compromise between climb, cruise and the drag it adds when the engine is idling or stopped. The type certificate data sheet for the certified EPGU3 names powered sailplanes among the aircraft it is eligible for, but that does not approve it for a particular motorglider: the installation still has to be approved for that aircraft. A motorglider and a glider tug are different questions, and we answer each on its own terms."
+    },
+    {
+     "heading": "A trike puts the propeller next to the wing keel",
+     "text": "On a weight-shift trike, the pusher propeller turns close to the wing keel, the rigging and the rear of the cart, and the wing moves relative to the cart in flight. Clearance has to hold across that range of motion and on the ground. The E-PROPS catalogue includes a delta-trike category, but that is not a blanket trike fitment. Each trike requires configuration review."
+    }
+   ],
+   "families": [
+    "durandal",
+    "excalibur"
+   ],
+   "authorization_heading": "Approval paths differ by aircraft",
+   "authorization": "Tugs, motorgliders and trikes may be type-certificated, light-sport or experimental, depending on the aircraft. The approval path follows the aircraft, not its mission, so we confirm it before quoting. For a type-certificated aircraft, the certified-aircraft path on our E-PROPS overview page applies, and approval of a propeller design is not approval of its installation on a particular aircraft. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
+   "evidence_heading": "Specialized work evidence",
+   "evidence_none": "We have not yet published a glider, motorglider or specialized installation by Lima Charlie Aero here. The ICON A5 and Pipistrel Taurus motorglider photographs are E-PROPS manufacturer gallery/application images shown in context; they are not LCA installations, endorsements or fitment claims.",
+   "questions": [
+    "What is the aircraft's main job: towing, soaring, touring or training?",
+    "For a tug, what glider weights and tow speeds do you fly, and how do engine temperatures behave in a tow climb now?",
+    "For a motorglider, how much of each flight is under power, and which matters more: climb, cruise or glide?",
+    "For a trike, how much clearance is there between the propeller arc and the wing keel, rigging and cart?",
+    "How is the aircraft certificated, and what do its documents say about propeller changes?"
+   ],
+   "send": [
+    "Aircraft make and model, and its certification category",
+    "Engine model and gearbox ratio",
+    "Current propeller make, diameter, blade count and pitch",
+    "A short description of a typical flight or tow cycle",
+    "Photos of the propeller and the structure around its arc",
+    "Any climb or engine temperature figures you have recorded"
+   ],
+   "limits": "Specialized is a navigation label on this site, not a statement about any aircraft's airworthiness category or eligibility. A quote or compatibility statement does not authorize installation. Each tug, motorglider, trike or other specialized configuration requires configuration review against the aircraft's documents and the current E-PROPS manuals and approved data. This page makes no claim about folding propellers.",
+   "links": [
+    [
+     "/e-props-dealer-support",
+     "E-PROPS overview and certified-aircraft path"
+    ],
+    [
+     "/e-props-gyroplanes",
+     "Pusher clearance on gyroplanes"
+    ],
+    [
+     "/e-props-light-sport",
+     "E-PROPS for light-sport aircraft"
+    ],
+    [
+     "/rotax-cooling-oil-temperature-problems",
+     "ROTAX cooling and oil temperature problems"
+    ],
+    [
+     "/rotax-gearbox-propeller-vibration",
+     "ROTAX propeller vibration and gearbox concerns"
+    ]
+   ]
+  }
+ },
+ "e-props-warranty": {
+  "title": "E-PROPS Warranty Work: Damage Intake, Factory Claim and Return",
+  "heading": "E-PROPS warranty work",
+  "description": "How Lima Charlie Aero handles a damaged or questionable E-PROPS propeller: intake, documentation, a factory-routed claim, the manufacturer's decision and the return.",
+  "intro": "When an E-PROPS propeller is damaged or a question arises about it, the path runs through the manufacturer. Lima Charlie Aero collects the aircraft, configuration and condition details, organizes the claim with photographs and documentation, and routes it to E-PROPS. E-PROPS evaluates the case and determines any remedy. This page shows how that work is documented, using redacted records from a propeller return. It is not a warranty promise: the manufacturer decides, and outcomes depend on the case.",
+  "topic": "eprops",
+  "last_modified": "2026-12-18",
+  "hero_id": "eprops-blades-box-documents",
+  "hero_caption": "LCA work record · Sleeved blades, shipping documents and the carton are kept together for a return. Packing and documentation context only.",
+  "hero_alt": "Three sleeved E-PROPS blades beside a shipping carton and customs pouch",
+  "proof": [
+   {
+    "proof_id": "eprops-blade-damage-closeup-800",
+    "src": "assets/images/proof/eprops-blade-damage-closeup-800.webp",
+    "alt": "Close view of visible propeller blade surface damage",
+    "caption": "LCA work record · The close view shows the damaged surface at the blade edge, the kind of condition intake starts from."
+   },
+   {
+    "proof_id": "eprops-engineering-packet-fanout-1200-clean",
+    "src": "assets/images/proof/eprops-engineering-packet-fanout-1200-clean.webp",
+    "alt": "E-PROPS engineering packet and compatibility statement",
+    "caption": "LCA job-file record (manufacturer document, redacted) · Configuration and compatibility documentation travels with the claim; issuer details, signature and stamp are masked."
+   },
+   {
+    "proof_id": "eprops-install-checklist-preview-1200",
+    "src": "assets/images/proof/eprops-install-checklist-preview-1200.webp",
+    "alt": "Installation and verification checklist",
+    "caption": "LCA job-file record (manufacturer document, redacted) · The kind of verification record kept with the work; registration and serial values are masked."
+   }
+  ],
+  "eprops": {
+   "market": "warranty",
+   "nav_label": "Warranty work",
+   "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
+   "hero_points": [
+    "Intake, documentation and a factory-routed claim, step by step",
+    "Redacted records from a documented propeller return",
+    "The manufacturer evaluates and decides; LCA does not promise an outcome"
+   ],
+   "journey_heading": "How a warranty case moves",
+   "journey": [
+    {
+     "title": "Damage or concern intake",
+     "text": "You send the aircraft, engine and propeller details, the condition you are seeing and photographs. We start from what is documented, not from an assumption."
+    },
+    {
+     "title": "Serial, configuration and documentation",
+     "text": "We collect the serial and configuration records, the installation history and the paperwork that identifies the propeller. Private values are masked in anything we publish."
+    },
+    {
+     "title": "LCA collects, organizes and routes the claim",
+     "text": "We organize the claim with the photographs and documentation and route it to E-PROPS. Sleeves, documents and the carton stay together so the return stays traceable."
+    },
+    {
+     "title": "The manufacturer evaluates and determines the remedy",
+     "text": "E-PROPS evaluates the case and determines any remedy. That decision belongs to the manufacturer; we do not decide it and we do not promise it in advance."
+    },
+    {
+     "title": "Return and next steps",
+     "text": "The return and any follow-up work are documented as they happen. What is verified is written down; what is not yet known is left open."
+    }
+   ],
+   "evidence_heading": "From a documented propeller return",
+   "evidence_none": null,
+   "limits": "This page is not a warranty promise and not an unconditional guarantee. E-PROPS evaluates each case and determines any remedy; outcomes depend on the manufacturer's decision and the specifics of the case. Lima Charlie Aero does not decide warranty outcomes, does not publish private customer information, and does not present a claimed result as a guaranteed one. Any guarantee wording must match the actual documented LCA and factory terms in force.",
+   "questions": [
+    "What is the propeller model, serial and configuration, and where are those records?",
+    "What damage or condition is visible, and how did it occur?",
+    "What installation and service history is documented?",
+    "What photographs and paperwork can you provide?",
+    "Is the aircraft under a manufacturer or inspector process that also needs to see the claim?"
+   ],
+   "send": [
+    "Propeller model, serial and configuration records",
+    "Aircraft and engine make, model and installation history",
+    "Clear photographs of the damage or condition",
+    "Any existing correspondence with the manufacturer or inspector",
+    "How and when the propeller was last inspected or worked on"
+   ],
+   "links": [
+    [
+     "/e-props-dealer-support",
+     "E-PROPS overview and shop support"
+    ],
+    [
+     "/rotax-gearbox-propeller-vibration",
+     "ROTAX propeller vibration and gearbox concerns"
+    ],
+    [
+     "/aircraft-records-review",
+     "Aircraft records review"
+    ]
+   ]
+  }
+ }
 }

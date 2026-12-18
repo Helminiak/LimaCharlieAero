@@ -65,15 +65,15 @@
     },
     "source_check": {
       "checked_on": "2026-12-18",
-      "status": "partial — linked official documents verified; dynamic ROTAX library index not machine-enumerated",
+      "status": "partial — linked official documents verified; restricted and authority sources not checked",
       "verified": [
         "ROTAX ASB-2026-001R00 and ASB_A-2026-001R01 direct document URLs retrieved; headers match recorded revision and issue dates (22 Jun 2026 and 2 Jul 2026).",
         "FAA AD 2026-16-11 Federal Register document 2026-16512 checked via official Federal Register API: published 13 Aug 2026, effective 28 Aug 2026.",
         "EASA AD 2026-0170 page checked: issue 1 Sep 2026, effective 8 Sep 2026, revision/correction not applicable, supersedure none.",
-        "ROTAX dynamic library page fetched but client-side document list not enumerated; cannot independently assert no later ROTAX revision exists. Original review/history dates retained."
+        "Complete public all-document English ROTAX result index enumerated 18 Dec 2026 (see owner-notices manual reference); restricted/subscription documents and separate FAA/EASA authority indexes not queried. Original review/history dates retained."
       ],
       "not_verified": [
-        "Dynamic ROTAX publication-library completeness; retrieve and compare in the official portal before relying on this summary."
+        "Restricted/subscription ROTAX documents and separate FAA/EASA authority indexes; check official sources before relying on this summary."
       ]
     }
   },
@@ -152,15 +152,15 @@
     "approval": "DOA EASA.21J.048 (certified bulletin)",
     "source_check": {
       "checked_on": "2026-12-18",
-      "status": "partial — linked official documents verified; dynamic ROTAX library index not machine-enumerated",
+      "status": "partial — linked official documents verified; restricted and authority sources not checked",
       "verified": [
         "ROTAX ASB-2026-002R01 and ASB_A-2026-002R01 direct document URLs retrieved; headers state they supersede the 3 Sep 2026 initial issue and match Revision 01 dated 11 Sep 2026.",
         "FAA AD 2026-22-03 official Federal Register document 2026-22307 checked via API: published 2 Nov 2026, effective 4 Nov 2026; correction C1-2026-22307 published 18 Nov 2026.",
         "EASA AD 2026-0178-E page checked: issue 14 Sep 2026, effective 16 Sep 2026, revision/correction not applicable, supersedure none; later approved revision of ASB-2026-002 permitted for compliance.",
-        "ROTAX dynamic library page fetched but client-side document list not enumerated; cannot independently assert no later ROTAX revision exists. Original review/history dates retained."
+        "Complete public all-document English ROTAX result index enumerated 18 Dec 2026 (see owner-notices manual reference); restricted/subscription documents and separate FAA/EASA authority indexes not queried. Original review/history dates retained."
       ],
       "not_verified": [
-        "Dynamic ROTAX publication-library completeness; retrieve and compare in the official portal before relying on this summary."
+        "Restricted/subscription ROTAX documents and separate FAA/EASA authority indexes; check official sources before relying on this summary."
       ]
     }
   },
@@ -246,13 +246,13 @@
     "approval": "DOA EASA.21J.048 (certified); BRP-Rotax QMS (ASTM)",
     "source_check": {
       "checked_on": "2026-12-18",
-      "status": "partial — linked ROTAX PDFs verified; dynamic ROTAX library index not machine-enumerated",
+      "status": "partial — linked ROTAX PDFs verified; restricted and authority sources not checked",
       "verified": [
         "ROTAX SB-2026-003 and SB_A-2026-003 direct document URLs retrieved; headers match Initial Issue and describe optional extension from 1,200 h to 2,000 h for 915 iSc / 915 iS series.",
-        "ROTAX dynamic library page fetched but client-side document list not enumerated; cannot independently assert no later revision exists. Original review/history dates retained."
+        "Complete public all-document English ROTAX result index enumerated 18 Dec 2026 (see owner-notices manual reference); restricted/subscription documents and separate FAA/EASA authority indexes not queried. Original review/history dates retained."
       ],
       "not_verified": [
-        "Dynamic ROTAX publication-library completeness and any later revision."
+        "Restricted/subscription ROTAX documents and separate FAA/EASA authority indexes; check official sources before relying on this summary."
       ]
     }
   },
