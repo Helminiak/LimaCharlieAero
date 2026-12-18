@@ -89,7 +89,7 @@ def hub(records,images,card):
             if sc:
                 checked=('<strong>'+E(date_label(sc['checked_on']))+' check · partial</strong>'
                          '<br>Linked official documents retrieved/compared; ROTAX library index not enumerated.'
-                         '<br><span class="source-note">Prior review '+E(date_label(r['source_verified']))+' retained (original issue date preserved)</span>')
+                         '<br><small>Prior review '+E(date_label(r['source_verified']))+' retained (original issue date preserved)</small>')
             else:
                 checked=E(r['source_verified'])
             body+='<tr><th scope="row">'+doc_link(d)+f'<br><a href="/{E(r["slug"])}">Owner notice</a></th>'
