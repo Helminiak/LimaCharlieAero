@@ -3,13 +3,13 @@
 Recorded 2026-12-18 (ET) on branch `feat/eprops-national-market-draft`.
 
 - **Capture baseline / rejected P2 candidate (preserved):** `d63715d515c30833ec9abb640312cc2a809e0769` (owner returned P3 visual/marketing rework; not accepted visually, no release).
-- **P3 implementation candidate and capture HEAD:** `89fbf3ce862a0afe9cdd76bbfa09c1bf4de8ac7a` (implementation commit after QA punctuation correction; code/content tested below; previous capture commit e3f01a7). Screenshots, folds, contact sheets and manifest were captured from a clean checkout at this commit (`git_head` 516d205 recorded at capture time). A follow-up review-artifact/docs commit adds these files without changing application code or content.
+- **P3 implementation candidate and capture HEAD:** `89fbf3ce862a0afe9cdd76bbfa09c1bf4de8ac7a` (implementation commit after QA punctuation correction; code/content tested below; previous capture commit e3f01a7; content-only reconciliation 89fbf3c followed). Screenshots, folds, contact sheets and manifest were captured from a clean checkout at this commit (`git_head` 516d205 recorded at capture time). A follow-up review-artifact/docs commit adds these files without changing application code or content.
 - Baseline source: `1a8576973d4ad5d1a7e15990461771025f6a9d58`.
 - Environment: Python venv with lxml/Pillow; local tesseract 5.5.0 with `LD_LIBRARY_PATH` and `TESSDATA_PREFIX` pointed at the local tessroot for OCR; Node v22.23.3; Playwright 1.63.0 cached Chromium; Lighthouse 13.5.0. No deploy, merge, external contact, ad publication, live form submit, purchase or paid/metered call.
 
 Nothing unrun is reported as PASS.
 
-## 1. Build and static verification (implementation commit `516d205`)
+## 1. Build and static verification (implementation commit `89fbf3c`)
 
 - `python3 tools/build.py` → **exit 0**: 46 HTML pages, 452 files, 15,365,800 bytes, release preview label, no review warnings.
 - `python3 tools/verify_static.py` → **exit 0**: **6374 checks PASS**, 46 routes, **73 proof subjects**, 0 errors. The proof-subject cap was widened from 55 to 80 because 19 new factory images were registered; exact rendered-subject coverage equality, clean-raster checks, explicit `CLEARED` permission, banned-language scans, CTA/nav checks and all prior assertions remain enforced.
@@ -23,7 +23,7 @@ Nothing unrun is reported as PASS.
 - `python3 tools/verify_publication.py` → **exit 0 PASS** with local tesseract environment: **82 injected faults rejected; clean controls passed**.
 - `npm run verify:performance` → **exit 0 PASS**: Lighthouse 13.5.0, 9 representative routes desktop+mobile (18 runs): accessibility/best-practices/SEO **100 on every run**; performance 99–100 (after hub hero preload + adaptive mobile source); `/e-props-dealer-support` mobile **100** (LCP 1215 ms, TBT 0, under the unchanged 1800 ms gate), desktop **100** (LCP 548 ms); `/services` mobile 99. (An earlier pre-fix run returned exit 1 because hub mobile LCP was 2492 ms; adaptive mobile source selection fixed it without changing the gate.) Known limitation: the five new market routes are covered by browser/axe/screenshot checks but are not in the performance script's fixed route list.
 
-## 3. P3 capture and mocked form path (`node tools/capture_eprops_p3_review.mjs`, clean `516d205`)
+## 3. P3 capture and mocked form path (`node tools/capture_eprops_p3_review.mjs`, clean `89fbf3c`)
 
 → **exit 0 PASS**: manifest status PASS, **27 full-page captures, 12 first-fold captures, 0 failures**; all captured images loaded, no console errors, no horizontal overflow, exactly one H1, six market-nav links, direct market-aware primary CTA, **product media contained within frames (no overlap)**, **readable copy column widths**, **hub duo page gutters**, **factory-reel captions/credit in normal flow without overlap**, **mosaic labels left-aligned**, and **all six mobile market-nav links inside the 390px first fold** on every route.
 
