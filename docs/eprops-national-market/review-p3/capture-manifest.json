@@ -1,8 +1,8 @@
 {
   "purpose": "E-PROPS P3 Night Flight campaign review capture (DRAFT ONLY — not deployed)",
-  "git_head": "447af83d883074f6c1536f544b8b27901b4bf62e",
+  "git_head": "5e2ade5261aa2a8a0a75f2d3fe6f7fc9f25d6e4c",
   "capture_provenance": "git_head is the committed HEAD observed when capture ran; dist was built from that clean commit; screenshots/contact sheets/manifest are committed as review artifacts in a follow-up docs-only commit.",
-  "timestamp": "2026-12-18T14:44:02.695Z",
+  "timestamp": "2026-12-18T15:04:43.232Z",
   "server": "http://127.0.0.1:8790",
   "source_root": "dist",
   "routes": [
@@ -44,9 +44,9 @@
       "width": 320,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-dealer-support-320.jpg",
       "width_px": 320,
-      "height_px": 13500,
-      "bytes": 797080,
-      "sha256": "57b2ccd1fa5f43584324794b40ecb92721d6351cbebf72ed80357926bfc1c795",
+      "height_px": 13704,
+      "bytes": 784503,
+      "sha256": "572857cbb09c92e929c470c75e8c5ece856b68e5f6acd250439258d27e167927",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -55,6 +55,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true,
         "hub_has_P00126IB": true,
         "hub_has_1_27_IPS": true,
@@ -68,9 +70,9 @@
       "width": 320,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-light-sport-320.jpg",
       "width_px": 320,
-      "height_px": 12302,
-      "bytes": 739703,
-      "sha256": "89b8650274b870fe9a14b609423874f91c0ec2f6e93e52b830c057ab0e5864e7",
+      "height_px": 12381,
+      "bytes": 743121,
+      "sha256": "e509f5dd802b30d3ecc14fb43dba066168b59cf07d75938e046aabaa4fecbb33",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -79,6 +81,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -88,9 +92,9 @@
       "width": 320,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-specialized-320.jpg",
       "width_px": 320,
-      "height_px": 10939,
-      "bytes": 649532,
-      "sha256": "85187ef17ab766d3610f7beb2e873ed9bfa387cba45a9fa79d232723f232f821",
+      "height_px": 10992,
+      "bytes": 655224,
+      "sha256": "baeebb3abfe5ad9a5d09c5e6c963ffeacd99da46f764442c783416b04c733346",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -99,6 +103,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -108,9 +114,9 @@
       "width": 375,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-dealer-support-375.jpg",
       "width_px": 375,
-      "height_px": 12030,
-      "bytes": 800755,
-      "sha256": "1092efbd0df8ed3841c325423fa347d96ab6b507d46bf0c12d8b590b2a2087d8",
+      "height_px": 12090,
+      "bytes": 790275,
+      "sha256": "4012bd328c76f0b48ba740fa262b37513ba259aa9d54a73db6a5c29407ea4d45",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -119,6 +125,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true,
         "hub_has_P00126IB": true,
         "hub_has_1_27_IPS": true,
@@ -133,8 +141,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-light-sport-375.jpg",
       "width_px": 375,
       "height_px": 11104,
-      "bytes": 754701,
-      "sha256": "967dc45d7c75e2ae8ea8ab04a1b96640fd7a7edc7a60029094ba123698e93d64",
+      "bytes": 759340,
+      "sha256": "f84765ae5cfce638b1c8cc17dfd09fb3d1c5431d32f54235217cbda49bec6fd1",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -143,6 +151,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -153,8 +163,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-specialized-375.jpg",
       "width_px": 375,
       "height_px": 10124,
-      "bytes": 670042,
-      "sha256": "bf9720ab1157d7e56bf013e0b407d3ec7c4b782004600d0eea0630e5f4b7651b",
+      "bytes": 673120,
+      "sha256": "1b18c680c6208d1c1969ba0771bb769e30ba5f984f96474f84acad595d16f315",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -163,6 +173,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -172,9 +184,9 @@
       "width": 390,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-dealer-support-390.jpg",
       "width_px": 390,
-      "height_px": 11953,
-      "bytes": 814817,
-      "sha256": "e38e8349e397bd11efa67e0da032dfb674c6c156ac42d1729ad15846ad916f47",
+      "height_px": 11936,
+      "bytes": 804644,
+      "sha256": "a02eb14ab855067496ee428592e92f32fb9958fa46e6e8e0e25181408413bff2",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -183,6 +195,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true,
         "hub_has_P00126IB": true,
         "hub_has_1_27_IPS": true,
@@ -197,8 +211,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-light-sport-390.jpg",
       "width_px": 390,
       "height_px": 10930,
-      "bytes": 767634,
-      "sha256": "e7b3328c79ee8644a778fd44d674cea8e6aec9dcb5ef64e975eddc339aaf094d",
+      "bytes": 772295,
+      "sha256": "43c3dc49bd9117ee93211dbe5e306b44e852976b39987b71c30e20cf3e92a844",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -207,6 +221,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -216,9 +232,9 @@
       "width": 390,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-gyroplanes-390.jpg",
       "width_px": 390,
-      "height_px": 9293,
-      "bytes": 629247,
-      "sha256": "037ee35b46975159a50b478dd0cc5728f2820ad4c23d5f175bac3e8fb262d082",
+      "height_px": 9346,
+      "bytes": 641180,
+      "sha256": "d33d5044ca1c25fee1ccb77a3e2285dbc59a1eb2940086bac977e848378e8225",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -227,6 +243,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -237,8 +255,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-ultralights-390.jpg",
       "width_px": 390,
       "height_px": 9387,
-      "bytes": 655313,
-      "sha256": "dee3459896c525c2bc523c7805cbfc47245e973f9ac8a4229f4948507d2d6200",
+      "bytes": 658423,
+      "sha256": "42029f94a673486878e4e9361aced11806c2f95a77fdfe37031340049d8e1500",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -247,6 +265,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -257,8 +277,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-experimental-390.jpg",
       "width_px": 390,
       "height_px": 12509,
-      "bytes": 875159,
-      "sha256": "f49a471735386fc088890f04b1939a541462b263c1b7b89ea7859cd39caed85a",
+      "bytes": 880810,
+      "sha256": "af5e759c6d94db79b1c37396c6e3427dd5930f222d8e92c6a7a7306f0b7ff237",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -267,6 +287,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -277,8 +299,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-specialized-390.jpg",
       "width_px": 390,
       "height_px": 9994,
-      "bytes": 669965,
-      "sha256": "404a52a6a5b027650037dbfc4fd91a102095c62ce611feb0d626ab1fcc808757",
+      "bytes": 672930,
+      "sha256": "299b9d877cc684a8e37f13a692d5cb6af5db518c8733d445080acac378e863df",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -287,6 +309,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -296,9 +320,9 @@
       "width": 768,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-dealer-support-768.jpg",
       "width_px": 768,
-      "height_px": 11135,
-      "bytes": 1070868,
-      "sha256": "6e377c74965065ed1ca3fec78651405b407941cae63399a6e828bf881855ca27",
+      "height_px": 11185,
+      "bytes": 1053111,
+      "sha256": "21b2a110ad166b4c2f3be8e3238b36e3aaefed855312ba7c1cc7555acb6e45ea",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -307,6 +331,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true,
         "hub_has_P00126IB": true,
         "hub_has_1_27_IPS": true,
@@ -321,8 +347,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-light-sport-768.jpg",
       "width_px": 768,
       "height_px": 8934,
-      "bytes": 899813,
-      "sha256": "e41c542631a7291793901324aeadbd5748f42df84cf13f65f9d8c451b6bcd03f",
+      "bytes": 905101,
+      "sha256": "0505903a2c636daaee6fd2516615124482eefea7dac01a09d1bf6630069654d7",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -331,6 +357,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -340,9 +368,9 @@
       "width": 768,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-gyroplanes-768.jpg",
       "width_px": 768,
-      "height_px": 7597,
-      "bytes": 748563,
-      "sha256": "24aa998e5ee644d113b8f6f09c3fa8d8ad5d901f6e2eeb4f465b312d41ed623b",
+      "height_px": 7653,
+      "bytes": 759127,
+      "sha256": "85ed3306a8c729456703e49e336e0fb50f72ed91c73257b50a240be92c1709aa",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -351,6 +379,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -361,8 +391,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-ultralights-768.jpg",
       "width_px": 768,
       "height_px": 7517,
-      "bytes": 771431,
-      "sha256": "fb4f492585c927734590800f98221e9fb14328a890be13c4000cf2b0d61b8496",
+      "bytes": 775575,
+      "sha256": "02151ec5471b181d14e86616b4e82e9a230de86fc5e9c494e8ab62de5996871b",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -371,6 +401,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -380,9 +412,9 @@
       "width": 768,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-experimental-768.jpg",
       "width_px": 768,
-      "height_px": 9595,
-      "bytes": 1012720,
-      "sha256": "9a62db00779dc91b9720fd4a277e0da0c14a2861bb2cb4a7d4526e05f5933364",
+      "height_px": 10608,
+      "bytes": 1048835,
+      "sha256": "b0b640695bea59d470b8aa8b68b8f57943ff495b577eede4269d1687e97f31cb",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -391,6 +423,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -401,8 +435,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-specialized-768.jpg",
       "width_px": 768,
       "height_px": 7985,
-      "bytes": 802679,
-      "sha256": "3ec5cee9b769fb99b355dd4d69e20b400b9617bdf94414c2f9af288515c78ed8",
+      "bytes": 806741,
+      "sha256": "add7e3c3cdf50ce35e0fa32ccdec2986fb7dd5483b4078c9b78e6b0983790241",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -411,6 +445,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -420,9 +456,9 @@
       "width": 1024,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-dealer-support-1024.jpg",
       "width_px": 1024,
-      "height_px": 9317,
-      "bytes": 1162207,
-      "sha256": "13ba646197d933898d3789f8607ab0339069f4f5df8dc307b64f07c6bceed33d",
+      "height_px": 9029,
+      "bytes": 1155545,
+      "sha256": "02e20c43aa9a90670fadb0c8645f1c1d40d1720ddf31fcc5c62d6bea96984020",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -431,6 +467,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true,
         "hub_has_P00126IB": true,
         "hub_has_1_27_IPS": true,
@@ -445,8 +483,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-light-sport-1024.jpg",
       "width_px": 1024,
       "height_px": 8215,
-      "bytes": 959086,
-      "sha256": "b5881f83ccfc665efa78223380312817c1f36403ed3471352601f82f3b098646",
+      "bytes": 964907,
+      "sha256": "6e7df295a527a87975fc85385e55c3aeb171271c18cc9223cb812790d6ceefc4",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -455,6 +493,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -465,8 +505,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-specialized-1024.jpg",
       "width_px": 1024,
       "height_px": 7361,
-      "bytes": 855573,
-      "sha256": "a69d5030295180a93f8fe2ac7423c9230b0cd9b65d77a0c2ebf637efd0f07218",
+      "bytes": 859476,
+      "sha256": "4726277774227249bd9af887c685590eacde6c6b6bb745babcba3ff1f1661e5e",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -475,6 +515,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -484,9 +526,9 @@
       "width": 1440,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-dealer-support-1440.jpg",
       "width_px": 1440,
-      "height_px": 9943,
-      "bytes": 1484046,
-      "sha256": "5d70bd6a6aac0a54df87b3ea3a95262029ee065dede497a4c835f36289333274",
+      "height_px": 9904,
+      "bytes": 1488345,
+      "sha256": "2df2605c938a9991d75fa2d359f7a66f646c7069f519ce4d1fbfeab880974c36",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -495,6 +537,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true,
         "hub_has_P00126IB": true,
         "hub_has_1_27_IPS": true,
@@ -509,8 +553,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-light-sport-1440.jpg",
       "width_px": 1440,
       "height_px": 7978,
-      "bytes": 1093478,
-      "sha256": "f1d7d3ee3749a7f480dd2ac7e0e88d9abe83d70ca964efa2de58cad7dcdf78a7",
+      "bytes": 1098928,
+      "sha256": "d62ca2d6fb71ff132e3161cf4a7d4ed40554244403eeed9104ae9cef1b441be3",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -519,6 +563,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -528,9 +574,9 @@
       "width": 1440,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-gyroplanes-1440.jpg",
       "width_px": 1440,
-      "height_px": 7247,
-      "bytes": 952361,
-      "sha256": "a29cbb407bccac21bc4258ecdb0989a2a0f38603f3c5402d3e99596e0a16dbea",
+      "height_px": 7303,
+      "bytes": 968772,
+      "sha256": "3c35b70a98c854df06c563ba2162c03ff26f1c91850ed61fdcd07169c6ebc9df",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -539,6 +585,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -549,8 +597,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-ultralights-1440.jpg",
       "width_px": 1440,
       "height_px": 7108,
-      "bytes": 967857,
-      "sha256": "82c602b474b99b6d04ea19cb6f22f193c11c324b9998ba824dd1df56b858103e",
+      "bytes": 972136,
+      "sha256": "33909bded9758eff72e79bb586de90851a3bd3365502a9a19ee80a028530a523",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -559,6 +607,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -568,9 +618,9 @@
       "width": 1440,
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-experimental-1440.jpg",
       "width_px": 1440,
-      "height_px": 9486,
-      "bytes": 1228454,
-      "sha256": "1f264b195d8801033005d56e3435a5a56338c34ac985d601a77c69175a8192be",
+      "height_px": 9359,
+      "bytes": 1258440,
+      "sha256": "dcf902f0a1f9dd05354ac5661e5ecfad2afdb18202bd0ca6f139eaf108f43245",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -579,6 +629,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     },
@@ -589,8 +641,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-specialized-1440.jpg",
       "width_px": 1440,
       "height_px": 7856,
-      "bytes": 1009725,
-      "sha256": "661f2f5776d55d10579c9c88406e6b4372bfcf051fca746e796f809f332c4b91",
+      "bytes": 1014165,
+      "sha256": "981c2bc5e380dfeebb6f886ba8c62867f8817fb81ad0b9107fd24a3e495a6eec",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -599,6 +651,8 @@
         "six_market_nav_links": true,
         "primary_cta_links_to_request": true,
         "product_media_contained": true,
+        "copy_readable_width": true,
+        "hub_gutters_ok": true,
         "market_nav_in_mobile_fold": true
       }
     }
@@ -610,8 +664,8 @@
       "file": "docs/eprops-national-market/review-p3/folds/e-props-dealer-support-390-fold.jpg",
       "width_px": 390,
       "height_px": 844,
-      "bytes": 72321,
-      "sha256": "276ba41de1f8a1f7cf5840a44c2f3f064dd3d0874fcc17a60e8c59a5f5915b19"
+      "bytes": 71749,
+      "sha256": "9c669322b475d62c6747e7f1fec7da7320e87c3609ba3524adf1bb6b9dd8e462"
     },
     {
       "route": "/e-props-light-sport",
@@ -619,8 +673,8 @@
       "file": "docs/eprops-national-market/review-p3/folds/e-props-light-sport-390-fold.jpg",
       "width_px": 390,
       "height_px": 844,
-      "bytes": 74492,
-      "sha256": "d5c3c146125bdd9f88437c5eb032fba9d76bdabda844c39f786d08b51e982c88"
+      "bytes": 74215,
+      "sha256": "628d8639674470bcd46f333af99de5f295a84a216302fd8bb87859ffe09d6f09"
     },
     {
       "route": "/e-props-gyroplanes",
@@ -628,8 +682,8 @@
       "file": "docs/eprops-national-market/review-p3/folds/e-props-gyroplanes-390-fold.jpg",
       "width_px": 390,
       "height_px": 844,
-      "bytes": 71540,
-      "sha256": "aa6bd67148a18744d43883989d7a17fb12526ca7b77179323a88c0991bf0c3ca"
+      "bytes": 71245,
+      "sha256": "19a1c8b3df186654f6aebec49656aa0427b9f149f20d7365aa45c5326cde5c85"
     },
     {
       "route": "/e-props-ultralights",
@@ -637,8 +691,8 @@
       "file": "docs/eprops-national-market/review-p3/folds/e-props-ultralights-390-fold.jpg",
       "width_px": 390,
       "height_px": 844,
-      "bytes": 72398,
-      "sha256": "09623a5080a1218c9118f6617a6c1dc81d156a2999e6b8bc1ae0223953125798"
+      "bytes": 71893,
+      "sha256": "d8d954603a6689ddbc74112f7841e57e26cd7fb63f51566d2d37ee26ff790102"
     },
     {
       "route": "/e-props-experimental",
@@ -646,8 +700,8 @@
       "file": "docs/eprops-national-market/review-p3/folds/e-props-experimental-390-fold.jpg",
       "width_px": 390,
       "height_px": 844,
-      "bytes": 75626,
-      "sha256": "ebb3a44165b804728dd5d3e28a62fbcf13ce9fd4c1af790fb37b67ceafc59b42"
+      "bytes": 75378,
+      "sha256": "e6c18e57787af655d49301b518d16f6960a107ee11ecd578c0861e5513fd7345"
     },
     {
       "route": "/e-props-specialized",
@@ -655,8 +709,8 @@
       "file": "docs/eprops-national-market/review-p3/folds/e-props-specialized-390-fold.jpg",
       "width_px": 390,
       "height_px": 844,
-      "bytes": 76177,
-      "sha256": "e37ec379b3467fd7f116d19a1b7627dc88ec2733c00b6abc599594c6f3432de1"
+      "bytes": 75821,
+      "sha256": "0843196fd3241b14ce6e4dabe11b868671b3c32f59f7bfa48934bf7e83461015"
     },
     {
       "route": "/e-props-dealer-support",
@@ -732,7 +786,7 @@
     "h1_top": 369,
     "cta_top": 564,
     "first_market_link_top": 649,
-    "first_market_tile_top": 5847,
+    "first_market_tile_top": 5830,
     "limit": 1266,
     "within_1_5_viewport_heights": true,
     "status": "PASS"
@@ -742,7 +796,7 @@
     "h1_top": 364,
     "cta_top": 644,
     "first_market_link_top": 765,
-    "first_market_tile_top": 5259,
+    "first_market_tile_top": 5221,
     "limit": 1350,
     "within_1_5_viewport_heights": true,
     "status": "PASS"
