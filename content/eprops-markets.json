@@ -391,7 +391,7 @@
       "authorization_heading": "Operating limitations and the approval path",
       "authorization": "Start with the operating limitations and the aircraft's records. They set what a propeller change requires, what must be recorded, and whether a new flight-test period applies. If the aircraft is type-certificated rather than experimental, the certified-aircraft path on our E-PROPS overview page applies instead, and approval of a propeller design is not approval of its installation on a particular aircraft. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
       "evidence_heading": "Experimental work evidence",
-      "evidence_none": "We have not yet published an experimental-aircraft or direct-drive E-PROPS installation by Lima Charlie Aero here. The ASCALON and factory aircraft photographs on this page are E-PROPS manufacturer images, not LCA installations; E-PROPS identifies the PENA Bilouis as its ASCALON test aircraft. Technical values remain provisional where the manual does.",
+      "evidence_none": null,
       "questions": [
         "What do your operating limitations require after a propeller change, and does a new flight-test period apply?",
         "Is the engine geared or direct drive, and exactly which model and variant is it?",
@@ -445,14 +445,7 @@
     "topic": "eprops",
     "last_modified": "2026-12-18",
     "hero_id": null,
-    "proof": [
-      {
-        "proof_id": "eprops-blades-box-documents",
-        "src": "assets/images/proof/eprops-blades-box-documents.webp",
-        "alt": "Three sleeved E-PROPS blades beside a shipping carton and customs pouch",
-        "caption": "LCA work record · Sleeved blades, shipping documents and the carton are kept together for a return. Packing and documentation context only; not a specialized-aircraft installation."
-      }
-    ],
+    "proof": [],
     "eprops": {
       "market": "specialized",
       "nav_label": "Specialized",
@@ -501,7 +494,7 @@
       "authorization_heading": "Approval paths differ by aircraft",
       "authorization": "Tugs, motorgliders and trikes may be type-certificated, light-sport or experimental, depending on the aircraft. The approval path follows the aircraft, not its mission, so we confirm it before quoting. For a type-certificated aircraft, the certified-aircraft path on our E-PROPS overview page applies, and approval of a propeller design is not approval of its installation on a particular aircraft. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
       "evidence_heading": "Specialized work evidence",
-      "evidence_none": "We have not yet published a motorglider, glider tug or trike installation by Lima Charlie Aero here. The ICON and STOL aircraft photographs are E-PROPS manufacturer application images, not LCA installations or fitment claims. The blade, carton and document image is an LCA work record from a propeller return.",
+      "evidence_none": "We have not yet published a motorglider, glider tug or trike installation by Lima Charlie Aero here. The ICON and STOL aircraft photographs are E-PROPS manufacturer application images, not LCA installations or fitment claims.",
       "questions": [
         "What is the aircraft's main job: towing, soaring, touring or training?",
         "For a tug, what glider weights and tow speeds do you fly, and how do engine temperatures behave in a tow climb now?",
@@ -538,6 +531,101 @@
         [
           "/rotax-gearbox-propeller-vibration",
           "ROTAX propeller vibration and gearbox concerns"
+        ]
+      ]
+    }
+  },
+  "e-props-warranty": {
+    "title": "E-PROPS Warranty Work: Damage Intake, Factory Claim and Return",
+    "heading": "E-PROPS warranty work",
+    "description": "How Lima Charlie Aero handles a damaged or questionable E-PROPS propeller: intake, documentation, a factory-routed claim, the manufacturer's decision and the return.",
+    "intro": "When an E-PROPS propeller is damaged or a question arises about it, the path runs through the manufacturer. Lima Charlie Aero collects the aircraft, configuration and condition details, organizes the claim with photographs and documentation, and routes it to E-PROPS. E-PROPS evaluates the case and determines any remedy. This page shows how that work is documented, using redacted records from a propeller return. It is not a warranty promise: the manufacturer decides, and outcomes depend on the case.",
+    "topic": "eprops",
+    "last_modified": "2026-12-18",
+    "hero_id": "eprops-blades-box-documents",
+    "hero_caption": "LCA work record · Sleeved blades, shipping documents and the carton are kept together for a return. Packing and documentation context only.",
+    "hero_alt": "Three sleeved E-PROPS blades beside a shipping carton and customs pouch",
+    "proof": [
+      {
+        "proof_id": "eprops-blade-damage-closeup-800",
+        "src": "assets/images/proof/eprops-blade-damage-closeup-800.webp",
+        "alt": "Close view of visible propeller blade surface damage",
+        "caption": "LCA work record · The close view shows the damaged surface at the blade edge, the kind of condition intake starts from."
+      },
+      {
+        "proof_id": "eprops-engineering-packet-fanout-1200-clean",
+        "src": "assets/images/proof/eprops-engineering-packet-fanout-1200-clean.webp",
+        "alt": "E-PROPS engineering packet and compatibility statement",
+        "caption": "LCA job-file record (manufacturer document, redacted) · Configuration and compatibility documentation travels with the claim; issuer details, signature and stamp are masked."
+      },
+      {
+        "proof_id": "eprops-install-checklist-preview-1200",
+        "src": "assets/images/proof/eprops-install-checklist-preview-1200.webp",
+        "alt": "Installation and verification checklist",
+        "caption": "LCA job-file record (manufacturer document, redacted) · The kind of verification record kept with the work; registration and serial values are masked."
+      }
+    ],
+    "eprops": {
+      "market": "warranty",
+      "nav_label": "Warranty work",
+      "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
+      "hero_points": [
+        "Intake, documentation and a factory-routed claim, step by step",
+        "Redacted records from a documented propeller return",
+        "The manufacturer evaluates and decides; LCA does not promise an outcome"
+      ],
+      "journey_heading": "How a warranty case moves",
+      "journey": [
+        {
+          "title": "Damage or concern intake",
+          "text": "You send the aircraft, engine and propeller details, the condition you are seeing and photographs. We start from what is documented, not from an assumption."
+        },
+        {
+          "title": "Serial, configuration and documentation",
+          "text": "We collect the serial and configuration records, the installation history and the paperwork that identifies the propeller. Private values are masked in anything we publish."
+        },
+        {
+          "title": "LCA collects, organizes and routes the claim",
+          "text": "We organize the claim with the photographs and documentation and route it to E-PROPS. Sleeves, documents and the carton stay together so the return stays traceable."
+        },
+        {
+          "title": "The manufacturer evaluates and determines the remedy",
+          "text": "E-PROPS evaluates the case and determines any remedy. That decision belongs to the manufacturer; we do not decide it and we do not promise it in advance."
+        },
+        {
+          "title": "Return and next steps",
+          "text": "The return and any follow-up work are documented as they happen. What is verified is written down; what is not yet known is left open."
+        }
+      ],
+      "evidence_heading": "From a documented propeller return",
+      "evidence_none": null,
+      "limits": "This page is not a warranty promise and not an unconditional guarantee. E-PROPS evaluates each case and determines any remedy; outcomes depend on the manufacturer's decision and the specifics of the case. Lima Charlie Aero does not decide warranty outcomes, does not publish private customer information, and does not present a claimed result as a guaranteed one. Any guarantee wording must match the actual documented LCA and factory terms in force.",
+      "questions": [
+        "What is the propeller model, serial and configuration, and where are those records?",
+        "What damage or condition is visible, and how did it occur?",
+        "What installation and service history is documented?",
+        "What photographs and paperwork can you provide?",
+        "Is the aircraft under a manufacturer or inspector process that also needs to see the claim?"
+      ],
+      "send": [
+        "Propeller model, serial and configuration records",
+        "Aircraft and engine make, model and installation history",
+        "Clear photographs of the damage or condition",
+        "Any existing correspondence with the manufacturer or inspector",
+        "How and when the propeller was last inspected or worked on"
+      ],
+      "links": [
+        [
+          "/e-props-dealer-support",
+          "E-PROPS overview and shop support"
+        ],
+        [
+          "/rotax-gearbox-propeller-vibration",
+          "ROTAX propeller vibration and gearbox concerns"
+        ],
+        [
+          "/aircraft-records-review",
+          "Aircraft records review"
         ]
       ]
     }

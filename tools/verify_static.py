@@ -19,7 +19,7 @@ except ValueError as error:
 expected.update({'our-work.html','rotax-915-tbo-extension.html'})
 eprops_routes=[k.strip() for k in (R/'docs/eprops-national-market/ROUTES.txt').read_text().splitlines() if k.strip()]
 expected.update(k+'.html' for k in eprops_routes)
-ck({r['file'] for r in routes}==expected,'46 expected routes');ck(len(routes)==46,'route count');ck(files==json.loads((E/'deployment-manifest.json').read_text()),'frozen output manifest')
+ck({r['file'] for r in routes}==expected,'47 expected routes');ck(len(routes)==47,'route count');ck(files==json.loads((E/'deployment-manifest.json').read_text()),'frozen output manifest')
 ck(not any(p.split('/')[0] in ['docs','baselines','tools','content','evidence','templates','assets-src'] for p in files),'source excluded from public output')
 redirects={l.split()[0]:l.split()[1] for l in (root/'_redirects').read_text().splitlines() if l.strip() and not l.startswith('#')}
 xml=(root/'sitemap.xml').read_text();repetition={x:[] for x in ['Owner information','Unsure where to start?','What happens next','Inspection context','diagnosis and serviceability require aircraft-specific evidence and applicable instructions']};voices={x:0 for x in ['Joe','Joseph','we','our','us','team','technician','shop','Lima Charlie Aero']}

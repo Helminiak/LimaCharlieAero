@@ -1346,20 +1346,20 @@
       },
       {
         "src": "assets/images/proof/gearbox-pocket-wear-1-800.webp",
-        "alt": "Gearbox component surface shown for condition review",
-        "caption": "The gearbox pocket shows wear on its inner surface.",
+        "alt": "Raised dog gear on a gearbox component, shown for condition review",
+        "caption": "The raised dog gear is shown for condition review.",
         "proof_id": "gearbox-pocket-wear-1-800"
       },
       {
         "src": "assets/images/proof/gearbox-pocket-wear-2-800.webp",
-        "alt": "Close view of a gearbox component pocket",
-        "caption": "The close view shows the pocket edge and adjacent surface.",
+        "alt": "Close view of the gearbox pocket edge showing chatter wear",
+        "caption": "Owner-documented gearbox chatter wear at the pocket edge, from idle being too low in this observed case.",
         "proof_id": "gearbox-pocket-wear-2-800"
       },
       {
         "src": "assets/images/proof/gearbox-pocket-wear-3-800.webp",
-        "alt": "Additional angle of a gearbox component",
-        "caption": "This additional angle preserves the observed surface for review.",
+        "alt": "Additional angle of the gearbox pocket showing chatter wear",
+        "caption": "Additional angle of the same owner-documented chatter wear at the pocket edge in this observed case.",
         "proof_id": "gearbox-pocket-wear-3-800"
       },
       {
@@ -1371,7 +1371,7 @@
       {
         "src": "assets/images/proof/dynavibe-kit-secured-seat-800.webp",
         "alt": "DynaVibe measurement equipment secured in an aircraft seat",
-        "caption": "The equipment is secured in the aircraft for measurement work.",
+        "caption": "Diagnostic measurement setup: the DynaVibe equipment is secured in the aircraft seat for measurement work; it is not damage itself.",
         "proof_id": "dynavibe-kit-secured-seat-800"
       }
     ],
@@ -4180,7 +4180,7 @@
     "last_modified": "2026-11-21",
     "intro": "Six aircraft cases follow the evidence from the first question through the work, checks and records. Each identifies the decisions and tests still pending.",
     "limits": "Each case follows one aircraft configuration. The records show which checks were completed and which decisions still belong to the owner or manufacturer.",
-    "hero_id": "gearbox-pocket-wear-1-800",
+    "hero_id": "gearbox-pocket-wear-2-800",
     "empty": {
       "title": "Our Work: Evidence from Light-Sport & Experimental Aircraft",
       "description": "Photographs and measurements from aircraft we have worked on: what was found and how it was documented. Detailed case records are published after the aircraft owner has reviewed them.",

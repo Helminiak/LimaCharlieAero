@@ -69,6 +69,7 @@ MARKETS = [
     {'key': 'e-props-ultralights', 'market': 'ultralights', 'label': 'Ultralights'},
     {'key': 'e-props-experimental', 'market': 'experimental', 'label': 'Experimental'},
     {'key': 'e-props-specialized', 'market': 'specialized', 'label': 'Specialized'},
+    {'key': 'e-props-warranty', 'market': 'warranty', 'label': 'Warranty work'},
 ]
 
 HUB_KEY = 'e-props-dealer-support'
@@ -173,16 +174,20 @@ P3_MARKETS = {
         'h1': 'Behind the pilot,',
         'h1_accent': 'every inch matters.',
         'lead': 'On a gyroplane the propeller shares space with the rotor, mast, keel, tail and the ground at flare. Clearance, rotation direction and vibration get reviewed before diameter or pitch.',
-        'hero': 'eprops-factory-glorieuse-blades',
-        'hero_credit': 'Manufacturer image — E-PROPS · GLORIEUSE blade detail, not a gyroplane installation',
-        'hero_alt': 'E-PROPS carbon-titanium propeller blades shown in three views on grass',
+        'hero': 'eprops-factory-ela10-eclipse',
+        'hero_credit': 'Manufacturer gallery image — E-PROPS · ELA 10 Eclipse gyroplane; not an LCA installation or fitment claim',
+        'hero_alt': 'ELA 10 Eclipse gyroplane with an E-PROPS propeller',
         'section_image': 'eprops-factory-terminator',
         'section_alt': 'E-PROPS Terminator laser-scanning inspection in the factory',
         'section_caption': 'E-PROPS factory inspection · Manufacturer image — E-PROPS',
         'why_h2': 'What a gyroplane asks of its propeller.',
         'range_h2': 'Start with clearance, rotation and loading.',
         'range_lead': 'Gyroplane configurations are reviewed individually. E-PROPS lists DURANDAL and EXCALIBUR for geared applications; both are tractor listings in published E-PROPS material, so pusher fitment needs separate review. Direct-drive pusher options such as CLARENT/BELISANDRE are under development, not released.',
-        'family_images': {'durandal': 'eprops-durandal', 'excalibur': 'eprops-factory-marco'},
+        'family_images': {'durandal': 'eprops-factory-magni-m16', 'excalibur': 'eprops-factory-cavalon'},
+        'family_credits': {
+            'durandal': 'Application photo · Manufacturer gallery image — E-PROPS; Magni M16 gyroplane, not a fitment claim',
+            'excalibur': 'Application photo · Manufacturer gallery image — E-PROPS; Cavalon autogyro, not a fitment claim',
+        },
         'final_h2': 'Tell us about your gyroplane.',
         'final_p': 'Send the model, engine, gearbox, propeller diameter and clearance photos. We will tell you what needs checking before a quote.',
         'proof_extra': [],
@@ -192,9 +197,9 @@ P3_MARKETS = {
         'h1': 'Every pound counts.',
         'h1_accent': 'So does every RPM.',
         'lead': 'Part 103 and lightweight aircraft reward low mass and careful diameter choices. The propeller, hub, spinner and bolts all count — and each aircraft’s limitations and rules are checked individually.',
-        'hero': 'eprops-factory-skyranger-flight',
-        'hero_credit': 'Manufacturer image — E-PROPS · factory SkyRanger flight-test aircraft, not LCA work',
-        'hero_alt': 'E-PROPS SkyRanger flight-test aircraft with a three-blade carbon propeller on grass',
+        'hero': 'eprops-factory-spacek-sd1',
+        'hero_credit': 'Manufacturer gallery image — E-PROPS · Spacek SD1 lightweight aircraft; not an LCA installation; European lightweight/ultralight category, US Part 103 eligibility not asserted',
+        'hero_alt': 'Spacek SD1 lightweight aircraft with an E-PROPS propeller',
         'section_image': 'eprops-factory-bilouis',
         'section_alt': 'White and yellow PENA Bilouis factory flight-test aircraft with a carbon propeller',
         'section_caption': 'E-PROPS flight-test aircraft · Manufacturer image — E-PROPS; factory aircraft, not an LCA installation',
@@ -223,7 +228,14 @@ P3_MARKETS = {
         'family_images': {'durandal': 'eprops-durandal', 'excalibur': 'eprops-factory-marco', 'glorieuse': 'eprops-glorieuse-916', 'ascalon': 'eprops-factory-ascalon3', 'vorpaline': ''},
         'final_h2': 'Tell us what you built.',
         'final_p': 'Send the airframe, engine, gearbox or direct-drive setup, operating limitations and what you want from the propeller.',
-        'proof_extra': [('eprops-factory-pitts-elias', 'Pitts aerobatic aircraft instrumented with the E-PROPS ELIAS flight-test system · Manufacturer image — E-PROPS')],
+        'proof_extra': [],
+        'evidence_feature': {
+            'eyebrow': 'From the E-PROPS factory',
+            'h2': 'Factory flight-test aircraft.',
+            'image': 'eprops-factory-pitts-elias',
+            'alt': 'Pitts aerobatic aircraft instrumented with the E-PROPS ELIAS flight-test system',
+            'caption': 'Experimental — Pitts aircraft, manufacturer image — E-PROPS',
+        },
     },
     'specialized': {
         'kicker': 'E-PROPS for motorgliders, tugs, trikes & special missions',
@@ -245,6 +257,83 @@ P3_MARKETS = {
         'proof_extra': [],
     },
 }
+
+
+P3_WARRANTY = {
+    'kicker': 'E-PROPS warranty work · Damage, claim and return',
+    'h1': 'When a propeller needs a closer look,',
+    'h1_accent': 'the path runs through the factory.',
+    'lead': 'Lima Charlie Aero collects the details, organizes the claim with photographs and documentation, and routes it to E-PROPS. The manufacturer evaluates the case and decides. This page shows how that work is documented — not a warranty promise.',
+    'hero': 'eprops-blades-box-documents',
+    'hero_alt': 'Three sleeved E-PROPS blades beside a shipping carton and customs pouch',
+    'hero_credit': 'LCA work record · Sleeved blades, shipping documents and the carton kept together for a return. Packing context only.',
+    'journey_eyebrow': 'The warranty journey',
+    'journey_h2': 'How a warranty case moves.',
+    'journey_intro': 'Five steps, documented as they happen. The manufacturer decides the remedy; we do not promise an outcome.',
+    'evidence_eyebrow': 'Redacted records',
+    'evidence_h2': 'From a documented propeller return.',
+    'limits_h2': 'What this page does not promise.',
+}
+
+
+def warranty_page(key, p, pages, site, images, cases, notices):
+    e = p['eprops']
+    cfg = P3_WARRANTY
+    out = '<div class="ep3 ep3-market ep3-warranty">'
+    out += (
+        f'<section class="ep3-hero ep3-hero-market">'
+        f'<figure class="ep3-hero-media">{fimg(images, cfg["hero"], alt=cfg["hero_alt"], cls="ep3-hero-img", eager=True, sizes="100vw", role="hero")}</figure>'
+        f'<div class="ep3-wrap ep3-hero-copy">'
+        f'<p class="ep3-crumb"><a href="/">Home</a> / <a href="/e-props-dealer-support">E-PROPS</a> / {E(e["nav_label"])}</p>'
+        f'<p class="ep3-eyebrow">{E(cfg["kicker"])}</p>'
+        f'<h1>{E(cfg["h1"])} <em>{E(cfg["h1_accent"])}</em></h1>'
+        f'<p class="ep3-lead">{E(cfg["lead"])}</p>'
+        f'{cta("warranty", site, secondary=("#journey", "See the journey"))}'
+        f'<p class="ep3-credit">{E(cfg["hero_credit"])}</p>'
+        f'</div></section>'
+    )
+    out += market_nav('warranty')
+    # Journey — reuse the lens-card grid
+    journey_cards = ''
+    for i, step in enumerate(e.get('journey', [])):
+        journey_cards += (f'<article class="ep3-lens-card"><span class="ep3-num">{i + 1:02d}</span><h3>{E(step["title"])}</h3>'
+                          f'<p>{E(step["text"])}</p></article>')
+    out += (
+        f'<section class="ep3-why ep3-why-market ep3-pad" id="journey"><div class="ep3-wrap"><div class="ep3-why-head">'
+        f'<p class="ep3-eyebrow">{E(cfg["journey_eyebrow"])}</p><h2>{E(cfg["journey_h2"])}</h2></div>'
+        f'<div class="ep3-lenses">{journey_cards}</div>'
+        f'<p class="ep3-credit">{E(cfg["journey_intro"])}</p></div></section>'
+    )
+    # Evidence gallery (warranty proof assets, excluding the hero)
+    used = {cfg.get('hero')}
+    ev = ''
+    for item in p.get('proof', []):
+        pid = item['proof_id']
+        if pid in used or pid not in images.registry:
+            continue
+        used.add(pid)
+        ev += proof_figure(images, pid, item.get('caption'), 'ep3-doc')
+    if ev:
+        out += (
+            f'<section class="ep3-sand ep3-pad"><div class="ep3-wrap"><p class="ep3-eyebrow">{E(cfg["evidence_eyebrow"])}</p>'
+            f'<h2>{E(cfg["evidence_h2"])}</h2><div class="ep3-docs">{ev}</div></div></section>'
+        )
+    # Limits / honesty — factory decision authority
+    out += (
+        f'<section class="ep3-auth" id="limits"><div class="ep3-wrap"><p class="ep3-eyebrow">Factory decision authority</p>'
+        f'<h2>{E(cfg["limits_h2"])}</h2><p>{E(e.get("limits", ""))}</p>'
+        f'{cta("warranty", site, secondary=("/e-props-dealer-support", "All E-PROPS markets"))}</div></section>'
+    )
+    # Questions & send
+    out += (
+        f'<section class="ep3-why ep3-pad"><div class="ep3-wrap ep3-split">'
+        f'<div><p class="ep3-eyebrow">Before you send a propeller in</p><h2>Good questions to settle first.</h2>'
+        f'<ol class="ep3-questions">' + ''.join(f'<li>{E(q)}</li>' for q in e.get('questions', [])) + '</ol></div>'
+        f'<div><p class="ep3-eyebrow">What to send us</p><h2>Make the first reply useful.</h2>'
+        f'<ul class="ep3-check">' + ''.join(f'<li>{E(s)}</li>' for s in e.get('send', [])) + '</ul>'
+        f'{cta("warranty", site, secondary=("#journey", "See the journey"))}</div></div></section>'
+    )
+    return out + '</div>'
 
 
 def _srcset(images, src, w):
@@ -316,8 +405,9 @@ def spec_table(family_ids):
     )
 
 
-def family_cards(ids, images, overrides=None, local_anchor=False):
+def family_cards(ids, images, overrides=None, local_anchor=False, credits=None):
     overrides = overrides or {}
+    credits = credits or {}
     out = ''
     for fid in ids:
         f = FAMILIES[fid]
@@ -327,7 +417,8 @@ def family_cards(ids, images, overrides=None, local_anchor=False):
             fi = fimg(images, img_id, cls='ep3-frame-img', sizes='(max-width:760px) 100vw, 50vw')
             media = '<div class="ep3-frame-media-wrap"><figure class="ep3-frame-media">' + fi + '</figure></div>'
         facts = ''.join(f'<li>{E(x)}</li>' for x in f['facts'])
-        credit = f'<p class="ep3-credit">{E(f["credit"])}</p>' if f['credit'] else ''
+        credit_text = credits.get(fid, f['credit'])
+        credit = f'<p class="ep3-credit">{E(credit_text)}</p>' if credit_text else ''
         href = '#approval' if local_anchor else safe_link(f['link'])
         label = 'Fitment & approval on this page' if local_anchor else f['link_label']
         out += (
@@ -416,8 +507,21 @@ def hub_page(key, p, pages, site, images, cases, notices):
         f'<section class="ep3-sand ep3-pad" id="markets"><div class="ep3-wrap">'
         f'<p class="ep3-eyebrow">{E(h["markets_eyebrow"])}</p><h2>{E(h["markets_h2"])}</h2>'
         f'<div class="ep3-mosaic">{tiles}</div>'
-        f'<p class="ep3-credit">Manufacturer images — E-PROPS. Market names help you navigate; they do not state any aircraft’s category or eligibility.</p>'
+        f'<p class="ep3-warranty-cta"><a href="{safe_link("/e-props-warranty")}">Propeller damage, a return or a warranty question? Follow the Warranty work page &rarr;</a></p>'
+        f'<p class="ep3-credit">Manufacturer images — E-PROPS. Market names help you navigate; they do not state any aircraft&rsquo;s category or eligibility.</p>'
         f'</div></section>'
+    )
+    # DynaVibe — prominent LCA measurement service, immediately after the market mosaic
+    out += (
+        f'<section class="ep3-dyna"><div class="ep3-wrap">'
+        f'<div class="ep3-dyna-figs">{proof_figure(images, MEASURE_BEFORE_ID, MEASURE_BEFORE_CAPTION, "ep3-dyna-fig")}'
+        f'{proof_figure(images, MEASURE_AFTER_ID, MEASURE_AFTER_CAPTION, "ep3-dyna-fig")}</div>'
+        f'<div class="ep3-dyna-copy"><p class="ep3-eyebrow">LCA balancing &amp; measurement service · owner-attested chronology</p>'
+        f'<h2>We measure, then we write it down.</h2>'
+        f'<p><strong>1.27 IPS before the work. 0.04 IPS after the same work &mdash; an approximately 97% reduction in the measured IPS reading.</strong> '
+        f'This is an LCA balancing and measurement service, separate from E-PROPS product performance; it is not presented as an E-PROPS propeller comparison. '
+        f'The sequence is owner-attested. The aircraft, measurement conditions and the work between readings are not published here. '
+        f'This is one measured example, not a promised result, a safety approval or proof of a single cause, and it is not attributed to a propeller change.</p></div></div></section>'
     )
     # Why LCA
     why_items = ''
@@ -428,17 +532,6 @@ def hub_page(key, p, pages, site, images, cases, notices):
         f'<section class="ep3-why ep3-pad"><div class="ep3-wrap"><div>'
         f'<p class="ep3-eyebrow">{E(h["why_eyebrow"])}</p><h2>{E(h["why_h2"])}</h2><p class="ep3-lead">{E(h["why_lead"])}</p>'
         f'{cta("overview", site, secondary=("/contact", "Contact the shop"))}</div><ol>{why_items}</ol></div></section>'
-    )
-    # DynaVibe
-    out += (
-        f'<section class="ep3-dyna"><div class="ep3-wrap">'
-        f'<div class="ep3-dyna-figs">{proof_figure(images, MEASURE_BEFORE_ID, MEASURE_BEFORE_CAPTION, "ep3-dyna-fig")}'
-        f'{proof_figure(images, MEASURE_AFTER_ID, MEASURE_AFTER_CAPTION, "ep3-dyna-fig")}</div>'
-        f'<div class="ep3-dyna-copy"><p class="ep3-eyebrow">LCA measurement · owner-attested chronology</p>'
-        f'<h2>We measure, then we write it down.</h2>'
-        f'<p><strong>1.27 IPS before the work. 0.04 IPS after the same work — an approximately 97% reduction in the measured IPS reading.</strong> '
-        f'The sequence is owner-attested. The aircraft, measurement conditions and the work between readings are not published here. '
-        f'This is one measured example, not a promised result, a safety approval or proof of a single cause, and it is not attributed to a propeller change.</p></div></div></section>'
     )
     # Work docs
     work = []
@@ -492,7 +585,7 @@ def market_families(e, cfg, images):
     return (
         f'<section class="ep3-sand ep3-pad" id="range"><div class="ep3-wrap ep3-range-head">'
         f'<div><p class="ep3-eyebrow">The propellers</p><h2>{E(cfg["range_h2"])}</h2></div><p>{E(cfg["range_lead"])}</p></div>'
-        f'<div class="ep3-family-grid{four}">{family_cards(fams, images, cfg.get("family_images", {}), local_anchor=True)}</div>'
+        f'<div class="ep3-family-grid{four}">{family_cards(fams, images, cfg.get("family_images", {}), local_anchor=True, credits=cfg.get("family_credits"))}</div>'
         f'<div class="ep3-wrap"><p class="ep3-credit">Manufacturer figures from E-PROPS product, data-sheet, TBO and design pages, accessed 18 December 2026. '
         f'Certified EPGU3 limits: TBO 2,000 h or 84 months, life limit 4,000 h; geared engines only. '
         f'<a href="#tech">Technical details</a></p></div></section>'
@@ -551,30 +644,39 @@ def market_page(key, p, pages, site, images, cases, notices):
         f'<h2>{E(e["authorization_heading"])}</h2><p>{E(e["authorization"])}</p>'
         f'{cta(market, site, secondary=("/e-props-dealer-support", "All E-PROPS markets"))}</div></section>'
     )
-    # Evidence / proof
-    ev = ''
-    # avoid repeating subjects already shown on this page
-    used = {cfg.get('hero'), cfg.get('section_image')}
-    used.update(cfg.get('family_images', {}).values())
-    for item in p.get('proof', []):
-        pid = item['proof_id']
-        if pid in used or pid in images.registry and pid == p.get('hero_id'):
-            continue
-        if pid in images.registry:
-            used.add(pid)
-            ev += proof_figure(images, pid, item.get('caption'), 'ep3-doc')
-    for pid, cap in cfg.get('proof_extra', []):
-        if pid not in used and pid in images.registry:
-            used.add(pid)
-            ev += proof_figure(images, pid, cap, 'ep3-doc')
-    ev_block = (f'<div class="ep3-docs">{ev}</div>' if ev else '')
-    if e.get('evidence_none'):
-        ev_block += f'<p class="ep3-evidence-none">{E(e["evidence_none"])}</p>'
-    compact = '' if ev else ' ep3-evidence-compact'
-    out += (
-        f'<section class="ep3-sand ep3-pad{compact}"><div class="ep3-wrap"><p class="ep3-eyebrow">Records &amp; proof</p>'
-        f'<h2>{E(e["evidence_heading"])}</h2>{ev_block}</div></section>'
-    )
+    # Evidence / proof — or a clean factory feature when configured (Experimental)
+    feat = cfg.get('evidence_feature')
+    if feat and feat.get('image') in images.registry:
+        feat_fig = (f'<figure class="ep3-section-fig">{fimg(images, feat["image"], alt=feat.get("alt", ""), cls="ep3-section-img", sizes="(max-width:760px) 100vw, 40vw")}'
+                    f'<figcaption>{E(feat.get("caption", ""))}</figcaption></figure>')
+        out += (
+            f'<section class="ep3-sand ep3-pad"><div class="ep3-wrap ep3-why-head"><div>'
+            f'<p class="ep3-eyebrow">{E(feat.get("eyebrow", "From the factory"))}</p><h2>{E(feat.get("h2", ""))}</h2></div>{feat_fig}</div></section>'
+        )
+    else:
+        ev = ''
+        # avoid repeating subjects already shown on this page
+        used = {cfg.get('hero'), cfg.get('section_image')}
+        used.update(cfg.get('family_images', {}).values())
+        for item in p.get('proof', []):
+            pid = item['proof_id']
+            if pid in used or pid in images.registry and pid == p.get('hero_id'):
+                continue
+            if pid in images.registry:
+                used.add(pid)
+                ev += proof_figure(images, pid, item.get('caption'), 'ep3-doc')
+        for pid, cap in cfg.get('proof_extra', []):
+            if pid not in used and pid in images.registry:
+                used.add(pid)
+                ev += proof_figure(images, pid, cap, 'ep3-doc')
+        ev_block = (f'<div class="ep3-docs">{ev}</div>' if ev else '')
+        if e.get('evidence_none'):
+            ev_block += f'<p class="ep3-evidence-none">{E(e["evidence_none"])}</p>'
+        compact = '' if ev else ' ep3-evidence-compact'
+        out += (
+            f'<section class="ep3-sand ep3-pad{compact}"><div class="ep3-wrap"><p class="ep3-eyebrow">Records &amp; proof</p>'
+            f'<h2>{E(e["evidence_heading"])}</h2>{ev_block}</div></section>'
+        )
     # Questions & send
     out += (
         f'<section class="ep3-why ep3-pad"><div class="ep3-wrap ep3-split">'
@@ -609,4 +711,6 @@ def market_page(key, p, pages, site, images, cases, notices):
 def eprops_page(key, p, pages, site, images, actions, cases, notices):
     if key == HUB_KEY:
         return hub_page(key, p, pages, site, images, cases, notices)
+    if p.get('eprops', {}).get('market') == 'warranty':
+        return warranty_page(key, p, pages, site, images, cases, notices)
     return market_page(key, p, pages, site, images, cases, notices)

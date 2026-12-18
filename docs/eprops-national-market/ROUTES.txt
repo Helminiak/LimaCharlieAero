@@ -3,3 +3,4 @@ e-props-gyroplanes
 e-props-ultralights
 e-props-experimental
 e-props-specialized
+e-props-warranty
