@@ -116,3 +116,15 @@ Status legend: **VERIFIED** = stated in a fetched primary source (or repo record
 ---
 
 *End of register — draft research input at baseline `1a8576973d4ad5d1a7e15990461771025f6a9d58`.
+
+## P3 creative-rework additions — factory site and campaign claims (2026-12-18)
+
+Fetched 2026-12-18 from the official E-PROPS aircraft site; manufacturer imagery use basis is recorded in `ASSET-REGISTER-P3.md` (owner-stated manufacturer permission). These supply the benefit-first copy and factory-capability claims added in the P3 redesign; technical compliance remains in the original register above.
+
+| ID | Source | URL / date | Used for | Limits / notes |
+|---|---|---|---|---|
+| SRC-30 | E-PROPS Design, LUKY software and propeller testing | https://aircraft.e-props.fr/design.php?language=en — accessed 2026-12-18 | LUKY proprietary design software (developed since 2007); 20 aeronautical engineers/technicians; in-house ground test facilities Terminator (laser scanning), RESONATOR (torsional vibration), Chicken Gun (bird strike), SHEEVA (hydraulic), traction bench; flight-test fleet, test pilot and ELIAS onboard data acquisition | Manufacturer description; no independent audit; factory work is E-PROPS work, not LCA work |
+| SRC-31 | E-PROPS aircraft homepage | https://aircraft.e-props.fr/?language=en — accessed 2026-12-18 | “Light is Right”; ultra-light figures: 3-blade ground-adjustable = 2 kg / 4.4 lb, 3-blade constant-speed = 4 kg / 8.8 lb; TBO up to 4,000 hrs; carbon/titanium; FAA TCDS EPGU3 announcement | Marketing page; weights/TBO vary by model and diameter; certified EPGU3 limits remain TBO 2,000 h / 84 months and life limit 4,000 h (CP-C5) |
+| SRC-32 | E-PROPS ASCALON & CLARENT page | https://aircraft.e-props.fr/ASCALON.php?language=en — accessed 2026-12-18 | ASCALON direct-drive 100–270 hp on listed Lycoming/Continental engines; 183/188/193 cm; PENA Bilouis O-360 180 hp aerobatic test aircraft; ELIAS; certification in progress | Certification not issued; manual placeholders Q9/Q10 still apply; website/manual weight and interval wording conflict remains disclosed in technical details |
+| SRC-33 | E-PROPS GLORIEUSE page | https://aircraft.e-props.fr/GLORIEUSE.php?language=en — accessed 2026-12-18 | GLORIEUSE 3-blade in-flight variable pitch for ROTAX 9-series up to 160 hp; C8/C9 diameters; ~4 kg; EASA CS-P certification in progress; pusher variant under development | Manufacturer page; 185 hp conversions require E-PROPS contact |
+| CP-P1 | P3 campaign copy | Derived from SRC-30..SRC-33 + CP-F1..F7 | Benefit-first phrases: “Light is right. Carbon-titanium is why.”; “The propeller is the part you feel.”; “Built and tested like aerospace hardware.”; “A shop behind the propeller.”; market headlines | No promised performance, speed, noise-reduction or approval outcome; product imagery labeled manufacturer image — E-PROPS; no fabricated LCA installations or testimonials |

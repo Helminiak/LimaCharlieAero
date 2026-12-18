@@ -190,3 +190,6 @@ References are to `content/pages.json` (`"e-props-dealer-support"` block, L2602â
 5. **Caption harmonization** â€” approve a single DynaVibe caption wording across hub, vibration, and index pages once the chronology is labeled.
 
 *End of draft inventory.*
+## P3 factory imagery (2026-12-18)
+
+P3 campaign imagery (19 E-PROPS factory photographs used under owner-stated manufacturer permission) is registered with exact source URLs, credits and page placement in `ASSET-REGISTER-P3.md`. Third-party aircraft-gallery photos in the France site `pictures.php` gallery are excluded pending rights.

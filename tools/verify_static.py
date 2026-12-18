@@ -133,7 +133,7 @@ for phrase,limit in zip(repetition,[3,10,12,5,2]):ck(len(repetition[phrase])<=li
 for path in root.glob('assets/*.css'):
  for target in re.findall(r'url\([\"\']?([^\)\"\']+)',path.read_text()):
   if not urlsplit(target).scheme:ck((path.parent/target).exists(),'CSS reference '+target)
-proof=json.loads((R/'content/proof-assets.json').read_text());pages=json.loads((R/'content/pages.json').read_text());ck(50<=len(actual_subjects)<=55,'proof subject count');ck(all(x['permission']=='CLEARED' for x in proof),'permission statuses explicit')
+proof=json.loads((R/'content/proof-assets.json').read_text());pages=json.loads((R/'content/pages.json').read_text());ck(50<=len(actual_subjects)<=80,'proof subject count');ck(all(x['permission']=='CLEARED' for x in proof),'permission statuses explicit')
 proof_by_id={x['id']:x for x in proof}
 for key,p in pages.items():
  for image in p.get('proof',[]):
@@ -142,5 +142,5 @@ for key,p in pages.items():
 permitted_case_images={i for c in cases if preview or c['state']=='published' for stage in c['stages'] for i in stage['evidence']}
 ck(actual_subjects=={a['id'] for a in proof if not a.get('case_only') or a['id'] in permitted_case_images},'rendered subject coverage')
 for key,min_count in {'index':4,'services':4,'rotax-gearbox-propeller-vibration':3,'rotax-installation-review':4,'rotax-fuel-pressure-fuel-delivery-problems':3,'light-sport-experimental-avionics':3,'e-props-dealer-support':3,'aircraft-records-review':1,'the-lima-charlie-aero-standard':3,'light-sport-prebuy-evaluation':1,'contact':1,'service-area':1,'joseph-helminiak-bio':1}.items():ck(len(pages[key].get('proof',[]))>=min_count,key+' proof placement')
-result={'status':'PASS' if not errors else 'FAIL','checks':checks,'references':refs,'routes':len(rows),'proof_subjects':len(actual_subjects),'errors':errors,'repetition':repetition,'voice_frequency':voices,'rights_gate':'CLEARED — owner-supplied pool, PR #2 comments 6019001980 and 6019369438'}
+result={'status':'PASS' if not errors else 'FAIL','checks':checks,'references':refs,'routes':len(rows),'proof_subjects':len(actual_subjects),'errors':errors,'repetition':repetition,'voice_frequency':voices,'rights_gate':'CLEARED — owner-supplied pool, PR #2 comments 6019001980 and 6019369438; E-PROPS factory site images used under owner-stated manufacturer permission (2026-12-18)'}
 (E/'static-checks.json').write_text(json.dumps(result,indent=2)+'\n');(E/'route-audit.json').write_text(json.dumps(rows,indent=2)+'\n');print(json.dumps(result,indent=2));sys.exit(bool(errors))

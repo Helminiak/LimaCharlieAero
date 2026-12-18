@@ -1,0 +1,84 @@
+# E-PROPS national market — P3 creative rework review packet (DRAFT ONLY)
+
+> **DRAFT ONLY — not deployed, merged, advertised or published.** No production release, DNS change, public preview deployment, external contact, purchase, spend or live form submission has occurred or is authorized by this packet. A future release requires independent exact-SHA sign-off and separate explicit owner permission.
+
+- **Branch:** `feat/eprops-national-market-draft`
+- **Baseline:** `1a8576973d4ad5d1a7e15990461771025f6a9d58`
+- **Rejected previous draft (preserved in history, not accepted visually/marketing):** `d63715d515c30833ec9abb640312cc2a809e0769` — owner feedback comment 2026-12-18 08:49 ET: visually flat, template-like, did not flow like LCA, insufficient product pull from E-PROPS France. All original files, review packet and test history remain available at that commit and in `../review/`.
+- **P3 implementation candidate / captured SHA:** `PENDING_FILL`
+- **Review verdicts:** independent marketing and engineering QA recorded on the owner coordination record; P3 visual sign-off remains the owner's call.
+
+## 1. What changed and why it is meaningfully better
+
+P3 replaces the P2 beige card-and-table layout with a **premium aerospace campaign** ("Night Flight") built as a bespoke extension of the existing Lima Charlie Aero site:
+
+1. **Product desirability first.** Each route opens with a full-bleed E-PROPS factory photograph, oversized Archivo headline, short promise, one orange primary action and a high-contrast market navigation strip. The hub hero is a front-on E-PROPS-equipped aircraft in LCA navy with an amber benefit line; the Light Sport, Gyroplanes, Ultralights, Experimental and Specialized pages each have a distinct factory image and benefit-led narrative.
+2. **Authentic manufacturer material.** Nineteen factory-owned photographs from `aircraft.e-props.fr` (aircraft applications, carbon-titanium blade detail, RESONATOR torsional rig, Terminator laser cell, traction bench, ELIAS instrumented flight test, LUKY stress analysis) replace the previous small stock/pool feel. Every photograph is labeled "Manufacturer image — E-PROPS"; factory testing is explicitly E-PROPS work, not LCA work. Third-party gallery photos (`images/aeronefs/a/...`) were excluded because their rights are not established. Provenance/rights: `ASSET-REGISTER-P3.md`.
+3. **Flows like LCA.** Dark embossed header/hero, sand/white/navy alternation, orange pill CTAs, full-width photo bands, bold display type, white card pauses and dark final CTA mirror the existing LCA home/services/our-work rhythm instead of reading as a separate beige template.
+4. **Benefit before compliance.** The top five-figure specification ribbon from the concept is gone; product facts (≈2 kg ground-adjustable, ≈4 kg constant-speed, TBO by model, carbon/titanium) sit beside the product families and factory story. Generic tables, FAA TCDS details, authorization wording and limits sit in accessible `<details>` at the bottom; DynaVibe is a compact dark evidence strip with qualifiers adjacent.
+5. **Distinct market buying stories.** Each market page has its own hero image, headline, lead, scope ("Good fit / Not covered here"), three market-specific engineering lenses drawn from the claim register, family subset and photos, approval-path heading, evidence, buying questions and CTA context. No two routes share the same hero image or headline.
+6. **CTA and mobile first fold.** Every primary CTA links directly to `/support-request?topic=eprops&market=<market>` (no scroll-to-quote), with the market context select editable/clearable. At 390 px the H1, lead, primary CTA and both market-navigation rows are visible before scroll (hub H1 top 371px, CTA 596px, first market link 688px in an 844px viewport). At 1440×900 the hub shows H1, CTA and all six market links in the first fold.
+
+## 2. Creative process — two rendered concepts, independent critique, chosen direction
+
+Two actual rendered concept sites were built in isolated scratch (not prose), responsive at 1440 and 390, with real factory photography and approved claims:
+- **Concept A — "Night Flight"**: dark cinematic full-bleed photographic campaign in LCA navy/sand/orange.
+- **Concept B — "The Propeller Issue"**: bright editorial magazine, oversized typography and staggered photo spreads.
+Rationale and renders remain in the private coordination record (`/home/joe/.local/state/lca-epr-01/p3/concepts/` and `renders/`).
+
+**Codex independent design critique (read-only, images + HTML/CSS):** chose **A**, scored A/B — product desirability 8/7, LCA brand & flow 9/6, authentic visual quality 8/7, distinct market relevance 7/6, benefit-first hierarchy 7/7, CTA discoverability 8/6, desktop/mobile execution 8/5, accessibility/portability 7/7 — and listed six required fixes before production. **Claude** authored both concepts as creative lead; the final implementation applied Codex's fixes:
+1. *More light on product:* bright carbon/titanium blade detail beside copy early; hero gradient lightened at right.
+2. *Move specification strip later:* removed top figure ribbon; model-specific facts beside products, detailed numbers in technical details; TBO/life-limit distinction stated adjacent.
+3. *Distinct market narratives:* bespoke hero/headline/lead/lens/family/photo sets per route.
+4. *Quote actions start a request:* every primary CTA goes directly to the market-aware support form; mobile labels stay on one line.
+5. *Tighten rhythm:* bright/sand bands between dark photographic chapters; DynaVibe compact and adjacent to decision content.
+6. *Integration/responsive QA:* renderer-managed responsive assets, LCA tokens, light/dark focus styles, 46-route axe/browser tests, intermediate widths, mocked form path.
+Claim corrections from critique applied: qualified TBO-by-model and EPGU3 limits/life limit; attributed ASCALON "EASA in progress, FAA to follow; not issued"; removed takeoff-performance implication from Light Sport headline; removed oversimplified inertia claim; DynaVibe qualifiers adjacent and no propeller attribution; removed "fully documented"/"approval path sorted" language.
+
+## 3. Routes
+
+| Route | P3 hero / narrative |
+|---|---|
+| `/e-props-dealer-support` | Full-bleed factory aircraft hero "Light is right. Carbon-titanium is why."; carbon/titanium macro; three-family range; factory test band; market mosaic; LCA support; DynaVibe; job-file records; technical details |
+| `/e-props-light-sport` | "Climb, cruise and cockpit noise are propeller decisions." — S-LSA/E-LSA paperwork path, DURANDAL/EXCALIBUR vs GLORIEUSE |
+| `/e-props-gyroplanes` | "Behind the pilot, every inch matters." — clearance, rotation, vibration, pusher/direct-drive fitment; no fabricated gyroplane work photos |
+| `/e-props-ultralights` | "Every pound counts. So does every RPM." — Part 103 weight budget, inertia vs mass, diameter/drive ratio |
+| `/e-props-experimental` | "Built your way. The propeller still has to match." — operating limitations, ASCALON direct-drive, LUKY/ELIAS evidence |
+| `/e-props-specialized` | "Special missions need a propeller matched to the mission." — tugs, motorgliders, trikes and one-off configurations |
+
+All six routes render at 46 total pages; legacy `/e-props-usa-dealer-support` 301 remains intact; non-E-PROPS pages unchanged.
+
+## 4. Preserved content, claims, rights and form safeguards
+
+- Claim/source register preserved in `SOURCE-REGISTER.md` with new factory entries SRC-30..SRC-33 and campaign claim CP-P1; technical limitations retained (TCDS P00126IB Rev 0 EPGU3 geared only, no blanket installation approval; ASCALON certification in progress/not issued, provisional manual values; GLORIEUSE CS-P in progress, pusher variant under development; VORPALINE/BELISANDRE under development, TBO distinction).
+- LCA dealer identity: independent E-PROPS dealer; banned E-PROPS USA / exclusive / sole / official-national-distributor phrases fail static verification. No fabricated LCA installations, outcomes or testimonials.
+- Factory imagery and owner-stated manufacturer permission recorded per image in `ASSET-REGISTER-P3.md`; new images registered `CLEARED` in `content/proof-assets.json` with metadata-stripped WebP sources; 73 proof subjects rendered (54 original + 19 factory images), exact coverage enforced by `verify_static.py` (cap updated from 55 to 80, equality unchanged).
+- DynaVibe remains owner-attested 1.27 IPS before → 0.04 IPS after the same work (~97% reduction in measured IPS), with aircraft/conditions/work not published, no guarantee/safety approval/causal proof and no propeller attribution; wording reconciled across hub, proof metadata and the ROTAX vibration page from P2 remains.
+- Support form unchanged except P2's accessible visible market select (Overview/Light Sport/Gyroplanes/Ultralights/Experimental/Specialized/Not specified), synced with the E-PROPS topic and clearable; mocked Formspree only. Existing support/phone paths preserved.
+
+## 5. Owner review artifacts (in branch)
+
+- `docs/eprops-national-market/review-p3/index.html` — self-contained gallery; links all screenshots, folds, contact sheets, manifest, assertions.
+- `docs/eprops-national-market/review-p3/screenshots/` — 27 full-page JPEGs (1440/390/768 all six routes; 1024/375/320 hub + light sport + specialized).
+- `docs/eprops-national-market/review-p3/folds/` — 12 first-fold JPEGs (1440 and 390 for all six).
+- `docs/eprops-national-market/review-p3/first-fold-comparison-1440.jpg` and `-390.jpg` — readable side-by-side first folds: existing LCA home, preserved rejected P2 hub, new P3 hub, new P3 Light Sport. (Private comparison including E-PROPS France lives in the coordination record.)
+- `docs/eprops-national-market/review-p3/overview-1440.jpg` and `overview-390.jpg` — six-page contact sheets.
+- `docs/eprops-national-market/review-p3/capture-manifest.json` — capture HEAD, timestamps, per-file dimensions/SHA-256, assertions, fold metrics, mocked form test, zero failures.
+- `docs/eprops-national-market/review-p3/TEST-EVIDENCE.md` — actual commands/exits/results for build, static, browser/axe, auxiliary, features, publication, performance and capture.
+
+## 6. Open owner decisions / known limitations
+
+1. Written E-PROPS dealer authorization terms and written confirmation of manufacturer image/site-material permission should be filed before any production release (owner stated permission to use France material; registered as owner-stated).
+2. "Nationwide" wording remains subject to owner sign-off.
+3. No factory-owned photograph of a gyroplane, weight-shift trike or motorglider was identified on the factory design/product pages; Gyroplanes uses a factory carbon-titanium blade detail hero and Specialized uses a factory amphibian application photo, both labeled manufacturer images and not claimed as LCA work or specific fitment. Third-party aircraft gallery photos remain excluded pending rights.
+4. DynaVibe underlying source document still to be filed; draft wording is explicitly owner-attested with unknowns.
+5. ASCALON manual placeholders/conflicting website vs manual weight/interval wording remain disclosed; re-verify before public release.
+6. Firefox/WebKit remain unavailable locally (Chromium 153 PASS); publication gate requires local tesseract 5.5.0 environment; performance script runs its fixed nine-route list (hub included; five market routes are covered by browser/axe/screenshots, not Lighthouse).
+7. No production release: merge to `main` deploys automatically and remains a separate owner-authorized event after independent exact-SHA sign-off.
+
+## 7. Authorship and review record
+
+- Creative lead: Claude (two rendered concepts A/B; design rationale; final design response).
+- Independent design critique and final independent marketing/engineering QA: Codex (read-only; exact SHAs recorded on owner coordination record).
+- Implementation and integration: Hermes/DeepSeek supervisor with local Qwen4 worker history from P2 preserved; P3 integration on one worktree/branch by the single writer.
+- Owner visual/marketing feedback is the final gate; a technical PASS is not a visual PASS.
