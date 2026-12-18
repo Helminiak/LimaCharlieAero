@@ -17,6 +17,9 @@ if(form){
  const legacy={'Prebuy':'prebuy','Records review':'records','E-PROPS propeller support':'eprops','ROTAX Alert Service Bulletin / applicability review':'notice','ROTAX engine systems / troubleshooting':'symptom','Avionics / Electrical / Panel Support':'avionics','Five-Year Rubber Hose Package':'service'};
  const query=new URLSearchParams(location.search),requested=query.get('topic')||query.get('need')||query.get('need_type')||(query.get('request')==='rotax-asb-review'?'notice':'');
  if(requested){const value=topics.has(requested)?requested:(Object.hasOwn(legacy,requested)?legacy[requested]:null);if(topics.has(value)){topic.value=value;const info=document.querySelector('#topic-prefill');info.hidden=false;info.textContent='Selected topic: '+topic.selectedOptions[0].textContent+'. You can change it below.'}}
+ const marketLabels={'overview':'E-PROPS overview','light-sport':'Light Sport','gyroplanes':'Gyroplanes','ultralights':'Ultralights','experimental':'Experimental','specialized':'Specialized'};
+ const requestedMarket=query.get('market');
+ if(Object.hasOwn(marketLabels,requestedMarket)){const market=form.elements.namedItem('eprops_market');if(market)market.value=requestedMarket;const info=document.querySelector('#topic-prefill');info.hidden=false;info.textContent+=(info.textContent?' ':'')+'Market context: '+marketLabels[requestedMarket]+'. You can change the topic below.'}
  // Remove tracking query values from the address without copying them into the payload.
  if(location.search)history.replaceState(null,'',location.pathname+location.hash);
  const sync=()=>{email.required=method.value==='email';phone.required=['phone','text'].includes(method.value);document.querySelector('#email-required').textContent=email.required?' (required)':'';document.querySelector('#phone-required').textContent=phone.required?' (required)':''};

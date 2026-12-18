@@ -16,6 +16,12 @@ def main():
     site = json.loads((ROOT / 'content/site.json').read_text(encoding='utf-8'))
     asof = date.fromisoformat(args.as_of or site['date'])
     pages = json.loads((ROOT / 'content/pages.json').read_text(encoding='utf-8'))
+    markets_file = ROOT / 'content' / 'eprops-markets.json'
+    if markets_file.exists():
+        pages.update(json.loads(markets_file.read_text(encoding='utf-8')))
+    eprops_hub_file = ROOT / 'content' / 'eprops-hub.json'
+    if eprops_hub_file.exists():
+        pages['e-props-dealer-support']['eprops'] = json.loads(eprops_hub_file.read_text(encoding='utf-8'))
     records = json.loads((ROOT / 'content/updates.json').read_text(encoding='utf-8'))
     public, published, warnings = select_editorial(records, pages, asof)
     validate([r for r in public if r['type']=='notice'], asof)

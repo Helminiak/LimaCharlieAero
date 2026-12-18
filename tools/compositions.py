@@ -129,6 +129,9 @@ def service_page(key,p,pages,site,img,actions,cases,notices,table):
 
 def showcase(key,p,pages,site,img,actions,cases,notices,table):
     if key=='index':return home(p,site,img,actions,cases,notices)
+    if key.startswith('e-props-') and p.get('eprops'):
+        from eprops import eprops_page
+        return eprops_page(key,p,pages,site,img,actions,cases,notices)
     if 'service' in p:return service_page(key,p,pages,site,img,actions,cases,notices,table)
     result=hero(p,key,img,actions)
     if key=='our-work':

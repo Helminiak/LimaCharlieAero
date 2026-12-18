@@ -17,7 +17,9 @@ try:
 except ValueError as error:
  ck(False, str(error))
 expected.update({'our-work.html','rotax-915-tbo-extension.html'})
-ck({r['file'] for r in routes}==expected,'41 expected routes');ck(len(routes)==41,'route count');ck(files==json.loads((E/'deployment-manifest.json').read_text()),'frozen output manifest')
+eprops_routes=[k.strip() for k in (R/'docs/eprops-national-market/ROUTES.txt').read_text().splitlines() if k.strip()]
+expected.update(k+'.html' for k in eprops_routes)
+ck({r['file'] for r in routes}==expected,'46 expected routes');ck(len(routes)==46,'route count');ck(files==json.loads((E/'deployment-manifest.json').read_text()),'frozen output manifest')
 ck(not any(p.split('/')[0] in ['docs','baselines','tools','content','evidence','templates','assets-src'] for p in files),'source excluded from public output')
 redirects={l.split()[0]:l.split()[1] for l in (root/'_redirects').read_text().splitlines() if l.strip() and not l.startswith('#')}
 xml=(root/'sitemap.xml').read_text();repetition={x:[] for x in ['Owner information','Unsure where to start?','What happens next','Inspection context','diagnosis and serviceability require aircraft-specific evidence and applicable instructions']};voices={x:0 for x in ['Joe','Joseph','we','our','us','team','technician','shop','Lima Charlie Aero']}
@@ -73,6 +75,15 @@ for r in routes:
  ck(not registration.search(d.xpath('string(//script[@type="application/ld+json"])')),key+' registration in schema')
  if not preview:ck('[OWNER' not in raw and 'PRIVATE PREVIEW:' not in raw,key+' public copy clean')
  else:ck('noindex' in d.xpath('string(//meta[@name="robots"]/@content)'),key+' preview noindex')
+ if key.startswith('e-props-'):
+  ck('eprops-nav' in raw,key+' eprops nav')
+  for pat in [r'E-PROPS USA',r'exclusive (?:dealer|distributor)',r'sole distributor',r'official (?:national )?distributor']:
+   ck(not re.search(pat,raw,re.I),key+' banned '+pat)
+  if key!='e-props-dealer-support':
+   ck(re.search('topic=eprops&(?:amp;)?market='+re.escape(key[len('e-props-'):]),raw),key+' market CTA')
+ if key=='e-props-dealer-support':
+  for phrase in ['P00126IB','1.27 IPS','0.04 IPS','owner-attested']:ck(phrase in raw,key+' hub attestation '+phrase)
+  for mk in eprops_routes:ck('/'+mk in raw,key+' market link '+mk)
  for para in main.xpath('.//p'):
   ck(not re.search(r'[.!?]\s+[A-Z][\w -]+\s+/\s+[A-Z][\w -]+$', ' '.join(para.text_content().split())),key+' trailing section label')
  if key=='faq':
@@ -101,7 +112,7 @@ for r in routes:
  if key=='index':ck(all(x in types for x in ['Organization','LocalBusiness','WebSite','WebPage']),'home entity types')
  if key=='faq':ck('FAQPage' in types,'FAQ schema')
  if key=='joseph-helminiak-bio':ck('ProfilePage' in types and 'Person' in types,'bio schema')
- if key in {'services','aircraft-records-review','light-sport-prebuy-evaluation','light-sport-experimental-avionics','s-lsa-e-lsa-maintenance','e-props-dealer-support'} or (key.startswith('rotax-') and not key.endswith('-notice') and key!='rotax-915-tbo-extension'):ck('Service' in types and 'BreadcrumbList' in types,key+' service schema')
+ if key in {'services','aircraft-records-review','light-sport-prebuy-evaluation','light-sport-experimental-avionics','s-lsa-e-lsa-maintenance','e-props-dealer-support',*eprops_routes} or (key.startswith('rotax-') and not key.endswith('-notice') and key!='rotax-915-tbo-extension'):ck('Service' in types and 'BreadcrumbList' in types,key+' service schema')
  ck(any(g.get('@id')=='https://limacharlieaero.com/#business' and g.get('telephone')=='+19803821344' for g in graph),key+' stable business identity')
  if key=='index':ck('https://limacharlieaero.com/#organization' in gids,'stable organization identity')
  if key=='joseph-helminiak-bio':ck(any(g.get('@id')=='https://limacharlieaero.com/#joseph-helminiak' and g.get('worksFor',{}).get('@id')=='https://limacharlieaero.com/#business' for g in graph),'person worksFor business')

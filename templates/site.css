@@ -334,3 +334,59 @@ textarea { min-height: 100px; }
 @media(min-width:900px) {
  .update-card:has(figure) { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 28px; }
 }
+/* E-PROPS (P2-A1a) */
+.eprops-points { list-style: none; margin: 18px 0; padding: 0; display: grid; gap: 8px; }
+.eprops-points li { padding: 10px 14px; background: var(--white); border-left: 3px solid var(--orange); }
+.eprops-hero { padding-block: clamp(24px,3.5vw,56px) 0; }
+.eprops-hero .split { align-items: start; }
+.eprops-hero-art { min-width: 0; }
+.eprops-hero-art svg { width: 100%; height: auto; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
+.eprops-nav { border-top: 3px solid var(--navy); background: var(--white); }
+.eprops-nav .container { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-block: 8px; }
+.eprops-nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 700; text-decoration: none; }
+.eprops-nav a.current { color: var(--orange-d); }
+.eprops-measure { background: var(--navy); color: var(--white); padding-block: clamp(48px,7vw,80px); }
+.eprops-measure h2 { color: var(--white); }
+.eprops-measure .eyebrow { color: var(--amber); }
+.eprops-measure .eprops-source-tag { color: var(--amber); }
+/* Dark-band caption convention (matches .band-figure): light text on navy. */
+.eprops-measure figcaption { color: var(--white); }
+.eprops-measure .fig-label { color: var(--amber); }
+.eprops-pair { display: grid; gap: 24px; grid-template-columns: repeat(2,minmax(0,1fr)); margin-block: 20px; }
+.eprops-readouts { list-style: none; display: grid; gap: 10px; grid-template-columns: repeat(3,minmax(0,1fr)); margin: 16px 0; padding: 0; }
+.eprops-readouts li { padding: 12px 16px; background: var(--night); border-radius: var(--radius); }
+.eprops-readout { display: block; font-family: var(--display); font-weight: 800; font-size: 1.35rem; color: var(--amber); }
+.eprops-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+.eprops-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.eprops-table caption { text-align: left; padding: 12px; color: var(--ink-2); font-size: .9rem; }
+.eprops-table th,.eprops-table td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.eprops-table thead th { background: var(--sand); font-family: var(--display); }
+.eprops-table tbody th[scope="row"] { font-family: var(--display); white-space: nowrap; }
+.eprops-source-tag { display: block; font: 700 .72rem/1.4 ui-monospace,monospace; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); margin-top: 4px; }
+.eprops-diagram { margin: 0; }
+.eprops-diagram svg { width: 100%; height: auto; display: block; }
+.eprops-diagram-text { font-size: .92rem; color: var(--ink-2); margin: 8px 0 0; }
+.eprops-auth { background: var(--navy); color: var(--white); padding-block: clamp(40px,6vw,64px); }
+.eprops-auth h2,.eprops-auth p { color: var(--white); }
+.eprops-checklist { list-style: none; margin: 12px 0; padding: 0; display: grid; gap: 8px; }
+.eprops-checklist li { padding: 10px 14px; border: 1px solid var(--line); border-left: 3px solid var(--orange-d); background: var(--white); }
+.eprops-market-index { list-style: none; margin: 12px 0; padding: 0; display: grid; gap: 14px; }
+.eprops-market-index li { padding: 14px 16px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
+.eprops-market-index p { margin: 6px 0 0; color: var(--ink-2); }
+.eprops-questions { margin: 12px 0; padding-inline: 20px; display: grid; gap: 8px; }
+@media(max-width:759px) {
+ .eprops-nav .container { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px; }
+ .eprops-nav a { min-height: 44px; border: 1px solid var(--line); border-radius: var(--radius); padding-inline: 10px; }
+ .eprops-hero { padding-block: 20px 0; }
+ .eprops-hero .split { grid-template-columns: minmax(0,1fr); }
+ .eprops-hero-art { order: 2; }
+ .eprops-pair { grid-template-columns: minmax(0,1fr); }
+ .eprops-readouts { grid-template-columns: minmax(0,1fr); }
+}
+@media(max-width:560px) {
+ .eprops-readouts li { padding: 10px 12px; }
+ .eprops-table tbody th[scope="row"] { white-space: normal; }
+}
+@media(max-width:359px) {
+ .eprops-nav .container { grid-template-columns: minmax(0,1fr); }
+}

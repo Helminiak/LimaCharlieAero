@@ -35,7 +35,7 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
                       f'>{E(item["label"])}</a>' for item in site['nav'])
         indexed = not preview and key not in {'404','thank-you','card','about-credentials'}
         robots = 'index,follow,max-image-preview:large' if indexed else 'noindex,follow'
-        family = ('propeller' if key=='e-props-dealer-support' else 'rotax' if key.startswith('rotax-')
+        family = ('propeller' if key.startswith('e-props') else 'rotax' if key.startswith('rotax-')
                   else 'work' if key=='our-work' else 'avionics' if 'avionics' in key
                   else 'records' if 'records' in key or 'prebuy' in key else 'shop')
         social = site['domain']+amap[f'social-{family}.jpg']
@@ -56,6 +56,9 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
                     **{k:E(site[k]) for k in ['phone','display_phone','email']})
         banned = ['Tell Joe', 'Contact Joe', 'Call Joe', 'Text Joe', 'Meet Joe', 'Joe reviews', 'owner-operated']
         assert not any((x.lower() in markup.lower() for x in banned)), 'Banned brand phrase in ' + key
+        if key.startswith('e-props'):
+            for pattern in [r'E-PROPS USA', r'exclusive (?:dealer|distributor)', r'sole distributor', r'official (?:national )?distributor']:
+                assert not re.search(pattern, markup, re.I), 'Banned E-PROPS phrase ' + pattern + ' in ' + key
         (out / (key + '.html')).write_text(markup, encoding='utf-8', newline='\n')
         routes.append({'route': route, 'file': key + '.html', 'last_modified': p.get('last_modified', site['date']), 'indexed': indexed})
     selected_notices = [r for r in published if r['type']=='notice']
