@@ -27,11 +27,11 @@ No deploy, no commit/push, no merge, no external contact, no live form submit, n
 
 ## 3. Browser / auxiliary / features / publication / performance
 
-- `npm run verify:browser` → **exit 0 (PASS)**: engines chromium 153.0.8010.12 PASS, firefox BLOCKED, webkit BLOCKED (browsers not installed); route_checks 145, layout_checks 276, axe_pages 46, form_checks 24, failures [].
+- `npm run verify:browser` → **exit 0 (PASS)**: engines chromium 153.0.8010.12 PASS, firefox BLOCKED, webkit BLOCKED (browsers not installed); route_checks 145, layout_checks 276, axe_pages 46, form_checks 24, failures []. (An intermediate run after adding the market control failed "Desktop first field below fold" because the new control was initially inserted above the fieldset; moving it inside the field grid fixed it and the full suite passed.)
 - `npm run verify:auxiliary` → **exit 0 (PASS)**: local-mock event/topic capture, phone validation (4/16-digit rejected), enhancement failure fallback, legacy anchor position.
 - `npm run verify:features` → **exit 0 (PASS)**: independent output rebuild matches every SHA-256, draft/internal update excluded, unsafe editorial source URL rejected.
 - `python3 tools/verify_publication.py` → **exit 0 (PASS)** with local tesseract 5.5.0 environment (`PATH=/home/joe/.local/tessroot/usr/bin`, `LD_LIBRARY_PATH=/home/joe/.local/tessroot/usr/lib/x86_64-linux-gnu`, `TESSDATA_PREFIX=/home/joe/.local/tessroot/usr/share/tesseract-ocr/5/tessdata`): 82 injected faults rejected; clean controls passed. First chain attempt returned exit 1 because tesseract was not on PATH/shared libs; rerun with OCR env passed; no safeguards altered.
-- `npm run verify:performance` → **exit 0 (PASS)**: Lighthouse 13.5.0, selected representative routes (home, services, /e-props-dealer-support, rotax pages, light-sport-prebuy, support-request, our-work) desktop/mobile scores 100 performance/accessibility/best-practices/SEO; hub mobile LCP 1439 ms / desktop 378 ms / TBT 0. The five new market routes are exercised by browser/axe/screenshot checks but are not in the performance script's fixed route list (noted limitation).
+- `npm run verify:performance` → **exit 0 (PASS)**: Lighthouse 13.5.0, 9 representative routes (home, services, /e-props-dealer-support, three rotax routes, light-sport-prebuy, support-request, our-work) at desktop/mobile; all accessibility/best-practices/SEO scores 100; performance 100 on every run except `/our-work` mobile 99; hub mobile LCP 1359 ms / desktop 384 ms / TBT 0; support-request mobile LCP 1520 ms after the editable market selector. The five new market routes are exercised by browser/axe/screenshot checks but are not in the performance script's fixed route list (noted limitation).
 
 ## 4. Review capture
 

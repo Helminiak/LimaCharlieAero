@@ -1,9 +1,10 @@
 {
   "purpose": "E-PROPS national-market review capture (DRAFT ONLY — not deployed)",
-  "git_head": "33c67be04a1f83a897ffcd05578366afc39d33a0",
-  "timestamp": "2026-12-18T06:03:12.686Z",
+  "git_head": "5812eac568e96fe11359d8b3a78f18bfda2592b5",
+  "timestamp": "2026-12-18T06:24:25.666Z",
   "server": "http://127.0.0.1:8796",
   "source_root": "dist",
+  "capture_provenance": "git_head is the committed HEAD observed when capture ran; build dist from that same clean commit; screenshots and manifest are committed as review artifacts in a later metadata-only commit",
   "routes": [
     {
       "slug": "e-props-dealer-support",
@@ -43,9 +44,9 @@
       "width": 320,
       "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-320.jpg",
       "width_px": 320,
-      "height_px": 12520,
-      "bytes": 669225,
-      "sha256": "f9034189e3b3aad6bbff03369baa9e760663a2471cc6a65c6a602b765bcac26d",
+      "height_px": 12577,
+      "bytes": 683704,
+      "sha256": "5b4d8f56d77620875f4f1452dc7ad62ac0e062cc0022415480a98b03ba86a19a",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -99,9 +100,9 @@
       "width": 375,
       "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-375.jpg",
       "width_px": 375,
-      "height_px": 11804,
-      "bytes": 708549,
-      "sha256": "7808920312301ba68f5563c3b42858a8109d920c1b14559e5ee07954244d62fe",
+      "height_px": 11861,
+      "bytes": 722564,
+      "sha256": "0e4207ce0519fa828dd85e1c2d9990c69b35a7a129d82b3d5558987731b7d55c",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -155,9 +156,9 @@
       "width": 390,
       "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-390.jpg",
       "width_px": 390,
-      "height_px": 11715,
-      "bytes": 729348,
-      "sha256": "7de644eba68f0ba9ad18a8403894ee8570958729f70a45cdcc638a40a49c87e9",
+      "height_px": 11772,
+      "bytes": 743004,
+      "sha256": "b6b6d2da8ca3c503e7507c3bf2f0411c1f99a2c229d5100886290a47c671679a",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -229,9 +230,9 @@
       "width": 390,
       "file": "docs/eprops-national-market/review/screenshots/e-props-experimental-390.jpg",
       "width_px": 390,
-      "height_px": 9490,
-      "bytes": 572390,
-      "sha256": "c37d46781ce5c8527f184b8d3914e6a876b108170982d65d0ddc3ef139f36e65",
+      "height_px": 9547,
+      "bytes": 573814,
+      "sha256": "e7998d29d149ce5377545f1879d5d7eac82d0d538debe3b3de8bd271139e43f1",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -265,9 +266,9 @@
       "width": 768,
       "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-768.jpg",
       "width_px": 768,
-      "height_px": 9346,
-      "bytes": 863501,
-      "sha256": "4c7fb15b16136bed18cdde5b6b236600c2a2fa65e798bbd1bc9711117c4a7406",
+      "height_px": 9403,
+      "bytes": 881262,
+      "sha256": "a80738bf7435d1375485bf69f8610e12c55061d89671b529d5c07e9a48403ad1",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -339,9 +340,9 @@
       "width": 768,
       "file": "docs/eprops-national-market/review/screenshots/e-props-experimental-768.jpg",
       "width_px": 768,
-      "height_px": 8080,
-      "bytes": 704274,
-      "sha256": "daaf650a01a23dfb01bc6d1eac1340e14e069767dd6b722ee354568d6480f0f5",
+      "height_px": 8137,
+      "bytes": 701093,
+      "sha256": "c5414e2bd668b79248b16fc3359fde8cd7625187803d3d42c95c2735b5adf4d2",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -375,9 +376,9 @@
       "width": 1024,
       "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-1024.jpg",
       "width_px": 1024,
-      "height_px": 9390,
-      "bytes": 1113895,
-      "sha256": "d3b9d11b569ce5df3ad5d2ec93467e7d4df419d2334440299d563f39d6569336",
+      "height_px": 9623,
+      "bytes": 1119943,
+      "sha256": "f9e3e0575182880a7aba11b578de29a8c3d049b7ef266ea290f6907a5866fc17",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -431,9 +432,9 @@
       "width": 1440,
       "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-1440.jpg",
       "width_px": 1440,
-      "height_px": 9881,
-      "bytes": 1310056,
-      "sha256": "3d52790c8d6e8de268f5abd9c1a3256e488136355cc16d997e46009d7daa9ac9",
+      "height_px": 10026,
+      "bytes": 1331669,
+      "sha256": "5fa60400fa5d8ea2b9feb0d4749d397080236d379c5b3e96f170e648c132c9ad",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -505,9 +506,9 @@
       "width": 1440,
       "file": "docs/eprops-national-market/review/screenshots/e-props-experimental-1440.jpg",
       "width_px": 1440,
-      "height_px": 8442,
-      "bytes": 931560,
-      "sha256": "94587c490c2abcb730d5bbb873f649bd9ab38862e2797d897d91093d4184a805",
+      "height_px": 8588,
+      "bytes": 953420,
+      "sha256": "0346d1ad803adbcb843e183315b61d81eda655b62383a2752427e2f05e58f3c7",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -554,14 +555,34 @@
   "form_test": {
     "path": "/support-request?topic=eprops&market=light-sport",
     "prefill": true,
+    "edit_controls": {
+      "changed": {
+        "market": "gyroplanes",
+        "text": "Selected topic: Propeller / E-PROPS. You can change it below. Market context: Gyroplanes. You can change it below."
+      },
+      "cleared": {
+        "market": "",
+        "text": "Selected topic: Propeller / E-PROPS. You can change it below."
+      },
+      "topicChanged": {
+        "topic": "service",
+        "market": "",
+        "text": "Selected topic: Service or inspection planning. You can change it below."
+      },
+      "restored": {
+        "topic": "eprops",
+        "market": "light-sport",
+        "text": "Selected topic: Propeller / E-PROPS. You can change it below. Market context: Light Sport. You can change it below."
+      }
+    },
     "status_text": "Request submitted. Lima Charlie Aero will review your inquiry and contact you to discuss the next step. This does not co",
     "request_count": 1,
     "status_success": true,
     "market_in_payload": true,
+    "editable_and_clearable": true,
     "no_live_network": true,
     "kind": "LOCAL MOCK"
   },
   "failures": [],
-  "status": "PASS",
-  "candidate_commit": "33c67be04a1f83a897ffcd05578366afc39d33a0"
+  "status": "PASS"
 }

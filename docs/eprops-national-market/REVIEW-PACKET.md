@@ -70,7 +70,7 @@ The three E-PROPS product-image proofs were **trimmed from the hub gallery** and
 
 - Directory: `docs/eprops-national-market/review/` — `screenshots/` (27 full-page JPEG q82: 1440+390 ×6 routes, 768 ×6, 1024 ×3, 320+375 ×3), `capture-manifest.json` (git HEAD SHA, timestamp, routes, widths, per-file dimensions/sha256, per-capture assertion results, form-test record, hub fold metric), `overview-1440.jpg` + `overview-390.jpg` contact sheets (Pillow), `index.html` self-contained gallery ("DRAFT ONLY — not deployed"), `TEST-EVIDENCE.md`.
 - Per-capture assertions (all OK): no console errors; all images loaded; no horizontal overflow; exactly one H1; 6 market-nav links; market CTA href; hub contains P00126IB / 1.27 IPS / 0.04 IPS.
-- **Recorded metric (open item):** hub 390px fold — H1 top 220px (0.26 viewport heights), primary CTA top 914px (1.08 vh), first market-index link top **1711px (2.03 vh) vs the 1.5-viewport (1266px) target**. Cause: hero photo (328px) + market nav (163px) + index-band heading between CTA and market index. No minimal non-redesign fix exists within owned paths; reported for owner/supervisor layout decision rather than silently redesigning or weakening the check.
+- **Recorded metric (open item):** hub 390px fold — H1 top 220px; primary CTA top 914px (1.08 vh); first market-index link top **1711px (2.03 vh) vs the 1.5-viewport (1266px) target**. Cause: hero photo + market nav + index-band heading between CTA and market index. Reported for owner layout decision rather than silently redesigning or weakening the check.
 
 ## 9. Test commands and actual results
 
@@ -84,12 +84,12 @@ Commands run from `/home/joe/repos/LimaCharlieAero` with PATH including `lca-ven
 | `npm run verify:auxiliary` | 0 | PASS — local-mock event/topic capture, phone validation, enhancement fallback, legacy anchor |
 | `npm run verify:features` | 0 | PASS — independent rebuild SHA-256 match, draft/internal exclusion, unsafe URL rejection |
 | `python3 tools/verify_publication.py` | 0 | PASS — 82 injected faults rejected; clean controls passed (requires local tesseract 5.5.0 env: PATH `/home/joe/.local/tessroot/usr/bin`, LD_LIBRARY_PATH `.../usr/lib/x86_64-linux-gnu`, TESSDATA_PREFIX `.../share/tesseract-ocr/5/tessdata`; first attempt failed exit 1 on missing OCR env, rerun exit 0) |
-| `npm run verify:performance` | 0 | PASS — Lighthouse 13.5.0 desktop/mobile; selected routes incl. `/e-props-dealer-support` score 100 performance/accessibility/best-practices/SEO (hub mobile LCP 1439 ms, desktop 378 ms, TBT 0); five new market routes are covered by browser/axe/screenshot checks but are not in the performance script's fixed representative route list |
+| `npm run verify:performance` | 0 | PASS — Lighthouse 13.5.0, 9 representative routes desktop/mobile; accessibility/best-practices/SEO 100 throughout; performance 100 on every run except `/our-work` mobile 99; hub mobile LCP 1359 ms, desktop 384 ms, TBT 0; five new market routes are covered by browser/axe/screenshot checks but are not in the performance script's fixed representative route list |
 | `node tools/capture_eprops_review.mjs` | 0 | PASS — 27 captures, 0 hard failures, manifest status PASS |
 
 Publication is a separate future gate: this draft does not merge or deploy. A future release requires independent exact-SHA sign-off and explicit owner permission.
 
-Independent-review round 1 (Codex) returned CHANGES_REQUIRED on `5de5bef...`; fixes applied in the follow-up fixes commit and re-verified (VORPALINE/BELISANDRE TBO distinction, ASCALON website-vs-manual interval/weight distinction with provisional note, editable/clearable market selector, capture provenance preserved, internal task identifiers removed).
+Independent-review round 1 (Codex) returned CHANGES_REQUIRED on `5de5bef...`; fixes applied in `5812eac568e96fe11359d8b3a78f18bfda2592b5` and re-verified (VORPALINE/BELISANDRE TBO distinction, ASCALON website-vs-manual interval/weight distinction with provisional note, editable/clearable market selector, capture provenance preserved, internal task identifiers removed).
 
 Pre-fix note (honest record): the first full-chain run failed `verify:browser` on an axe `color-contrast` violation (serious) at `/e-props-dealer-support` — DynaVibe band figcaption (`#44515e` on navy, 1.79:1) and fig-label (`#b6400f` on navy, 2.58:1). Fixed within owned `templates/site.css` using the existing dark-band convention (`.eprops-measure figcaption` → `--white` ≈14.6:1; `.eprops-measure .fig-label` → `--amber` ≈7.7:1); no check weakened; full chain re-run on the fixed tree (results above).
 
