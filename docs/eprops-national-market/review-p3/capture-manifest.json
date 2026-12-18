@@ -1,8 +1,8 @@
 {
   "purpose": "E-PROPS P3 Night Flight campaign review capture (DRAFT ONLY — not deployed)",
-  "git_head": "516d205d76a43de09337e8babd3226dd78e333ec",
+  "git_head": "89fbf3ce862a0afe9cdd76bbfa09c1bf4de8ac7a",
   "capture_provenance": "git_head is the committed HEAD observed when capture ran; dist was built from that clean commit; screenshots/contact sheets/manifest are committed as review artifacts in a follow-up docs-only commit.",
-  "timestamp": "2026-12-18T15:25:27.648Z",
+  "timestamp": "2026-12-18T15:32:29.446Z",
   "server": "http://127.0.0.1:8790",
   "source_root": "dist",
   "routes": [

@@ -5,7 +5,7 @@
 - **Branch:** `feat/eprops-national-market-draft`
 - **Baseline:** `1a8576973d4ad5d1a7e15990461771025f6a9d58`
 - **Rejected previous draft (preserved in history, not accepted visually/marketing):** `d63715d515c30833ec9abb640312cc2a809e0769` — owner feedback comment 2026-12-18 08:49 ET: visually flat, template-like, did not flow like LCA, insufficient product pull from E-PROPS France. All original files, review packet and test history remain available at that commit and in `../review/`.
-- **P3 implementation candidate and capture HEAD:** `516d205d76a43de09337e8babd3226dd78e333ec` (code/content tested; includes all visual-QA corrective rounds and a final punctuation fix from marketing QA). Screenshots, folds, contact sheets and manifest were captured from a clean checkout at this commit; the review-artifact commit on top adds only review files and packet/test text.
+- **P3 implementation candidate and capture HEAD:** `89fbf3ce862a0afe9cdd76bbfa09c1bf4de8ac7a` (code/content tested; includes all visual-QA corrective rounds and a final punctuation fix from marketing QA). Screenshots, folds, contact sheets and manifest were captured from a clean checkout at this commit; the review-artifact commit on top adds only review files and packet/test text.
 - **Review verdicts:** independent marketing and engineering QA recorded on the owner coordination record; P3 visual sign-off remains the owner's call.
 
 ## 1. What changed and why it is meaningfully better
