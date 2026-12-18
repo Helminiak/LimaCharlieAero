@@ -1,6 +1,6 @@
 {
   "purpose": "E-PROPS national-market review capture (DRAFT ONLY — not deployed)",
-  "git_head": "1a8576973d4ad5d1a7e15990461771025f6a9d58",
+  "git_head": "33c67be04a1f83a897ffcd05578366afc39d33a0",
   "timestamp": "2026-12-18T06:03:12.686Z",
   "server": "http://127.0.0.1:8796",
   "source_root": "dist",
@@ -562,5 +562,6 @@
     "kind": "LOCAL MOCK"
   },
   "failures": [],
-  "status": "PASS"
+  "status": "PASS",
+  "candidate_commit": "33c67be04a1f83a897ffcd05578366afc39d33a0"
 }

@@ -107,5 +107,5 @@ Pre-fix note (honest record): the first full-chain run failed `verify:browser` o
 - **Design critique:** Codex.
 - **Implementation:** local Qwen4 engineering workers (research, asset audit, content-claims audit, renderer/wiring, verification capture).
 - **Orchestration:** Hermes/DeepSeek supervisor.
-- **Independent exact-SHA implementation review: PENDING** (review tier: supervisor first-line, exact-SHA; this packet is the review input, not a verdict).
+- **Independent exact-SHA implementation review:** conducted by Codex on the exact branch head after this metadata commit; verdict recorded separately on the owner coordination record. This packet is review input, not self-approval.
 - Draft campaign package (six held Barnstormers variants, channel registry, owner decisions) was prepared separately for owner review and is not committed to this public branch; no publication or spending occurred.
