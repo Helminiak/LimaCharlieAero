@@ -4186,5 +4186,20 @@
       "description": "Photographs and measurements from aircraft we have worked on: what was found and how it was documented. Detailed case records are published after the aircraft owner has reviewed them.",
       "intro": "Photographs and measurements from aircraft we have worked on: what was found and how it was documented. Detailed case records are published after the aircraft owner has reviewed them."
     }
+  },
+  "e-props-engineering": {
+    "title": "E-PROPS Engineering & Technology: LUKY, Testing, Comparison, Inertia",
+    "heading": "E-PROPS Engineering & Technology",
+    "description": "How E-PROPS designs propellers with LUKY, tests them on ground benches and flight-test aircraft, compares installations and evaluates weight, inertia, materials and noise.",
+    "intro": "An original Lima Charlie Aero guide to the engineering methods E-PROPS publishes: from multiobjective design and factory testing to flight comparison, moment of inertia, materials and the limits of manufacturer claims.",
+    "topic": "eprops",
+    "last_modified": "2026-12-18",
+    "hero_id": null,
+    "proof": [],
+    "eprops": {
+      "market": "engineering",
+      "nav_label": "Engineering & Technology",
+      "eyebrow": "E-PROPS engineering · Lima Charlie Aero"
+    }
   }
 }

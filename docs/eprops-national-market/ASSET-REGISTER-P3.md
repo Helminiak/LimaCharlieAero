@@ -4,6 +4,8 @@
 
 **Rights basis (owner-stated):** the owner confirmed on 2026-12-18 that manufacturer permission exists to use E-PROPS France website material on LCA’s E-PROPS pages. Every image below is a factory-published asset from the official E-PROPS aircraft site (`https://aircraft.e-props.fr/`), with the source path recorded. These are **E-PROPS manufacturer images**, not LCA work. Third-party aircraft-gallery photos in `pictures.php` (`images/aeronefs/a/...`, e.g. MTO-14, TANARG-02) were deliberately excluded because their individual rights are not established.
 
+**P4 note (18 December 2026):** placements have been updated by the owner amendments and `ASSET-REGISTER-P4.md`; where this file and the P4 register differ, P4 is current. `eprops-factory-spacek-sd1` was removed from the built registry in P4 and is not shipped. The P3 source URLs and provenance below remain valid for retained images.
+
 **Attribution used on page:** “Manufacturer image — E-PROPS” (and specific subject credits in captions). Local optimized WebP copies live in `assets-src/images/eprops/factory/` with metadata stripped; source URLs and alt text are recorded in `content/proof-assets.json`.
 
 | Proof ID | Factory source URL | Credit | Local asset | Alt / subject | Used on |

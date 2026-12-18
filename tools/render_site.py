@@ -16,7 +16,7 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
         return f"""<div class="actions"><a class="button" href="/support-request?topic={E(topic)}">Request Service</a><a class="button secondary" href="tel:{site['phone']}">Call the Shop</a><a class="button secondary" href="sms:{site['phone']}">Text the Shop</a></div>"""
 
     def card(item, label=None):
-        label = label or ('Owner notice' if item['type']=='notice' else 'Owner answer')
+        label = label or ('Owner notice' if item['type']=='notice' else 'External safety advisory' if item['type']=='advisory' else 'Owner answer')
         return f'''<article class="card"><p class="tag">{E(label)}</p><h3><a href="/{E(item['slug'])}">{E(item['title'])}</a></h3><p>{E(item['summary'])}</p><p class="meta">Published <time datetime="{item['published']}">{item['published']}</time></p></article>'''
 
     def notices():
@@ -25,16 +25,20 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
 
     def eprops_hub_preload():
         try:
-            base = registry['eprops-factory-dova']['asset']
-            stem = base[:-5]
-            def url(suffix):
-                return amap[stem + suffix + '.webp']
-            mobile = ', '.join(f'{url(f"-responsive-{w}")} {w}w' for w in (160, 352))
-            desktop = ', '.join(f'{url(f"-responsive-{w}")} {w}w' for w in (400, 640, 800)) + f', {amap[base]} 1200w'
-            return (f'<link rel="preload" as="image" type="image/webp" media="(max-width:759px)" '
-                    f'imagesrcset="{mobile}" imagesizes="100vw" href="{url("-responsive-352")}" fetchpriority="high">'
-                    f'<link rel="preload" as="image" type="image/webp" media="(min-width:760px)" '
-                    f'imagesrcset="{desktop}" imagesizes="100vw" href="{amap[base]}" fetchpriority="high">')
+            def make(proof_id, mobile_widths, desktop_widths, mobile_sizes, desktop_sizes):
+                base = registry[proof_id]['asset']
+                stem = base[:-5]
+                def url(w):
+                    return amap[stem + f'-responsive-{w}.webp']
+                mset = ', '.join(f'{url(w)} {w}w' for w in mobile_widths)
+                dset = ', '.join(f'{url(w)} {w}w' for w in desktop_widths) + f', {amap[base]} 1200w'
+                mfallback = url(mobile_widths[-1])
+                return (f'<link rel="preload" as="image" type="image/webp" media="(max-width:759px)" '
+                        f'imagesrcset="{mset}" imagesizes="{mobile_sizes}" href="{mfallback}" fetchpriority="high">'
+                        f'<link rel="preload" as="image" type="image/webp" media="(min-width:760px)" '
+                        f'imagesrcset="{dset}" imagesizes="{desktop_sizes}" href="{amap[base]}" fetchpriority="high">')
+            return (make('eprops-factory-dova', (160, 352), (400, 640, 800), '100vw', '100vw')
+                    + make('eprops-factory-glorieuse-blades', (160, 352), (400, 640, 800), '50vw', '50vw'))
         except Exception:
             return ''
     template = Template((ROOT / 'templates/page.html').read_text(encoding='utf-8'))
@@ -62,7 +66,19 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
         if any(r.get('status')=='ad_in_effect' for r in published):
             notice = '<div class="notice-bar"><div class="container">'+E(site['notice_bar'])+' <a href="/owner-notices#in-effect">Check applicability</a></div></div>'
         case_styles = '<style>' + (ROOT/'templates/case-records.css').read_text() + '</style>' if key=='our-work' else ''
-        markup = template.substitute(case_styles=case_styles, image_preload=home_preloads(amap) if key=='index' else (eprops_hub_preload() if key=='e-props-dealer-support' else ''), menu_js=(ROOT/'templates/menu.js').read_text(), title=E(p['title']),
+        font_preload = '<link rel="preload" as="font" type="font/woff2" href="' + E(amap['assets/fonts/archivo-latin.woff2']) + '" crossorigin>'
+        if key in ('index', 'e-props-dealer-support'):
+            built_css = (out / amap['css'].lstrip('/')).read_text(encoding='utf-8').replace('url("fonts/', 'url("/assets/fonts/')
+            css_tag = '<style>' + built_css + '</style>'
+        else:
+            css_tag = '<link rel="stylesheet" href="' + E(amap['css']) + '">'
+        page_script = ''
+        if key.startswith('e-props-'):
+            case_styles += '<style>' + (ROOT/'templates/eprops.css').read_text(encoding='utf-8') + '</style>'
+        if key == 'e-props-engineering':
+            page_script = '<script>' + (ROOT/'templates/eprops-compare.js').read_text(encoding='utf-8') + '</script>'
+            case_styles += '<style>' + (ROOT/'templates/eprops-engineering.css').read_text(encoding='utf-8') + '</style>'
+        markup = template.substitute(font_preload=font_preload, css_tag=css_tag, case_styles=case_styles, page_script=page_script, image_preload=home_preloads(amap) if key=='index' else (eprops_hub_preload() if key=='e-props-dealer-support' else ''), menu_js=(ROOT/'templates/menu.js').read_text(), title=E(p['title']),
                     description=E(p['description']), canonical=E(canonical), robots=robots, ogtype=kind,
                     social=social, social_alt=E(registry[SOCIAL[family]]['alt']), css=amap['css'], js=amap['js'],
                     schema=json.dumps(data,ensure_ascii=False).replace('<',r'\u003c'), wordmark=amap['header-wordmark'],
@@ -91,8 +107,8 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
         render(key, p, aliases + body)
     for r in public:
         p = {'title': r['title'], 'description': r['summary'], 'last_modified': r['last_modified']}
-        meta = f"""<p class="meta">Published {r['published']} · Substantive update {r['last_modified']}""" + (f" · Source checked {r['last_review']}" if r['type'] == 'notice' else '') + '</p>'
-        review = f"""<p class="source-note">Review status: source checked {r['last_review']}; next review {r['next_review']}. Reviewer: {E(r['reviewer'])}.</p>""" if r['type'] == 'notice' else ''
+        meta = f"""<p class="meta">Published {r['published']} · Substantive update {r['last_modified']}""" + (f" · Source checked {r['last_review']}" if r['type'] in ('notice', 'advisory') else '') + '</p>'
+        review = f"""<p class="source-note">Review status: source checked {r['last_review']}; next review {r['next_review']}. Reviewer: {E(r['reviewer'])}.</p>""" if r['type'] in ('notice', 'advisory') else ''
         if r.get('source_note'):
             checked = date.fromisoformat(r['last_review'])
             note = r['source_note'].replace('{last_review}', f'{checked:%B} {checked.day}, {checked.year}')
@@ -100,12 +116,20 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
             if r['reviewer']:
                 review += '<p>Reviewer: ' + E(r['reviewer']) + '.</p>'
         state = f"""<p class="notice-strip">This entry is {r['state']}. """ + (f"""<a href="/{E(r['replaced_by'])}">Read the replacement notice</a>.""" if r.get('replaced_by') else 'It is retained for reference; check current source documents.') + '</p>' if r['state'] != 'published' else ''
-        doc = f"""<p><strong>Manufacturer reference:</strong> {E(r['document'])} · Issue {r['issue_date']}</p><p class="meta">Supersedes {E(r.get('supersedes', ''))}. Source documents were checked; this is not an aircraft compliance determination. Check the manufacturer portal for later revisions.</p>""" + review if r['type'] == 'notice' else ''
-        sources = '<h2>Official source documents</h2><ul class="source-list">' + ''.join((f'''<li><a href="{safe_link(u)}">{('Manufacturer document: ' + E(r.get('document', '')) if i == 0 else 'ROTAX technical documentation portal' if 'technical-documentation' in u else ('FAA AD 2026-22-03 — official rule' if '2026-22307' in u else 'FAA AD 2026-16-11 — official rule') if 'govinfo.gov' in u else 'Federal Register correction to FAA AD 2026-22-03' if '/C1-2026-22307/' in u else 'EASA AD 2026-0170 — official record' if 'ad.easa.europa.eu' in u else urlparse(u).netloc)}</a></li>''' for i, u in enumerate(r['sources']))) + '</ul>' if r['sources'] else ''
-        body = '<section class="hero"><div class="container"><p class="eyebrow">' + ('Owner notice' if r['type'] == 'notice' else 'Owner answer') + '</p><h1>' + E(r['title']) + '</h1><p class="lead">' + E(r['summary']) + '</p></div></section><section class="section"><div class="container prose">' + state + meta + doc + ''.join(('<p>' + E(t) + '</p>' for t in r['body'])) + sources + actions(r.get('topic', 'unsure')) + '<a href="/updates">All owner answers and updates</a></div></section>'
+        doc = f"""<p><strong>Manufacturer reference:</strong> {E(r['document'])} · Issue {r['issue_date']}</p><p class="meta">Supersedes {E(r.get('supersedes', ''))}. Source documents were checked; this is not an aircraft compliance determination. Check the manufacturer portal for later revisions.</p>""" + review if r['type'] == 'notice' else (f"""<p><strong>Advising authority:</strong> {E(r.get('advising_authority', ''))} · {E(r.get('jurisdiction', ''))} · Published {E(r.get('issue_date', ''))}</p><p class="meta">External authority advisory — not an FAA AD, ROTAX bulletin or airworthiness directive. This is not an aircraft compliance or operational determination.</p>""" + review if r['type'] == 'advisory' else '')
+        source_check_html = ''
+        sc = r.get('source_check')
+        if sc:
+            vitems = ''.join('<li>' + E(x) + '</li>' for x in sc.get('verified', []))
+            nvitems = ''.join('<li>' + E(x) + '</li>' for x in sc.get('not_verified', []))
+            source_check_html = ('<details class="source-check"><summary>Source refresh check ' + E(sc.get('checked_on', '')) + ' — ' + E(sc.get('status', '')) + '</summary><ul>' + vitems + '</ul>'
+                + ('<p><strong>Not verified:</strong></p><ul>' + nvitems + '</ul>' if nvitems else '')
+                + '<p class="source-note">Original last-review/source-verified dates are retained where a full current revision comparison could not be completed. This check records what was actually retrieved and compared.</p></details>')
+        sources = '<h2>Official source documents</h2><ul class="source-list">' + ''.join((f'''<li><a href="{safe_link(u)}">{('Manufacturer document: ' + E(r.get('document', '')) if i == 0 else 'ROTAX technical documentation portal' if 'technical-documentation' in u else ('FAA AD 2026-22-03 — official rule' if '2026-22307' in u else 'FAA AD 2026-16-11 — official rule') if 'govinfo.gov' in u else 'Federal Register correction to FAA AD 2026-22-03' if '/C1-2026-22307/' in u else 'EASA AD 2026-0170 — official record' if 'ad.easa.europa.eu' in u else 'Swiss FOCA advisory (English)' if '/en/update-zu-stoerungen' in u else 'Swiss FOCA SAND 2024-003 (German page)' if 'foca-sand-2024-003' in u else urlparse(u).netloc)}</a></li>''' for i, u in enumerate(r['sources']))) + '</ul>' if r['sources'] else ''
+        body = '<section class="hero"><div class="container"><p class="eyebrow">' + ('Owner notice' if r['type'] == 'notice' else 'External safety advisory' if r['type'] == 'advisory' else 'Owner answer') + '</p><h1>' + E(r['title']) + '</h1><p class="lead">' + E(r['summary']) + '</p></div></section><section class="section"><div class="container prose">' + state + meta + doc + source_check_html + ''.join(('<p>' + E(t) + '</p>' for t in r['body'])) + sources + actions(r.get('topic', 'unsure')) + '<a href="/updates">All owner answers and updates</a></div></section>'
         if r.get('change'):
             hero = body.split('</section>',1)[0]+'</section>'
-            body = hero+'<section class="section"><div class="container prose">'+state+rotax_notices.detail(r,meta,review)+'<p><a href="/owner-notices">All ROTAX notices</a></p></div></section>'
+            body = hero+'<section class="section"><div class="container prose">'+state+rotax_notices.detail(r,meta,review)+source_check_html+'<p><a href="/owner-notices">All ROTAX notices</a></p></div></section>'
         render(r['slug'], p, body, 'article', r)
     for key, title, summary, items in [('updates', 'Owner answers and updates', 'Useful owner questions, service planning and source-backed notices.', published), ('owner-notices', 'ROTAX owner notices', 'Maintain the exact source, revision and applicability review for your aircraft.', [r for r in published if r['type'] == 'notice'])]:
         hub_sections = json.loads((ROOT / 'content/hubs.json').read_text()).get(key, [])
@@ -113,7 +137,13 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
         body = f'<section class="hero"><div class="container"><h1>{title}</h1><p class="lead">{summary}</p></div></section><section class="section"><div class="container"><div class="cards">' + ''.join((card(r) for r in items)) + '</div><div class="prose">' + hub_content + '</div><p class="source-note">This is a maintained selection of notices relevant to the services described here, not a complete bulletin database or a determination of your aircraft’s status.</p>' + actions('notice' if key == 'owner-notices' else 'unsure') + '</div></section>'
         if key == 'owner-notices':
             archive_records = [r for r in public if r['type']=='notice']
+            advisory_records = [r for r in public if r['type']=='advisory' and r['state']=='published']
             hero = body.split('</section>',1)[0]+'</section>'
-            body = hero+'<section class="section"><div class="container notice-hub">'+rotax_notices.hub(archive_records,images,card)+'<div class="prose">'+hub_content+'</div></div></section>'
+            advisory_block = ''
+            if advisory_records:
+                advisory_block = ('<section id="external-advisories"><h2>External authority advisories</h2>'
+                    '<p class="source-note">Separate from ROTAX bulletins and FAA airworthiness directives. These are external authority notices retained for reference; they do not replace or hide the active directives above and are not operational approvals.</p>'
+                    '<div class="cards">' + ''.join(card(a, 'External safety advisory') for a in advisory_records) + '</div></section>')
+            body = hero+'<section class="section"><div class="container notice-hub">'+rotax_notices.hub(archive_records,images,card)+advisory_block+'<div class="prose">'+hub_content+'</div></div></section>'
         render(key, {'title': title, 'description': summary, 'last_modified': max([site['date']] + [r['last_modified'] for r in items])}, body)
     return routes

@@ -193,3 +193,12 @@ References are to `content/pages.json` (`"e-props-dealer-support"` block, L2602�
 ## P3 factory imagery (2026-12-18)
 
 P3 campaign imagery (19 E-PROPS factory photographs used under owner-stated manufacturer permission) is registered with exact source URLs, credits and page placement in `ASSET-REGISTER-P3.md`. Third-party aircraft-gallery photos in the France site `pictures.php` gallery are excluded pending rights.
+
+## P4 owner-amendment application imagery (2026-12-18)
+
+P3 excluded the aircraft gallery in `pictures.php` because individual photographer rights were not independently documented. The owner’s later amendments (issue #30, comment 7846992687 and follow-ups through 7847646358) directed replacement of the Gyroplanes and Ultralights application imagery with actual aircraft from the E-PROPS France site, under the existing owner-stated manufacturer permission and with exact source/provenance records. This draft therefore adds seven gallery-card photographs: AutoGyro Calidus, Magni M16, Cavalon, ELA 10 Eclipse (detail), Humbert Tétras, DAR SOLO and ICP Savannah S.
+
+- **Basis:** owner-stated permission for E-PROPS France website material (same basis recorded in `ASSET-REGISTER-P3.md`), accessed 2026-12-18. Each proof entry in `content/proof-assets.json` records the exact image URL, gallery page, gallery card caption linking to the E-PROPS aircraft catalogue, and the owner-instruction reference.
+- **Caveat preserved:** final written manufacturer terms and any third-party photographer licence for individual gallery submissions have not been independently verified in this repository. These assets are marked `CLEARED` for this **private draft only**; confirm written terms or replace before any public release. This is recorded on every P4 proof entry and in `ASSET-REGISTER-P4.md`.
+- **Caption discipline:** each use identifies the actual aircraft and category scope, marks the photo “Manufacturer gallery image — E-PROPS” (not LCA work), and states that it is application context, not a specific installation or fitment claim. US Part 103 eligibility is not asserted for European ULM/light aircraft. Only ICP Savannah S carries an explicit DURANDAL carbon-propeller label from the E-PROPS gallery card; it is still not an LCA installation.
+- **Excluded still:** all other gallery photos not listed in `ASSET-REGISTER-P4.md`, and the third-party vendor catalogue images with unclear provenance.

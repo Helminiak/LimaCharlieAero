@@ -17,7 +17,7 @@ if(form){
  const legacy={'Prebuy':'prebuy','Records review':'records','E-PROPS propeller support':'eprops','ROTAX Alert Service Bulletin / applicability review':'notice','ROTAX engine systems / troubleshooting':'symptom','Avionics / Electrical / Panel Support':'avionics','Five-Year Rubber Hose Package':'service'};
  const query=new URLSearchParams(location.search),requested=query.get('topic')||query.get('need')||query.get('need_type')||(query.get('request')==='rotax-asb-review'?'notice':'');
  const market=form.elements.namedItem('eprops_market'),info=document.querySelector('#topic-prefill');
- const marketLabels={'overview':'E-PROPS overview','light-sport':'Light Sport','gyroplanes':'Gyroplanes','ultralights':'Ultralights','experimental':'Experimental','specialized':'Specialized'};
+ const marketLabels={'overview':'E-PROPS overview','light-sport':'Light Sport','gyroplanes':'Gyroplanes','ultralights':'Ultralights','experimental':'Experimental','specialized':'Specialized','warranty':'Warranty work','engineering':'Engineering & Technology'};
  const renderContext=()=>{
   const parts=[];
   if(topic.value)parts.push('Selected topic: '+topic.selectedOptions[0].textContent+'. You can change it below.');

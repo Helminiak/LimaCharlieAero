@@ -1,6 +1,6 @@
 from build_common import *
 
-EPROPS_MARKET_KEYS = {'e-props-light-sport', 'e-props-gyroplanes', 'e-props-ultralights', 'e-props-experimental', 'e-props-specialized', 'e-props-warranty'}
+EPROPS_MARKET_KEYS = {'e-props-light-sport', 'e-props-gyroplanes', 'e-props-ultralights', 'e-props-experimental', 'e-props-specialized', 'e-props-warranty', 'e-props-engineering'}
 
 def page_schema(key, p, site, canonical, article, asset):
     graph = [{'@type': 'LocalBusiness', '@id': site['domain'] + '/#business', 'name': site['company'], 'url': site['domain'] + '/', 'telephone': site['phone'], 'email': site['email'], 'address': {'@type': 'PostalAddress', 'addressLocality': 'Gastonia', 'addressRegion': 'NC', 'addressCountry': 'US'}}, {'@type': 'WebPage', '@id': canonical, 'name': p['title'], 'url': canonical, 'description': p['description']}]
