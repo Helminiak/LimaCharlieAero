@@ -25,7 +25,7 @@ FAMILIES = {
         'kind': 'Geared engines · Counter-clockwise',
         'image': 'eprops-factory-marco',
         'blurb': 'Counter-clockwise ground-adjustable carbon propeller for geared engines, 120–194 cm, two to five blades. Published TBO up to 4,000 h by model.',
-        'facts': ['Counter-clockwise (CCW) rotation; tractor application listed', 'Published TBO up to 4,000 h by model', 'Configuration review required'],
+        'facts': ['CCW rotation; tractor listings in fetched sources; pusher fitment needs review', 'Published TBO up to 4,000 h by model', 'Configuration review required'],
         'credit': 'Application photo · Manufacturer image — E-PROPS; model not stated',
         'link': '/e-props-light-sport',
         'link_label': 'Market fitment',
@@ -181,7 +181,7 @@ P3_MARKETS = {
         'section_caption': 'E-PROPS factory inspection · Manufacturer image — E-PROPS',
         'why_h2': 'What a gyroplane asks of its propeller.',
         'range_h2': 'Start with clearance, rotation and loading.',
-        'range_lead': 'Gyroplane configurations are reviewed individually. E-PROPS lists DURANDAL and EXCALIBUR for geared applications; direct-drive pusher options such as CLARENT/BELISANDRE are under development, not released.',
+        'range_lead': 'Gyroplane configurations are reviewed individually. E-PROPS lists DURANDAL and EXCALIBUR for geared applications; both are tractor listings in the fetched sources, so pusher fitment needs separate review. Direct-drive pusher options such as CLARENT/BELISANDRE are under development, not released.',
         'family_images': {'durandal': 'eprops-durandal', 'excalibur': 'eprops-factory-marco'},
         'final_h2': 'Tell us about your gyroplane.',
         'final_p': 'Send the model, engine, gearbox, propeller diameter and clearance photos. We will tell you what needs checking before a quote.',
@@ -264,7 +264,7 @@ def fimg(images, subject, alt=None, cls='', eager=False, sizes='(max-width:760px
     cands = [(width, images.assets[src[:-5] + f'-responsive-{width}.webp'])
              for width in RESPONSIVE_WIDTHS if width < w]
     cands.append((w, images.assets[src]))
-    mobile = [(width, url) for width, url in cands if width <= 640]
+    mobile = [(width, url) for width, url in cands if width <= (352 if role == 'hero' else 640)]
     img = (f'<img class="{cls}" src="{images.assets[src]}" srcset="{_srcset(images, src, w)}" '
            f'sizes="{sizes}" width="{w}" height="{h}" style="object-position:{E(rec.get("focal", "50% 50%"))}" '
            f'alt="{E(alt)}" data-subject="{subject}" data-purpose="{role}" {priority}>')
@@ -277,6 +277,8 @@ def fimg(images, subject, alt=None, cls='', eager=False, sizes='(max-width:760px
 def proof_figure(images, pid, caption=None, cls='', role='evidence'):
     rec = images.registry[pid]
     cap = caption if caption is not None else rec.get('caption', '')
+    if pid.startswith('eprops-factory') and cls == 'ep3-doc':
+        cls += ' ep3-doc-factory'
     return (f'<figure class="{cls}">{images.image(pid, role, caption=cap)}'
             f'<figcaption>{E(cap)}</figcaption></figure>')
 
@@ -314,7 +316,7 @@ def spec_table(family_ids):
     )
 
 
-def family_cards(ids, images, overrides=None):
+def family_cards(ids, images, overrides=None, local_anchor=False):
     overrides = overrides or {}
     out = ''
     for fid in ids:
@@ -326,11 +328,13 @@ def family_cards(ids, images, overrides=None):
             media = '<div class="ep3-frame-media-wrap"><figure class="ep3-frame-media">' + fi + '</figure></div>'
         facts = ''.join(f'<li>{E(x)}</li>' for x in f['facts'])
         credit = f'<p class="ep3-credit">{E(f["credit"])}</p>' if f['credit'] else ''
+        href = '#approval' if local_anchor else safe_link(f['link'])
+        label = 'Fitment & approval on this page' if local_anchor else f['link_label']
         out += (
             f'<article class="ep3-frame{(' ep3-dev' if not media else '')}">{media}'
             f'<div class="ep3-frame-copy"><p class="ep3-kind">{E(f["kind"])}</p><h3>{E(f["name"])}</h3>'
             f'<p>{E(f["blurb"])}</p><ul class="ep3-facts">{facts}</ul>{credit}'
-            f'<p class="ep3-more"><a href="{safe_link(f["link"])}">{E(f["link_label"])} →</a></p></div></article>'
+            f'<p class="ep3-more"><a href="{href}">{E(label)} →</a></p></div></article>'
         )
     return out
 
@@ -482,10 +486,13 @@ def themed_hub_details(p, site):
 
 
 def market_families(e, cfg, images):
+    fams = e.get('families', [])
+    released = [x for x in fams if x != 'vorpaline']
+    four = ' ep3-four' if len(released) == 4 else ''
     return (
         f'<section class="ep3-sand ep3-pad" id="range"><div class="ep3-wrap ep3-range-head">'
         f'<div><p class="ep3-eyebrow">The propellers</p><h2>{E(cfg["range_h2"])}</h2></div><p>{E(cfg["range_lead"])}</p></div>'
-        f'<div class="ep3-family-grid">{family_cards(e.get("families", []), images, cfg.get("family_images", {}))}</div>'
+        f'<div class="ep3-family-grid{four}">{family_cards(fams, images, cfg.get("family_images", {}), local_anchor=True)}</div>'
         f'<div class="ep3-wrap"><p class="ep3-credit">Manufacturer figures from E-PROPS product, data-sheet, TBO and design pages, accessed 18 December 2026. '
         f'Certified EPGU3 limits: TBO 2,000 h or 84 months, life limit 4,000 h; geared engines only. '
         f'<a href="#tech">Technical details</a></p></div></section>'
@@ -540,7 +547,7 @@ def market_page(key, p, pages, site, images, cases, notices):
     )
     # Authorization
     out += (
-        f'<section class="ep3-auth"><div class="ep3-wrap"><p class="ep3-eyebrow">Approval path</p>'
+        f'<section class="ep3-auth" id="approval"><div class="ep3-wrap"><p class="ep3-eyebrow">Approval path</p>'
         f'<h2>{E(e["authorization_heading"])}</h2><p>{E(e["authorization"])}</p>'
         f'{cta(market, site, secondary=("/e-props-dealer-support", "All E-PROPS markets"))}</div></section>'
     )

@@ -118,6 +118,11 @@ try {
             const links = [...document.querySelectorAll('.eprops-nav a')];
             return links.length === 6 && links[links.length - 1].getBoundingClientRect().bottom <= window.innerHeight + 1;
           })(),
+          copy_readable_width: [...document.querySelectorAll('.ep3-frame-copy, .ep3-leadframe-copy')].every(el => el.getBoundingClientRect().width >= 140),
+          hub_gutters_ok: [...document.querySelectorAll('.ep3-duo .ep3-frame')].every(el => {
+            const r = el.getBoundingClientRect();
+            return r.left >= 15 && (window.innerWidth - r.right) >= 15;
+          }),
           product_media_contained: [...document.querySelectorAll('.ep3-frame-media-wrap, .ep3-macro-media, .ep3-leadframe')].every(box => {
             const img = box.querySelector('img');
             if (!img) return true;
@@ -134,6 +139,8 @@ try {
         six_market_nav_links: metrics.navLinks === 6,
         primary_cta_links_to_request: metrics.ctaHref.includes(`/support-request?topic=eprops&market=${route.market}`),
         product_media_contained: metrics.product_media_contained,
+        copy_readable_width: metrics.copy_readable_width,
+        hub_gutters_ok: metrics.hub_gutters_ok,
         market_nav_in_mobile_fold: metrics.navInMobileFold,
         ...(route.market === 'overview'
           ? {hub_has_P00126IB: metrics.hasTcds, hub_has_1_27_IPS: metrics.hasBefore, hub_has_0_04_IPS: metrics.hasAfter, hub_has_owner_attested: metrics.hasOwnerAttested}

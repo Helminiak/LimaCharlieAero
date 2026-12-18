@@ -338,6 +338,9 @@ textarea { min-height: 100px; }
 /* E-PROPS P3 campaign — "Night Flight" (draft, LCA tokens) */
 .ep3 { background: var(--night); color: #fff; }
 .ep3 img { display: block; max-width: 100%; }
+.ep3 picture { display: block; width: 100%; height: 100%; }
+.ep3-hero-media picture, .ep3-macro-media picture, .ep3-test-media picture, .ep3-cta-media picture { position: absolute; inset: 0; }
+.ep3-hero-media picture > img, .ep3-macro-media picture > img, .ep3-test-media picture > img, .ep3-cta-media picture > img { width: 100%; height: 100%; object-fit: cover; }
 .ep3 figure { margin: 0; min-width: 0; }
 .ep3 p { max-width: 62ch; }
 .ep3 a { color: inherit; }
@@ -404,15 +407,17 @@ textarea { min-height: 100px; }
 /* Range */
 .ep3-range-head { display: flex; justify-content: space-between; align-items: end; gap: 24px 48px; flex-wrap: wrap; margin-bottom: 32px; }
 .ep3-range-head p { max-width: 38ch; color: var(--ink-2); }
-.ep3-leadframe { position: relative; isolation: isolate; min-height: 600px; display: flex; align-items: flex-end; overflow: hidden; background: var(--night); }
-.ep3-leadframe > .ep3-frame-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; z-index: -2; }
-.ep3-leadframe::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgba(4, 16, 29, .97) 0, rgba(4, 16, 29, .82) 34%, rgba(4, 16, 29, 0) 72%); }
+.ep3-leadframe { display: grid; grid-template-columns: 1fr 1fr; background: var(--night); color: #fff; overflow: hidden; }
+.ep3-leadframe > picture, .ep3-leadframe > .ep3-frame-img { position: relative; inset: auto; width: 100%; height: 100%; min-height: 520px; background: #fff; }
+.ep3-leadframe > picture > img, .ep3-leadframe > .ep3-frame-img { width: 100%; height: 100%; min-height: 520px; object-fit: cover; object-position: 50% 42%; }
 .ep3-sand .ep3-leadframe { color: #fff; }
 .ep3-sand .ep3-leadframe p, .ep3-sand .ep3-leadframe a { color: #fff; }
 .ep3-sand .ep3-leadframe .ep3-kind { color: var(--amber); }
 .ep3-sand .ep3-leadframe .ep3-credit { color: #d7e1ea; }
 .ep3-sand .ep3-mosaic a, .ep3-sand .ep3-mosaic span { color: #fff; }
-.ep3-leadframe-copy { width: 100%; padding-block: 36px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px 56px; align-items: end; }
+.ep3-leadframe .ep3-wrap.ep3-leadframe-copy { max-width: none; margin: 0; padding: clamp(28px, 4vw, 64px); display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.ep3-leadframe-copy h3 { font-size: clamp(2.2rem, 4.8vw, 4.6rem); line-height: .9; }
+.ep3-leadframe-copy > div { width: 100%; }
 .ep3-leadframe h3 { font-size: clamp(2.3rem, 5.6vw, 5.4rem); line-height: .88; }
 .ep3-kind { color: var(--amber); font-weight: 750; margin: 0 0 10px; }
 .ep3-leadframe p { color: #fff; }
@@ -420,8 +425,10 @@ textarea { min-height: 100px; }
 .ep3-facts li { padding-left: 16px; position: relative; font-size: .93rem; }
 .ep3-facts li::before { content: ""; position: absolute; left: 0; top: .58em; width: 7px; height: 7px; background: var(--orange); }
 .ep3-more a { font-weight: 750; }
-.ep3-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px; }
+.ep3-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; width: 100%; max-width: 1440px; margin-inline: auto; padding-inline: clamp(20px, 5vw, 72px); }
 .ep3-splitframe { display: grid; grid-template-rows: 300px 1fr; background: #fff; color: var(--ink); }
+.ep3-splitframe > picture, .ep3-splitframe > .ep3-frame-img { width: 100%; height: 100%; display: block; }
+.ep3-splitframe > picture > img { width: 100%; height: 100%; object-fit: cover; }
 .ep3-splitframe .ep3-frame-img { width: 100%; height: 100%; object-fit: cover; }
 .ep3-splitframe .ep3-frame-copy { padding: clamp(22px, 3vw, 40px); }
 .ep3-splitframe .ep3-kind { color: var(--orange-d); }
@@ -482,6 +489,7 @@ textarea { min-height: 100px; }
 /* Records & docs */
 .ep3-docs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
 .ep3-doc img { width: 100%; height: 215px; object-fit: cover; object-position: top; background: #fff; }
+.ep3-doc-factory img { object-position: center; }
 .ep3-doc figcaption { font-size: .84rem; line-height: 1.45; padding-top: 8px; color: var(--ink-2); }
 
 /* Technical details */
@@ -527,6 +535,7 @@ textarea { min-height: 100px; }
 .ep3-num { font: 800 .8rem ui-monospace, monospace; color: var(--orange-d); letter-spacing: .08em; }
 .ep3-lens-card h3 { font-size: clamp(1.4rem, 2.1vw, 1.85rem); margin: 4px 0 8px; }
 .ep3-lens-card p { color: var(--ink-2); font-size: .96rem; }
+.ep3-family-grid.ep3-four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .ep3-family-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 16px; margin-top: 26px; width: 100%; max-width: 1440px; margin-inline: auto; padding-inline: clamp(20px, 5vw, 72px); }
 .ep3-frame { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
 .ep3-frame-media-wrap { height: 250px; overflow: hidden; background: var(--night); }
@@ -577,10 +586,14 @@ textarea { min-height: 100px; }
   .ep3-macro { grid-template-columns: 1fr; }
   .ep3-macro-media { min-height: 300px; }
   .ep3-macro-copy { padding: 32px 20px 40px; }
-  .ep3-leadframe { min-height: 520px; }
-  .ep3-leadframe-copy { grid-template-columns: 1fr; padding-block: 26px; gap: 12px; }
+  .ep3-leadframe { grid-template-columns: 1fr; }
+  .ep3-leadframe > picture, .ep3-leadframe > .ep3-frame-img { min-height: 0; height: 270px; }
+  .ep3-leadframe > picture > img, .ep3-leadframe > .ep3-frame-img { min-height: 0; height: 270px; object-fit: contain; }
+  .ep3-leadframe .ep3-wrap.ep3-leadframe-copy { padding: 24px 20px 30px; }
   .ep3-duo, .ep3-scope-grid, .ep3-split { grid-template-columns: 1fr; }
   .ep3-splitframe { grid-template-rows: 230px auto; }
+  .ep3-family-grid.ep3-four { grid-template-columns: 1fr; }
+  .ep3-duo { padding-inline: clamp(16px, 4vw, 48px); }
   .ep3-test .ep3-wrap { padding-top: 210px; }
   .ep3-test-media, .ep3-test::before { height: 300px; }
   .ep3-test-top { grid-template-columns: 1fr; }
