@@ -1,4 +1,4 @@
-"""E-PROPS composition renderer (draft, task P2-A1a).
+"""E-PROPS composition renderer (draft).
 
 Renders the E-PROPS dealer hub and the five market pages from the
 frozen LCA-EPR-01 schema (2026-12-18). Not yet wired into
@@ -43,15 +43,15 @@ FAMILIES = {
         'name': 'ASCALON',
         'drive': 'Direct-drive Lycoming/Continental 100–270 hp (per manufacturer table)',
         'pitch': 'Ground-adjustable, 2 or 3 blades',
-        'stated': '183/188/193 cm listed; 6–7 kg; max RPM 3,300; max power 157 kW (2-blade) / 201 kW (3-blade) per manual; 2,500 h inspection interval',
-        'source': 'E-PROPS product page + ASCALON Installation & Maintenance Manual Rev 01.00, accessed 2026-12-18',
+        'stated': '183/188/193 cm; max RPM 3,300; website: 6 kg 2-blade / 7 kg 3-blade and 2,500 h inspection interval; manual Rev 01.00: 6.5 kg (190 cm 2-blade), 157/201 kW max power, separate 200 FH / 12-month periodic inspection — provisional, source split',
+        'source': 'E-PROPS product page + ASCALON Installation & Maintenance Manual Rev 01.00 (provisional), accessed 2026-12-18; source distinction recorded in SOURCE-REGISTER Q9',
         'status': 'Manufacturer states EASA certification in progress, FAA to follow; not issued — outside P00126IB scope',
     },
     'vorpaline': {
         'name': 'VORPALINE / BELISANDRE',
         'drive': 'Direct-drive Jabiru 80–120 hp / VW (per manufacturer)',
         'pitch': 'Ground-adjustable',
-        'stated': 'No declared TBO; diameters/values not published in fetched sources — ask for current manufacturer data',
+        'stated': 'VORPALINE 3-blade: TBO 2,000 h per manufacturer TBO page; BELISANDRE/CLARENT: no declared TBO; diameters/values not published in fetched sources — ask for current manufacturer data',
         'source': 'E-PROPS product page/TBO page, accessed 2026-12-18',
         'status': 'Under development per E-PROPS; availability and delivery not confirmed',
     },
@@ -265,7 +265,7 @@ def eprops_page(key, p, pages, site, images, actions, cases, notices):
                        '</ol>' + (f'<p>{E(hx["dar_faa"])}</p>' if hx.get('dar_faa') else ''), 'sand')
         result += cert_path(p)
         skip = MEASURE_SKIP_IDS | {p.get('hero_id')}
-        # Hub gallery shows the first four work/document figures only (P2-A2):
+        # Hub gallery shows the first four work/document figures only:
         # the three E-PROPS product-image proofs stay on the market pages.
         work = [i for i in p['proof'] if i['proof_id'] not in skip and i['proof_id'] in images.registry
                 and not str(i.get('caption', '')).startswith('E-PROPS product image')]

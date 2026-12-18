@@ -16,10 +16,20 @@ if(form){
  const topics=new Set([...topic.options].map(o=>o.value));
  const legacy={'Prebuy':'prebuy','Records review':'records','E-PROPS propeller support':'eprops','ROTAX Alert Service Bulletin / applicability review':'notice','ROTAX engine systems / troubleshooting':'symptom','Avionics / Electrical / Panel Support':'avionics','Five-Year Rubber Hose Package':'service'};
  const query=new URLSearchParams(location.search),requested=query.get('topic')||query.get('need')||query.get('need_type')||(query.get('request')==='rotax-asb-review'?'notice':'');
- if(requested){const value=topics.has(requested)?requested:(Object.hasOwn(legacy,requested)?legacy[requested]:null);if(topics.has(value)){topic.value=value;const info=document.querySelector('#topic-prefill');info.hidden=false;info.textContent='Selected topic: '+topic.selectedOptions[0].textContent+'. You can change it below.'}}
+ const market=form.elements.namedItem('eprops_market'),info=document.querySelector('#topic-prefill');
  const marketLabels={'overview':'E-PROPS overview','light-sport':'Light Sport','gyroplanes':'Gyroplanes','ultralights':'Ultralights','experimental':'Experimental','specialized':'Specialized'};
+ const renderContext=()=>{
+  const parts=[];
+  if(topic.value)parts.push('Selected topic: '+topic.selectedOptions[0].textContent+'. You can change it below.');
+  if(topic.value==='eprops' && market && market.value && Object.hasOwn(marketLabels,market.value))parts.push('Market context: '+marketLabels[market.value]+'. You can change it below.');
+  info.hidden=!parts.length;info.textContent=parts.join(' ');
+ };
+ if(requested){const value=topics.has(requested)?requested:(Object.hasOwn(legacy,requested)?legacy[requested]:null);if(topics.has(value))topic.value=value;}
  const requestedMarket=query.get('market');
- if(Object.hasOwn(marketLabels,requestedMarket)){const market=form.elements.namedItem('eprops_market');if(market)market.value=requestedMarket;const info=document.querySelector('#topic-prefill');info.hidden=false;info.textContent+=(info.textContent?' ':'')+'Market context: '+marketLabels[requestedMarket]+'. You can change the topic below.'}
+ if(Object.hasOwn(marketLabels,requestedMarket) && market){market.value=requestedMarket;if(!topic.value)topic.value='eprops';}
+ renderContext();
+ topic.addEventListener('change',()=>{if(topic.value!=='eprops' && market)market.value='';renderContext();});
+ if(market)market.addEventListener('change',()=>{if(market.value && topic.value!=='eprops')topic.value='eprops';renderContext();});
  // Remove tracking query values from the address without copying them into the payload.
  if(location.search)history.replaceState(null,'',location.pathname+location.hash);
  const sync=()=>{email.required=method.value==='email';phone.required=['phone','text'].includes(method.value);document.querySelector('#email-required').textContent=email.required?' (required)':'';document.querySelector('#phone-required').textContent=phone.required?' (required)':''};
@@ -38,7 +48,7 @@ if(form){
   payload.set('source','support-request');payload.set('need_type',topic.value);
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
   try{const response=await fetch(form.action,{method:'POST',body:payload,headers:{Accept:'application/json'},signal:controller.signal});let data;try{data=await response.json()}catch{throw new Error('unconfirmed')}
-   if(response.ok&&(data.ok===true||data.success===true)){emit('form_accepted',topic.value);form.reset();sync();announce('Request submitted. Lima Charlie Aero will review your inquiry and contact you to discuss the next step. This does not confirm an appointment. For a time-sensitive concern, call or text 980.382.1344.',true)}
+   if(response.ok&&(data.ok===true||data.success===true)){emit('form_accepted',topic.value);form.reset();sync();renderContext();announce('Request submitted. Lima Charlie Aero will review your inquiry and contact you to discuss the next step. This does not confirm an appointment. For a time-sensitive concern, call or text 980.382.1344.',true)}
    else{if(response.ok)throw new Error('unconfirmed');const errors=Array.isArray(data.errors)?data.errors:[];for(const error of errors){const field=form.elements.namedItem(error.field);if(field&&field.id)problem(field,String(error.message||'Check this field.'))}
     announce(response.status===429?'The form service is receiving too many requests. Wait before trying again, or call/text the shop.':response.status>=500?'We could not confirm submission. Call or text the shop before resending, so a duplicate request can be avoided.':'The request was not accepted. Check the indicated fields or call/text the shop. Your details remain in the form.',false)}
   }catch{announce('We could not confirm submission. Your details remain in the form. Call or text the shop before resending to avoid a possible duplicate.',false)}

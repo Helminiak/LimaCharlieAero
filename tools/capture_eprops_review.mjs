@@ -1,4 +1,4 @@
-// E-PROPS national-market review capture (task P2-A2). DRAFT ONLY — local loopback
+// E-PROPS national-market review capture. DRAFT ONLY — local loopback
 // capture of the six E-PROPS routes plus the mocked form path; no deploy, no live
 // form submit, no external network. Writes docs/eprops-national-market/review/.
 import {chromium} from 'playwright';
@@ -52,6 +52,7 @@ const manifest = {
   timestamp: new Date().toISOString(),
   server: server.url,
   source_root: 'dist',
+  capture_provenance: 'git_head is the committed HEAD observed when capture ran; build dist from that same clean commit; screenshots and manifest are committed as review artifacts in a later metadata-only commit',
   routes: ROUTES.map(r => ({slug: r.slug, market: r.market, path: '/' + r.slug})),
   captures: [],
   hub_fold_390: null,
@@ -167,11 +168,29 @@ try {
   const prefill = await fpage.evaluate(() => ({
     topic: document.querySelector('#support-topic')?.value,
     market: document.querySelector('#support-eprops-market')?.value,
+    marketTag: document.querySelector('#support-eprops-market')?.tagName,
     prefillVisible: !document.querySelector('#topic-prefill')?.hidden,
     prefillText: document.querySelector('#topic-prefill')?.textContent || '',
   }));
-  const prefillOk = prefill.topic === 'eprops' && prefill.market === 'light-sport' && prefill.prefillVisible
-    && prefill.prefillText.includes('Market context: Light Sport');
+  const editControls = await fpage.evaluate(() => {
+    const sel=document.querySelector('#support-eprops-market'), topic=document.querySelector('#support-topic'), info=document.querySelector('#topic-prefill');
+    sel.value='gyroplanes'; sel.dispatchEvent(new Event('change',{bubbles:true}));
+    const changed={market:sel.value, text:info.textContent};
+    sel.value=''; sel.dispatchEvent(new Event('change',{bubbles:true}));
+    const cleared={market:sel.value, text:info.textContent};
+    sel.value='light-sport'; sel.dispatchEvent(new Event('change',{bubbles:true}));
+    topic.value='service'; topic.dispatchEvent(new Event('change',{bubbles:true}));
+    const topicChanged={topic:topic.value, market:sel.value, text:info.textContent};
+    topic.value='eprops'; topic.dispatchEvent(new Event('change',{bubbles:true}));
+    sel.value='light-sport'; sel.dispatchEvent(new Event('change',{bubbles:true}));
+    return {changed, cleared, topicChanged, restored:{topic:topic.value, market:sel.value, text:info.textContent}};
+  });
+  const editOk = editControls.changed.market==='gyroplanes' && editControls.changed.text.includes('Market context: Gyroplanes')
+    && editControls.cleared.market==='' && !editControls.cleared.text.includes('Market context')
+    && editControls.topicChanged.topic==='service' && editControls.topicChanged.market==='' && !editControls.topicChanged.text.includes('Market context')
+    && editControls.restored.topic==='eprops' && editControls.restored.market==='light-sport' && editControls.restored.text.includes('Market context: Light Sport');
+  const prefillOk = prefill.topic === 'eprops' && prefill.market === 'light-sport' && prefill.marketTag === 'SELECT' && prefill.prefillVisible
+    && prefill.prefillText.includes('Market context: Light Sport') && editOk;
   await fpage.locator('#support-name').fill('Synthetic local review check');
   await fpage.locator('#support-email').fill('review-check@example.invalid');
   await fpage.locator('#support-message').fill('Synthetic local review test — no aircraft data.');
@@ -183,9 +202,10 @@ try {
     request_count: formRequests,
     status_success: statusText.startsWith('Request submitted.'),
     market_in_payload: /name="eprops_market"\s*\r?\n\r?\n\s*light-sport/.test(formBody) || formBody.includes('eprops_market=light-sport'),
+    editable_and_clearable: editOk,
     no_live_network: liveNetwork.length === beforeLive,
   };
-  manifest.form_test = {path: '/support-request?topic=eprops&market=light-sport', prefill, status_text: statusText.slice(0, 120), ...formOk, kind: 'LOCAL MOCK'};
+  manifest.form_test = {path: '/support-request?topic=eprops&market=light-sport', prefill, edit_controls: editControls, status_text: statusText.slice(0, 120), ...formOk, kind: 'LOCAL MOCK'};
   if (!Object.values(formOk).every(Boolean)) manifest.failures.push({check: 'form_test', detail: formOk});
   console.log('form_test', JSON.stringify(formOk));
 

@@ -57,14 +57,14 @@ Fixed wording (renderer constants, `tools/eprops.py`):
 | Market evidence sections | Per-market product/work figures (e.g. DURANDAL product view on gyroplanes/ultralights/experimental) | Owner-supplied CLEARED pool |
 | Hub measurement band | DynaVibe BEFORE/AFTER pair | LCA measurement assets, owner-attested chronology |
 
-The three E-PROPS product-image proofs were **trimmed from the hub gallery** (P2-A2) and remain rendered on market pages; global rendered proof-subject coverage is unchanged at **54** (verify_static enforces exact subject-set equality). Genuine gyroplane / Part 103 / specialized application photos do not exist in the cleared pool — those pages use diagram treatment instead of invented imagery.
+The three E-PROPS product-image proofs were **trimmed from the hub gallery** and remain rendered on market pages; global rendered proof-subject coverage is unchanged at **54** (verify_static enforces exact subject-set equality). Genuine gyroplane / Part 103 / specialized application photos do not exist in the cleared pool — those pages use diagram treatment instead of invented imagery.
 
 ## 7. Form / CTA path
 
 - Market CTAs: `Request a quote or fitment review` → `/support-request?topic=eprops&market=<market>` (hero + final band on every E-PROPS page; verify_static asserts the market CTA on each market page).
-- `tools/intake.py`: hidden `<input type="hidden" name="eprops_market" id="support-eprops-market" value="">` inside the main form.
-- `templates/site.js`: valid `market` query values (overview/light-sport/gyroplanes/ultralights/experimental/specialized) set the hidden field and append "Market context: <Label>. You can change the topic below." to `#topic-prefill`; existing topic prefill and query-stripping behavior unchanged. Empty hidden values are dropped from the payload; the field carries `eprops_market` when set.
-- Tested **only against a mocked formspree endpoint** (local, never live): prefill assertions, one intercepted request, "Request submitted." status, payload contains `eprops_market=light-sport`, no live network. Existing verify_browser form suite (9 topic paths, reject/rate/server/offline/unconfirmed/timeout modes, native no-JS paths) preserved and passing.
+- `tools/intake.py`: visible accessible `<select name="eprops_market" id="support-eprops-market">` labelled "E-PROPS market context (optional)" inside the main form, with "Not specified" plus the six allowlisted values.
+- `templates/site.js`: valid `market` query values (overview/light-sport/gyroplanes/ultralights/experimental/specialized) preselect that control and show "Market context: <Label>. You can change it below." in `#topic-prefill`; changing the selector updates the note and switching the topic away from E-PROPS clears the market value (choosing a market re-selects E-PROPS); empty values are dropped from the payload. Existing topic prefill and query-stripping behavior preserved.
+- Tested **only against a mocked formspree endpoint** (local, never live): prefill assertions, selector change/clear and topic-change synchronization, one intercepted request, "Request submitted." status, payload contains `eprops_market=light-sport`, no live network. Existing verify_browser form suite (topic paths, reject/rate/server/offline/unconfirmed/timeout modes, native no-JS paths) preserved and passing.
 
 ## 8. Screenshot / contact-sheet packet
 
@@ -89,6 +89,8 @@ Commands run from `/home/joe/repos/LimaCharlieAero` with PATH including `lca-ven
 
 Publication is a separate future gate: this draft does not merge or deploy. A future release requires independent exact-SHA sign-off and explicit owner permission.
 
+Independent-review round 1 (Codex) returned CHANGES_REQUIRED on `5de5bef...`; fixes applied in the follow-up fixes commit and re-verified (VORPALINE/BELISANDRE TBO distinction, ASCALON website-vs-manual interval/weight distinction with provisional note, editable/clearable market selector, capture provenance preserved, internal task identifiers removed).
+
 Pre-fix note (honest record): the first full-chain run failed `verify:browser` on an axe `color-contrast` violation (serious) at `/e-props-dealer-support` — DynaVibe band figcaption (`#44515e` on navy, 1.79:1) and fig-label (`#b6400f` on navy, 2.58:1). Fixed within owned `templates/site.css` using the existing dark-band convention (`.eprops-measure figcaption` → `--white` ≈14.6:1; `.eprops-measure .fig-label` → `--amber` ≈7.7:1); no check weakened; full chain re-run on the fixed tree (results above).
 
 ## 10. Known limitations and open owner decisions
@@ -107,5 +109,5 @@ Pre-fix note (honest record): the first full-chain run failed `verify:browser` o
 - **Design critique:** Codex.
 - **Implementation:** local Qwen4 engineering workers (research, asset audit, content-claims audit, renderer/wiring, verification capture).
 - **Orchestration:** Hermes/DeepSeek supervisor.
-- **Independent exact-SHA implementation review:** conducted by Codex on the exact branch head after this metadata commit; verdict recorded separately on the owner coordination record. This packet is review input, not self-approval.
+- **Independent exact-SHA implementation review:** exact-SHA review record lives on the owner coordination record for this branch; no implementation author self-approves and no production release is authorized by this packet.
 - Draft campaign package (six held Barnstormers variants, channel registry, owner decisions) was prepared separately for owner review and is not committed to this public branch; no publication or spending occurred.

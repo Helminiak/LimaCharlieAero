@@ -101,7 +101,7 @@ These are genuine aircraft/people photos in the pool, relevant to the six-route 
 
 `docs/eprops-national-market/DESIGN-BRIEF.md` (L31) directs: *"Describe 1.27 IPS before and 0.04 IPS after as a specific measured result, not promised performance, safety approval, or proof of every cause; retain existing records, measurement context, and source provenance. Verify conditions/aircraft identity when available; disclose unknowns instead of inventing them."*
 
-**Important status caveat:** the owner-attested chronology is **asserted in the campaign task context and DESIGN-BRIEF direction**, but it is **not yet captured as an independent source document in the repository**, and the in-repo `chronology` fields explicitly assert *no* before/after relationship. The sibling `SOURCE-REGISTER.md` (Q2) records the same gap: owner-attested chronology "must be captured as a source document before before/after publication." **Before/after framing may be published only once the owner-attested chronology is captured as a source document and labeled as such.**
+**Important status caveat:** the owner-attested chronology is **asserted in the campaign task context and DESIGN-BRIEF direction**, but it is **not yet captured as an independent source document in the repository**, and the in-repo `chronology` fields explicitly assert *no* before/after relationship. The sibling `SOURCE-REGISTER.md` (Q2) records the same gap: owner-attested chronology "must be captured as a source document before before/after publication." **Draft rendering is labeled owner-attested with unknowns disclosed; the source document remains outstanding and is required before production release.**
 
 **Arithmetic (verified):**
 - Absolute difference: `1.27 − 0.04 = 1.23 IPS`.

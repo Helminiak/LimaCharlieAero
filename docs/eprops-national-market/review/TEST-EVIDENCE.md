@@ -1,4 +1,4 @@
-# E-PROPS national market — test evidence (task P2-A2, DRAFT ONLY)
+# E-PROPS national market — test evidence (DRAFT ONLY)
 
 Run: 2026-12-18 (ET), draft QA pass.
 Workspace: /home/joe/repos/LimaCharlieAero, branch `feat/eprops-national-market-draft`.
