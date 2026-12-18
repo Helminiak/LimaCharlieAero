@@ -118,6 +118,19 @@ try {
             const links = [...document.querySelectorAll('.eprops-nav a')];
             return links.length === 6 && links[links.length - 1].getBoundingClientRect().bottom <= window.innerHeight + 1;
           })(),
+          factory_reel_captions_in_flow: (() => {
+            const items = [...document.querySelectorAll('.ep3-reel-item')];
+            const captionsOk = items.every(item => {
+              const img = item.querySelector('img'), cap = item.querySelector('figcaption');
+              if (!img || !cap) return true;
+              return img.getBoundingClientRect().bottom <= cap.getBoundingClientRect().top + 2 && cap.getBoundingClientRect().height > 0;
+            });
+            const credit = document.querySelector('.ep3-test .ep3-credit');
+            const caps = items.map(i => i.querySelector('figcaption')).filter(Boolean);
+            const creditOk = !credit || caps.every(c => c.getBoundingClientRect().bottom <= credit.getBoundingClientRect().top + 1);
+            return captionsOk && creditOk;
+          })(),
+          mosaic_labels_aligned: [...document.querySelectorAll('.ep3-mosaic span')].every(s => s.getBoundingClientRect().left < s.parentElement.getBoundingClientRect().left + 60),
           copy_readable_width: [...document.querySelectorAll('.ep3-frame-copy, .ep3-leadframe-copy')].every(el => el.getBoundingClientRect().width >= 140),
           hub_gutters_ok: [...document.querySelectorAll('.ep3-duo .ep3-frame')].every(el => {
             const r = el.getBoundingClientRect();
@@ -139,6 +152,8 @@ try {
         six_market_nav_links: metrics.navLinks === 6,
         primary_cta_links_to_request: metrics.ctaHref.includes(`/support-request?topic=eprops&market=${route.market}`),
         product_media_contained: metrics.product_media_contained,
+        factory_reel_captions_in_flow: metrics.factory_reel_captions_in_flow,
+        mosaic_labels_aligned: metrics.mosaic_labels_aligned,
         copy_readable_width: metrics.copy_readable_width,
         hub_gutters_ok: metrics.hub_gutters_ok,
         market_nav_in_mobile_fold: metrics.navInMobileFold,

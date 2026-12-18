@@ -446,7 +446,8 @@ textarea { min-height: 100px; }
 .ep3-test-top { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px 56px; align-items: end; margin-bottom: 32px; }
 .ep3-test-top p { color: #e1e9f0; }
 .ep3-reel { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
-.ep3-reel-item img { height: 210px; object-fit: cover; }
+.ep3-reel-item picture { height: auto; }
+.ep3-reel-item img { height: 210px; width: 100%; object-fit: cover; }
 .ep3-reel-item:nth-child(2) img { object-position: 50% 45%; }
 .ep3-reel-item figcaption { padding: 12px 2px 0; font-size: .9rem; line-height: 1.45; color: #c9d4de; }
 .ep3-reel-item b { display: block; color: #fff; font: 800 1.2rem var(--display); font-stretch: 85%; margin-bottom: 3px; }
@@ -462,7 +463,8 @@ textarea { min-height: 100px; }
 .ep3-tile-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .4s; }
 .ep3-mosaic a:hover .ep3-tile-img { transform: scale(1.04); }
 .ep3-mosaic a::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgba(4, 16, 29, .98), rgba(4, 16, 29, .7) 46%, transparent 75%); }
-.ep3-mosaic span { padding: 20px; line-height: 1.35; }
+.ep3-mosaic picture { position: absolute; inset: 0; z-index: -2; pointer-events: none; }
+.ep3-mosaic span { padding: 20px; line-height: 1.35; position: relative; z-index: 1; }
 .ep3-mosaic b { display: block; font: 800 clamp(1.7rem, 2.8vw, 2.6rem)/1 var(--display); font-stretch: 80%; margin-bottom: 5px; }
 .ep3-mosaic a:first-child b { font-size: clamp(2.3rem, 4.6vw, 4.1rem); }
 

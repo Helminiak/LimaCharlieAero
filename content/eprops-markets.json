@@ -130,7 +130,7 @@
         "proof_id": "eprops-durandal",
         "src": "assets/images/proof/eprops-durandal.webp",
         "alt": "Three-blade DURANDAL propeller product view",
-        "caption": "E-PROPS product image · DURANDAL three-blade product view. E-PROPS lists DURANDAL for tractor and pusher installations on geared engines. Manufacturer product context; not a gyroplane installation and not LCA work."
+        "caption": "E-PROPS product image · DURANDAL three-blade product view. E-PROPS lists DURANDAL for tractor applications on geared engines; pusher fitment needs separate review. Manufacturer product context; not a gyroplane installation and not LCA work."
       }
     ],
     "eprops": {
@@ -171,7 +171,7 @@
         },
         {
           "heading": "Rotation direction and hub orientation",
-          "text": "E-PROPS lists DURANDAL as a clockwise family and EXCALIBUR as counterclockwise, and lists both for tractor and pusher installations on geared engines. The right one depends on the engine's output rotation and on how the propeller mounts in pusher form. We confirm hub orientation and blade direction against the engine and gearbox documents before anything is ordered."
+          "text": "E-PROPS lists DURANDAL as a clockwise family and EXCALIBUR as counterclockwise, ; published E-PROPS material shows tractor applications on geared engines, so pusher fitment needs separate review. The right one depends on the engine's output rotation and on how the propeller mounts in pusher form. We confirm hub orientation and blade direction against the engine and gearbox documents before anything is ordered."
         }
       ],
       "families": [

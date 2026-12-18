@@ -23,6 +23,20 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
         ns = [r for r in published if r['type'] == 'notice']
         return '<aside class="notice-strip" aria-labelledby="notice-heading"><h2 id="notice-heading">ROTAX owner notices</h2><p>Check the exact engine, component and service history. A family name alone does not establish applicability.</p>' + ''.join((f"""<p><a href="/{r['slug']}">{E(r['title'])}</a></p>""" for r in ns)) + '<a href="/owner-notices">Review source documents and next steps</a></aside>'
 
+    def eprops_hub_preload():
+        try:
+            base = registry['eprops-factory-dova']['asset']
+            stem = base[:-5]
+            def url(suffix):
+                return amap[stem + suffix + '.webp']
+            mobile = ', '.join(f'{url(f"-responsive-{w}")} {w}w' for w in (160, 352))
+            desktop = ', '.join(f'{url(f"-responsive-{w}")} {w}w' for w in (400, 640, 800)) + f', {amap[base]} 1200w'
+            return (f'<link rel="preload" as="image" type="image/webp" media="(max-width:759px)" '
+                    f'imagesrcset="{mobile}" imagesizes="100vw" href="{url("-responsive-352")}" fetchpriority="high">'
+                    f'<link rel="preload" as="image" type="image/webp" media="(min-width:760px)" '
+                    f'imagesrcset="{desktop}" imagesizes="100vw" href="{amap[base]}" fetchpriority="high">')
+        except Exception:
+            return ''
     template = Template((ROOT / 'templates/page.html').read_text(encoding='utf-8'))
     routes = []
 
@@ -48,7 +62,7 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
         if any(r.get('status')=='ad_in_effect' for r in published):
             notice = '<div class="notice-bar"><div class="container">'+E(site['notice_bar'])+' <a href="/owner-notices#in-effect">Check applicability</a></div></div>'
         case_styles = '<style>' + (ROOT/'templates/case-records.css').read_text() + '</style>' if key=='our-work' else ''
-        markup = template.substitute(case_styles=case_styles, image_preload=home_preloads(amap) if key=='index' else '', menu_js=(ROOT/'templates/menu.js').read_text(), title=E(p['title']),
+        markup = template.substitute(case_styles=case_styles, image_preload=home_preloads(amap) if key=='index' else (eprops_hub_preload() if key=='e-props-dealer-support' else ''), menu_js=(ROOT/'templates/menu.js').read_text(), title=E(p['title']),
                     description=E(p['description']), canonical=E(canonical), robots=robots, ogtype=kind,
                     social=social, social_alt=E(registry[SOCIAL[family]]['alt']), css=amap['css'], js=amap['js'],
                     schema=json.dumps(data,ensure_ascii=False).replace('<',r'\u003c'), wordmark=amap['header-wordmark'],
