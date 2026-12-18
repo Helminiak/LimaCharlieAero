@@ -181,7 +181,7 @@
       "authorization_heading": "Who approves a gyroplane propeller change",
       "authorization": "The certification basis shown on your gyroplane's airworthiness certificate and operating limitations decides how a propeller change is handled, so we start there. Then we check what the airframe designer or kit manufacturer specifies for propeller diameter, clearance and rotation. A gyroplane category in the E-PROPS catalogue is not fitment approval for any particular gyroplane. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
       "evidence_heading": "Gyroplane work evidence",
-      "evidence_none": "We have not yet published a gyroplane-specific Lima Charlie Aero installation here. The image on this page is an E-PROPS product view, not a gyroplane installation. Our light-sport page shows how we document a propeller job.",
+      "evidence_none": "We have not yet published a gyroplane-specific Lima Charlie Aero installation here. The blade detail and factory photographs on this page are E-PROPS manufacturer images, not gyroplane installations or fitment claims. Our light-sport page shows how we document a propeller job.",
       "questions": [
         "What propeller diameter and clearances does the airframe designer or kit manufacturer specify for this gyroplane?",
         "Which engine and gearbox are installed, and which way does the propeller turn in pusher form?",
@@ -286,7 +286,7 @@
       "authorization_heading": "Part 103 and the lightweight experimental path",
       "authorization": "Under 14 CFR 103.7, ultralight vehicles are not required to have airworthiness certificates, so no approval document is issued for a propeller change. The operator remains responsible for keeping the vehicle within the 14 CFR 103.1 limits, and we can help with the propeller part of that check. A lightweight experimental aircraft is different: its airworthiness certificate and operating limitations govern the change. FAA Advisory Circular 90-89C (14 February 2023) includes flight-testing guidance for ultralights, but it is guidance, not an approval. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
       "evidence_heading": "Ultralight work evidence",
-      "evidence_none": "We have not yet published a Part 103 or other ultralight installation by Lima Charlie Aero here. The photo at the top shows an installed propeller and spinner from our work and is not presented as an ultralight. The DURANDAL image is an E-PROPS product view.",
+      "evidence_none": "We have not yet published a Part 103 or other ultralight installation by Lima Charlie Aero here. The factory SkyRanger image is E-PROPS manufacturer photography of its own flight-test aircraft, not our work and not an ultralight installation. The DURANDAL image is an E-PROPS product view.",
       "questions": [
         "What is the vehicle's current weighed empty weight, and when was it last weighed?",
         "What do the current propeller, hub, spinner and bolts weigh together?",
@@ -391,7 +391,7 @@
       "authorization_heading": "Operating limitations and the approval path",
       "authorization": "Start with the operating limitations and the aircraft's records. They set what a propeller change requires, what must be recorded, and whether a new flight-test period applies. If the aircraft is type-certificated rather than experimental, the certified-aircraft path on our E-PROPS overview page applies instead, and approval of a propeller design is not approval of its installation on a particular aircraft. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
       "evidence_heading": "Experimental work evidence",
-      "evidence_none": "We have not yet published an experimental-aircraft or direct-drive E-PROPS installation by Lima Charlie Aero here. The images on this page are E-PROPS product views, not installations. ASCALON is described in text only, because no ASCALON image is published here.",
+      "evidence_none": "We have not yet published an experimental-aircraft or direct-drive E-PROPS installation by Lima Charlie Aero here. The ASCALON and factory aircraft photographs on this page are E-PROPS manufacturer images, not LCA installations; E-PROPS identifies the PENA Bilouis as its ASCALON test aircraft. Technical values remain provisional where the manual does.",
       "questions": [
         "What do your operating limitations require after a propeller change, and does a new flight-test period apply?",
         "Is the engine geared or direct drive, and exactly which model and variant is it?",
@@ -501,7 +501,7 @@
       "authorization_heading": "Approval paths differ by aircraft",
       "authorization": "Tugs, motorgliders and trikes may be type-certificated, light-sport or experimental, depending on the aircraft. The approval path follows the aircraft, not its mission, so we confirm it before quoting. For a type-certificated aircraft, the certified-aircraft path on our E-PROPS overview page applies, and approval of a propeller design is not approval of its installation on a particular aircraft. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
       "evidence_heading": "Specialized work evidence",
-      "evidence_none": "We have not yet published a motorglider, glider tug or trike installation by Lima Charlie Aero here. The photo on this page shows how we keep blades, shipping documents and the carton together for a return, a process that applies to any propeller we support.",
+      "evidence_none": "We have not yet published a motorglider, glider tug or trike installation by Lima Charlie Aero here. The ICON and STOL aircraft photographs are E-PROPS manufacturer application images, not LCA installations or fitment claims. The blade, carton and document image is an LCA work record from a propeller return.",
       "questions": [
         "What is the aircraft's main job: towing, soaring, touring or training?",
         "For a tug, what glider weights and tow speeds do you fly, and how do engine temperatures behave in a tow climb now?",

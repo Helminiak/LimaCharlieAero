@@ -25,7 +25,7 @@ FAMILIES = {
         'kind': 'Geared engines · Counter-clockwise',
         'image': 'eprops-factory-marco',
         'blurb': 'Counter-clockwise ground-adjustable carbon propeller for geared engines, 120–194 cm, two to five blades. Published TBO up to 4,000 h by model.',
-        'facts': ['Counter-clockwise (CCW) tractor', 'Published TBO up to 4,000 h by model', 'Configuration review required'],
+        'facts': ['Counter-clockwise (CCW) rotation; tractor application listed', 'Published TBO up to 4,000 h by model', 'Configuration review required'],
         'credit': 'Application photo · Manufacturer image — E-PROPS; model not stated',
         'link': '/e-props-light-sport',
         'link_label': 'Market fitment',
@@ -155,6 +155,7 @@ P3_MARKETS = {
         'h1_accent': 'are propeller decisions.',
         'lead': 'Match a carbon-titanium E-PROPS propeller to your light-sport airframe, engine and mission — with the fitment, documentation and approval path reviewed before you order.',
         'hero': 'eprops-factory-bristell',
+        'hero_credit': 'Manufacturer image — E-PROPS · factory application aircraft, model not stated',
         'hero_alt': 'White and red light-sport aircraft with an E-PROPS propeller, photographed over the nose',
         'section_image': 'eprops-factory-skyleader2',
         'section_alt': 'Orange light aircraft with a three-blade E-PROPS propeller parked on grass',
@@ -173,6 +174,7 @@ P3_MARKETS = {
         'h1_accent': 'every inch matters.',
         'lead': 'On a gyroplane the propeller shares space with the rotor, mast, keel, tail and the ground at flare. Clearance, rotation direction and vibration get reviewed before diameter or pitch.',
         'hero': 'eprops-factory-glorieuse-blades',
+        'hero_credit': 'Manufacturer image — E-PROPS · GLORIEUSE blade detail, not a gyroplane installation',
         'hero_alt': 'E-PROPS carbon-titanium propeller blades shown in three views on grass',
         'section_image': 'eprops-factory-terminator',
         'section_alt': 'E-PROPS Terminator laser-scanning inspection in the factory',
@@ -191,6 +193,7 @@ P3_MARKETS = {
         'h1_accent': 'So does every RPM.',
         'lead': 'Part 103 and lightweight aircraft reward low mass and careful diameter choices. The propeller, hub, spinner and bolts all count — and each aircraft’s limitations and rules are checked individually.',
         'hero': 'eprops-factory-skyranger-flight',
+        'hero_credit': 'Manufacturer image — E-PROPS · factory SkyRanger flight-test aircraft, not LCA work',
         'hero_alt': 'E-PROPS SkyRanger flight-test aircraft with a three-blade carbon propeller on grass',
         'section_image': 'eprops-factory-bilouis',
         'section_alt': 'White and yellow PENA Bilouis factory flight-test aircraft with a carbon propeller',
@@ -209,6 +212,7 @@ P3_MARKETS = {
         'h1_accent': 'The propeller still has to match.',
         'lead': 'Geared or direct-drive, ground-adjustable or constant-speed: E-PROPS covers the range, and the configuration review makes sure the propeller suits the engine, airframe and operating limitations.',
         'hero': 'eprops-factory-pena-ascalon',
+        'hero_credit': 'Manufacturer image — E-PROPS · PENA Bilouis with ASCALON, not an LCA installation',
         'hero_alt': 'PENA Bilouis aerobatic aircraft with an E-PROPS ASCALON direct-drive carbon propeller',
         'section_image': 'eprops-factory-luky',
         'section_alt': 'LUKY software stress-analysis visualisation of carbon plies in a propeller blade section',
@@ -225,14 +229,15 @@ P3_MARKETS = {
         'kicker': 'E-PROPS for motorgliders, tugs, trikes & special missions',
         'h1': 'Special missions need a propeller',
         'h1_accent': 'matched to the mission.',
-        'lead': 'A glider tug, a motorglider and a weight-shift trike can share an engine and still need very different propellers. We review the mission, clearance and approval path before anyone quotes.',
+        'lead': 'A tug, a motorglider and a weight-shift trike can share an engine and need very different propellers. We review the mission, clearance and approval path before quoting.',
         'hero': 'eprops-factory-icon',
+        'hero_credit': 'Manufacturer image — E-PROPS · ICON application aircraft, not an LCA installation',
         'hero_alt': 'ICON amphibious light aircraft with an E-PROPS propeller on the water',
         'section_image': 'eprops-factory-j24c',
         'section_alt': 'Red STOL aircraft with an E-PROPS propeller on grass',
         'section_caption': 'E-PROPS application aircraft · Manufacturer image — E-PROPS; representative factory photo, not a claimed LCA installation',
         'why_h2': 'One engine, three different propeller problems.',
-        'range_h2': 'Four configurations, reviewed one at a time.',
+        'range_h2': 'Two families, reviewed configuration by configuration.',
         'range_lead': 'DURANDAL and EXCALIBUR cover geared applications across the specialized fleet; direct-drive options depend on the engine and E-PROPS’s current list.',
         'family_images': {'durandal': 'eprops-durandal', 'excalibur': 'eprops-factory-marco'},
         'final_h2': 'Describe the mission.',
@@ -256,9 +261,17 @@ def fimg(images, subject, alt=None, cls='', eager=False, sizes='(max-width:760px
     w, h = images.dimensions[src.removeprefix('assets/')]
     alt = alt if alt is not None else rec['alt']
     priority = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
-    return (f'<img class="{cls}" src="{images.assets[src]}" srcset="{_srcset(images, src, w)}" '
-            f'sizes="{sizes}" width="{w}" height="{h}" style="object-position:{E(rec.get("focal", "50% 50%"))}" '
-            f'alt="{E(alt)}" data-subject="{subject}" data-purpose="{role}" {priority}>')
+    cands = [(width, images.assets[src[:-5] + f'-responsive-{width}.webp'])
+             for width in RESPONSIVE_WIDTHS if width < w]
+    cands.append((w, images.assets[src]))
+    mobile = [(width, url) for width, url in cands if width <= 640]
+    img = (f'<img class="{cls}" src="{images.assets[src]}" srcset="{_srcset(images, src, w)}" '
+           f'sizes="{sizes}" width="{w}" height="{h}" style="object-position:{E(rec.get("focal", "50% 50%"))}" '
+           f'alt="{E(alt)}" data-subject="{subject}" data-purpose="{role}" {priority}>')
+    if mobile:
+        ms = ', '.join(f'{url} {width}w' for width, url in mobile)
+        return f'<picture><source media="(max-width:759px)" srcset="{ms}" sizes="100vw">{img}</picture>'
+    return img
 
 
 def proof_figure(images, pid, caption=None, cls='', role='evidence'):
@@ -314,7 +327,7 @@ def family_cards(ids, images, overrides=None):
         facts = ''.join(f'<li>{E(x)}</li>' for x in f['facts'])
         credit = f'<p class="ep3-credit">{E(f["credit"])}</p>' if f['credit'] else ''
         out += (
-            f'<article class="ep3-frame">{media}'
+            f'<article class="ep3-frame{(' ep3-dev' if not media else '')}">{media}'
             f'<div class="ep3-frame-copy"><p class="ep3-kind">{E(f["kind"])}</p><h3>{E(f["name"])}</h3>'
             f'<p>{E(f["blurb"])}</p><ul class="ep3-facts">{facts}</ul>{credit}'
             f'<p class="ep3-more"><a href="{safe_link(f["link"])}">{E(f["link_label"])} →</a></p></div></article>'
@@ -467,6 +480,18 @@ def themed_hub_details(p, site):
         return ''
 
 
+
+def market_families(e, cfg, images):
+    return (
+        f'<section class="ep3-sand ep3-pad" id="range"><div class="ep3-wrap ep3-range-head">'
+        f'<div><p class="ep3-eyebrow">The propellers</p><h2>{E(cfg["range_h2"])}</h2></div><p>{E(cfg["range_lead"])}</p></div>'
+        f'<div class="ep3-family-grid">{family_cards(e.get("families", []), images, cfg.get("family_images", {}))}</div>'
+        f'<div class="ep3-wrap"><p class="ep3-credit">Manufacturer figures from E-PROPS product, data-sheet, TBO and design pages, accessed 18 December 2026. '
+        f'Certified EPGU3 limits: TBO 2,000 h or 84 months, life limit 4,000 h; geared engines only. '
+        f'<a href="#tech">Technical details</a></p></div></section>'
+    )
+
+
 def market_page(key, p, pages, site, images, cases, notices):
     e = p['eprops']
     market = e['market']
@@ -482,10 +507,12 @@ def market_page(key, p, pages, site, images, cases, notices):
         f'<h1>{E(cfg["h1"])} <em>{E(cfg["h1_accent"])}</em></h1>'
         f'<p class="ep3-lead">{E(cfg["lead"])}</p>'
         f'{cta(market, site, secondary=("#range", "See the propellers"))}'
-        f'<p class="ep3-credit">Manufacturer image — E-PROPS</p>'
+        f'<p class="ep3-credit">{E(cfg.get("hero_credit", "Manufacturer image — E-PROPS"))}</p>'
         f'</div></section>'
     )
     out += market_nav(market)
+    # Product choice first, then market-specific benefit lenses and fitment scope.
+    out += market_families(e, cfg, images)
     # Audience scope
     aud = e['audience']
     out += (
@@ -510,15 +537,6 @@ def market_page(key, p, pages, site, images, cases, notices):
         f'<section class="ep3-why ep3-why-market ep3-pad"><div class="ep3-wrap"><div class="ep3-why-head">'
         f'<p class="ep3-eyebrow">What matters on this aircraft</p><h2>{E(cfg["why_h2"])}</h2>{section_fig}</div>'
         f'<div class="ep3-lenses">{why_cards}</div></div></section>'
-    )
-    # Families
-    out += (
-        f'<section class="ep3-sand ep3-pad" id="range"><div class="ep3-wrap ep3-range-head">'
-        f'<div><p class="ep3-eyebrow">The propellers</p><h2>{E(cfg["range_h2"])}</h2></div><p>{E(cfg["range_lead"])}</p></div>'
-        f'<div class="ep3-family-grid">{family_cards(e.get("families", []), images, cfg.get("family_images", {}))}</div>'
-        f'<div class="ep3-wrap"><p class="ep3-credit">Manufacturer figures from E-PROPS product, data-sheet, TBO and design pages, accessed 18 December 2026. '
-        f'Certified EPGU3 limits: TBO 2,000 h or 84 months, life limit 4,000 h; geared engines only. '
-        f'<a href="#tech">Technical details</a></p></div></section>'
     )
     # Authorization
     out += (
@@ -545,8 +563,9 @@ def market_page(key, p, pages, site, images, cases, notices):
     ev_block = (f'<div class="ep3-docs">{ev}</div>' if ev else '')
     if e.get('evidence_none'):
         ev_block += f'<p class="ep3-evidence-none">{E(e["evidence_none"])}</p>'
+    compact = '' if ev else ' ep3-evidence-compact'
     out += (
-        f'<section class="ep3-sand ep3-pad"><div class="ep3-wrap"><p class="ep3-eyebrow">Records &amp; proof</p>'
+        f'<section class="ep3-sand ep3-pad{compact}"><div class="ep3-wrap"><p class="ep3-eyebrow">Records &amp; proof</p>'
         f'<h2>{E(e["evidence_heading"])}</h2>{ev_block}</div></section>'
     )
     # Questions & send
