@@ -3,7 +3,7 @@
 Recorded 2026-12-18 (ET) on branch `feat/eprops-national-market-draft`.
 
 - **Capture baseline / rejected P2 candidate (preserved):** `d63715d515c30833ec9abb640312cc2a809e0769` (owner returned P3 visual/marketing rework; not accepted visually, no release).
-- **P3 implementation candidate and capture HEAD:** `e3f01a7dd287836388530f1ec2f4d9ffe625dfa1` (implementation commit after third visual-QA corrective round; code/content tested below). Screenshots, folds, contact sheets and manifest were captured from a clean checkout at this commit (`git_head` recorded at capture time). A follow-up review-artifact/docs commit adds these files without changing application code or content.
+- **P3 implementation candidate and capture HEAD:** `516d205d76a43de09337e8babd3226dd78e333ec` (implementation commit after QA punctuation correction; code/content tested below; previous capture commit e3f01a7). Screenshots, folds, contact sheets and manifest were captured from a clean checkout at this commit (`git_head` 516d205 recorded at capture time). A follow-up review-artifact/docs commit adds these files without changing application code or content.
 - Baseline source: `1a8576973d4ad5d1a7e15990461771025f6a9d58`.
 - Environment: Python venv with lxml/Pillow; local tesseract 5.5.0 with `LD_LIBRARY_PATH` and `TESSDATA_PREFIX` pointed at the local tessroot for OCR; Node v22.23.3; Playwright 1.63.0 cached Chromium; Lighthouse 13.5.0. No deploy, merge, external contact, ad publication, live form submit, purchase or paid/metered call.
 

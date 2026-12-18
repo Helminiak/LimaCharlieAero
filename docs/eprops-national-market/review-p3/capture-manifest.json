@@ -1,8 +1,8 @@
 {
   "purpose": "E-PROPS P3 Night Flight campaign review capture (DRAFT ONLY — not deployed)",
-  "git_head": "e3f01a7dd287836388530f1ec2f4d9ffe625dfa1",
+  "git_head": "516d205d76a43de09337e8babd3226dd78e333ec",
   "capture_provenance": "git_head is the committed HEAD observed when capture ran; dist was built from that clean commit; screenshots/contact sheets/manifest are committed as review artifacts in a follow-up docs-only commit.",
-  "timestamp": "2026-12-18T15:22:46.730Z",
+  "timestamp": "2026-12-18T15:25:27.648Z",
   "server": "http://127.0.0.1:8790",
   "source_root": "dist",
   "routes": [
@@ -249,8 +249,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-gyroplanes-390.jpg",
       "width_px": 390,
       "height_px": 9395,
-      "bytes": 642547,
-      "sha256": "8e0fec49d145ce9b6203c77c212302366751819ccc192d14b4d933664aec4a10",
+      "bytes": 642505,
+      "sha256": "09a947692259c0e08c8857a335ddb6f8da771f57748168094f66fb53ccb30918",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -397,8 +397,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-gyroplanes-768.jpg",
       "width_px": 768,
       "height_px": 7653,
-      "bytes": 763752,
-      "sha256": "3d18d45ae0bd78e8650c34340da2331624e2769ad098fdf9a6eadd6d4e77b6ab",
+      "bytes": 763742,
+      "sha256": "cae0028ef0e10420bfdbaec26af52f3f4e058ce6e2822904b210673a92bf5f5f",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,
@@ -621,8 +621,8 @@
       "file": "docs/eprops-national-market/review-p3/screenshots/e-props-gyroplanes-1440.jpg",
       "width_px": 1440,
       "height_px": 7328,
-      "bytes": 977220,
-      "sha256": "23473fc76598d50377d1061891652a7b36e7cf00e24f0adb74195a1760a4ad37",
+      "bytes": 977208,
+      "sha256": "996b711b5d1e52e2783556e6d880109914dc5196ba2f41eee37da842dacd25a9",
       "assertions": {
         "no_console_errors": true,
         "all_images_loaded": true,

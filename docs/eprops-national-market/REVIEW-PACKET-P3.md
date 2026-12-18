@@ -5,7 +5,7 @@
 - **Branch:** `feat/eprops-national-market-draft`
 - **Baseline:** `1a8576973d4ad5d1a7e15990461771025f6a9d58`
 - **Rejected previous draft (preserved in history, not accepted visually/marketing):** `d63715d515c30833ec9abb640312cc2a809e0769` — owner feedback comment 2026-12-18 08:49 ET: visually flat, template-like, did not flow like LCA, insufficient product pull from E-PROPS France. All original files, review packet and test history remain available at that commit and in `../review/`.
-- **P3 implementation candidate and capture HEAD:** `e3f01a7dd287836388530f1ec2f4d9ffe625dfa1` (code/content tested; includes all three visual-QA corrective rounds). Screenshots, folds, contact sheets and manifest were captured from a clean checkout at this commit; the review-artifact commit on top adds only review files and packet/test text.
+- **P3 implementation candidate and capture HEAD:** `516d205d76a43de09337e8babd3226dd78e333ec` (code/content tested; includes all visual-QA corrective rounds and a final punctuation fix from marketing QA). Screenshots, folds, contact sheets and manifest were captured from a clean checkout at this commit; the review-artifact commit on top adds only review files and packet/test text.
 - **Review verdicts:** independent marketing and engineering QA recorded on the owner coordination record; P3 visual sign-off remains the owner's call.
 
 ## 1. What changed and why it is meaningfully better
@@ -82,7 +82,13 @@ All six routes render at 46 total pages; legacy `/e-props-usa-dealer-support` 30
 6. Firefox/WebKit remain unavailable locally (Chromium 153 PASS); publication gate requires local tesseract 5.5.0 environment; performance script runs its fixed nine-route list (hub included; five market routes are covered by browser/axe/screenshots, not Lighthouse).
 7. No production release: merge to `main` deploys automatically and remains a separate owner-authorized event after independent exact-SHA sign-off.
 
-## 7. Authorship and review record
+## 7. Independent QA record (marketing)
+
+- **Codex independent marketing QA on `de6c677` (implementation `e3f01a7`):** `MARKETING_VERDICT: PASS`, `MIN_SCORE: 8/10`, `OWNER_READY: yes`; all eight criteria ≥8/10; both round-3 blockers verified resolved in actual desktop/mobile renders; “marketing F is meaningfully resolved”; owner review of the draft recommended (not release authorization). One non-blocking copy typo (`counterclockwise, ;`) was reported and fixed in `516d205`, with fresh capture; the marketing PASS applies to the renders that differ only by that punctuation correction.
+- **Claude design lead:** authored both concepts, the design rationale and the round-1 critique; round-2 and round-3 design responses identified real rendering/claim defects that were fixed; the round-4 Claude response did not run because the subscription hit its weekly limit (reset 9pm ET) and is not claimed. Earlier Claude verdicts were `CHANGES_REQUIRED` on superseded captures; no Claude final PASS is asserted.
+- Independent engineering QA runs on the final capture head and is recorded on the owner coordination record; owner visual/marketing sign-off remains the final gate.
+
+## 8. Authorship and review record
 
 - Creative lead: Claude (two rendered concepts A/B; design rationale; final design response).
 - Independent design critique and final independent marketing/engineering QA: Codex (read-only; exact SHAs recorded on owner coordination record).
