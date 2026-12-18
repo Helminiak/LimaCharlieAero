@@ -185,26 +185,26 @@ P3_MARKETS = {
         'proof_extra': [],
     },
     'ultralights': {
-        'kicker': 'E-PROPS for U.S. ultralights · Part 103 context and European ULM',
-        'h1': 'U.S. ultralights (Part 103 context),',
-        'h1_accent': 'trikes and single-seat aircraft.',
-        'lead': 'American ultralight flying often brings to mind an open recreational single-seat powered hang glider or weight-shift trike, or a very light single-seat aircraft — and often a two-stroke engine — rather than the broader European ULM scene. U.S. Part 103 is a separate regulatory category: a qualifying ultralight is a recreational single-occupant vehicle under 14 CFR 103.1 limits, and 14 CFR 103.7 does not require an airworthiness certificate, registration, marks or a pilot certificate. That is not simply the absence of an N-number. European ULM and lightweight aircraft are a separate context; the DAR SOLO shown below is a European ULM example, not a Part 103 claim. Every engine, reduction drive and airframe must be checked individually, and no universal product eligibility or two-stroke compatibility is asserted.',
+        'kicker': 'E-PROPS · U.S. Part 103 ultralights',
+        'h1': 'Part 103 ultralights.',
+        'h1_accent': 'Every ounce counts.',
+        'lead': 'Lightweight carbon propellers for single-seat trikes and ultralight aircraft. Find a factory-listed option for your exact engine, reduction drive and airframe.',
         'hero': 'eprops-factory-air-creation-gte',
         'hero_credit': 'Manufacturer gallery image — E-PROPS · Air Creation GTE weight-shift trike (gallery listing: Rotax 582; alt names an E-PROPS DURANDAL carbon three-blade propeller); single occupant visible; not an LCA installation, fitment or U.S. Part 103 eligibility determination',
         'hero_alt': 'Single occupant flying an open Air Creation GTE weight-shift trike with an E-PROPS propeller above a valley',
         'section_image': 'eprops-factory-dar-solo',
         'section_alt': 'Yellow DAR SOLO open single-seat aircraft with an E-PROPS propeller in a workshop',
         'section_caption': 'European ULM/light category context · Manufacturer gallery image — E-PROPS · DAR SOLO (Thor 250) open single-seat aircraft; European ULM example, not a U.S. Part 103 claim; not an LCA installation or fitment determination',
-        'why_h2': 'Part 103 limits, trikes and real U.S. example aircraft.',
-        'range_h2': 'Light blades for light airframes.',
-        'range_lead': 'Published E-PROPS figures put a three-blade ground-adjustable propeller at about 2 kg (4.4 lb). Fit, diameter and drive ratio still decide what your aircraft can use; quote by exact engine, reduction drive and airframe configuration.',
+        'why_h2': 'Made for light flying.',
+        'range_h2': 'Small-engine propellers, matched to your aircraft.',
+        'range_lead': 'E-PROPS offers a separate small-engine catalog; the 68–156 hp Durandal/Excalibur range serves larger geared aircraft. We verify the exact application before quoting.',
         'family_images': {'durandal': 'eprops-factory-tetras', 'excalibur': 'eprops-factory-skyranger-flight'},
         'family_credits': {
             'durandal': 'Ultralight application context · Manufacturer gallery image — E-PROPS; Humbert Tétras (Rotax 912S) shown, European ULM/light category; not a DURANDAL installation or fitment claim; US Part 103 eligibility not asserted',
             'excalibur': 'Ultralight application context · Manufacturer image — E-PROPS; E-PROPS SkyRanger test ultralight shown on the ground; not an LCA installation, EXCALIBUR installation or fitment claim; US Part 103 eligibility not asserted',
         },
         'final_h2': 'Building or flying something light?',
-        'final_p': 'Send the aircraft, empty-weight budget, exact engine and reduction drive, and current propeller. We will check the configuration and the Part 103 or experimental path individually.',
+        'final_p': 'Send your exact aircraft, engine, reduction drive and current propeller. We will check the factory application before a quote.',
         'proof_extra': [],
     },
     'experimental': {
@@ -301,6 +301,7 @@ def warranty_page(key, p, pages, site, images, cases, notices):
     out += (
         f'<section class="ep3-why ep3-why-market ep3-pad" id="journey"><div class="ep3-wrap"><div class="ep3-why-head">'
         f'<p class="ep3-eyebrow">{E(cfg["journey_eyebrow"])}</p><h2>{E(cfg["journey_h2"])}</h2></div>'
+        + proof_figure(images, 'eprops-blade-damage-closeup-800', p['proof'][0]['caption'], 'ep3-section-fig') +
         f'<div class="ep3-lenses">{journey_cards}</div>'
         f'<p class="ep3-credit">{E(cfg["journey_intro"])}</p></div></section>'
     )
@@ -316,7 +317,7 @@ def warranty_page(key, p, pages, site, images, cases, notices):
         '</div></section>'
     )
     # Evidence gallery (warranty proof assets, excluding the hero)
-    used = {cfg.get('hero')}
+    used = {cfg.get('hero'), 'eprops-blade-damage-closeup-800'}
     ev = ''
     for item in p.get('proof', []):
         pid = item['proof_id']
@@ -824,7 +825,23 @@ def themed_hub_details(p, site):
 
 
 
+def ultralight_families(e, cfg, images):
+    entries = [
+        ('Rotax 447', '40 hp', 'Small-engine factory catalog', 'https://ppg.e-props.fr/index.php?cPath=1_1083&language=en'),
+        ('Rotax 503', '46–50 hp', 'Single or dual carburetor applications', 'https://ppg.e-props.fr/index.php?cPath=1_1190&language=en'),
+        ('Polini Thor 250', 'Small two-stroke', 'Factory-listed PLUG’n’FLY options', 'https://ppg.e-props.fr/index.php?cPath=1_564&language=en'),
+        ('Rotax 582', 'About 65 hp', 'Example aircraft-catalog configuration only', 'https://aircraft.e-props.fr/index.php?cPath=1_2298_2308_2309&language=en'),
+    ]
+    cards = ''.join(f'<article class="ep3-lens-card"><p class="ep3-eyebrow">{E(power)}</p><h3>{E(name)}</h3><p>{E(note)}</p><p><a href="{E(url)}">Factory catalog →</a></p></article>' for name,power,note,url in entries)
+    context = ''.join(proof_figure(images, pid, cfg['family_credits'][family], 'ep3-doc') for family,pid in cfg['family_images'].items())
+    return (f'<section class="ep3-sand ep3-pad" id="range"><div class="ep3-wrap"><p class="ep3-eyebrow">Small-engine fitment</p><h2>{E(cfg["range_h2"])}</h2><p>{E(cfg["range_lead"])}</p>'
+            f'<div class="ep3-scope-grid">{cards}</div><p class="ep3-credit">Rotax 503 <a href="https://ppg.e-props.fr/index.php?cPath=1_1137&amp;language=en">single-carb catalog</a> · Larger geared light aircraft: <a href="/e-props-light-sport">Light sport</a>. Catalog links are application examples, not universal compatibility or inventory claims.</p>'
+            f'<details><summary>European ULM and light-aircraft catalog context</summary><div class="ep3-docs">{context}</div></details></div></section>')
+
+
 def market_families(e, cfg, images):
+    if e.get('market') == 'ultralights':
+        return ultralight_families(e, cfg, images)
     fams = e.get('families', [])
     released = [x for x in fams if x != 'vorpaline']
     four = ' ep3-four' if len(released) == 4 else ''
@@ -888,6 +905,7 @@ def market_page(key, p, pages, site, images, cases, notices):
     out += (
         f'<section class="ep3-auth" id="approval"><div class="ep3-wrap"><p class="ep3-eyebrow">Approval path</p>'
         f'<h2>{E(e["authorization_heading"])}</h2><p>{E(e["authorization"])}</p>'
+        + ('<p class="ep3-credit"><a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103/subpart-A/section-103.1">FAA Part 103 requirements</a> · <a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103/subpart-A/section-103.7">Certification and registration exemptions</a></p>' if market == 'ultralights' else '') +
         f'{cta(market, site, secondary=("/e-props-dealer-support", "All E-PROPS markets"))}</div></section>'
     )
     # Evidence / proof — or a clean factory feature when configured (Experimental)
@@ -942,7 +960,7 @@ def market_page(key, p, pages, site, images, cases, notices):
     out += (
         f'<section class="ep3-sand ep3-pad ep3-tech-section" id="tech"><div class="ep3-wrap"><h2>Technical details</h2>'
         f'<div class="ep3-tech">'
-        f'<details><summary>Family specifications</summary>{spec_table(e.get("families", []))}</details>'
+        + (f'<details><summary>Family specifications</summary>{spec_table(e.get("families", []))}</details>' if market != 'ultralights' else '') +
         f'<details><summary>Authorization &amp; limits</summary><p>{E(e.get("limits", ""))}</p>{links_html}</details>'
         f'</div></div></section>'
     )

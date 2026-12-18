@@ -222,10 +222,10 @@
   }
  },
  "e-props-ultralights": {
-  "title": "E-PROPS Propellers for U.S. Ultralights (Part 103 Context) and European ULM",
-  "heading": "E-PROPS for U.S. ultralights (Part 103 context) and European ULM",
-  "description": "U.S. ultralights (Part 103 context): powered hang-glider/weight-shift trikes and lightweight single-seat aircraft, with European ULM examples kept separate. Check exact engine, reduction drive and configuration.",
-  "intro": "American ultralight flying often means an open recreational single-seat powered hang glider or weight-shift trike, or a very light single-seat aircraft, rather than the broader European ULM scene. U.S. Part 103 is a separate regulatory category with its own 14 CFR 103.1 limits and 103.7 exemptions; European ULM examples such as DAR SOLO are kept separate. Every engine, reduction drive and airframe must be checked individually.",
+  "title": "E-PROPS Propellers for U.S. Part 103 Ultralights",
+  "heading": "E-PROPS for Part 103 ultralights",
+  "description": "Lightweight carbon propeller options for U.S. ultralight trikes and single-seat aircraft, with configuration-specific small-engine fitment review.",
+  "intro": "Every ounce matters on a Part 103 ultralight. Start with the exact engine and reduction drive, not a larger aircraft propeller family.",
   "topic": "eprops",
   "last_modified": "2026-12-18",
   "hero_id": "eprops-factory-air-creation-gte",
@@ -244,9 +244,9 @@
    "nav_label": "Ultralights",
    "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
    "hero_points": [
-    "U.S. Part 103 context: recreational single occupant, empty weight under 254 lb with specified exceptions",
-    "Direct links to 14 CFR 103.1 and 103.7 instead of a blanket eligibility claim",
-    "European ULM examples kept separate; exact engine, reduction drive and configuration checked"
+    "Lightweight propeller options for small two-stroke engines",
+    "Exact engine, reduction drive and clearance checked",
+    "European ULM and larger light aircraft are separate application contexts"
    ],
    "hero_mode": "photo",
    "diagram": "weight",
@@ -255,52 +255,48 @@
    "audience": {
     "heading": "Is this your aircraft?",
     "includes": [
-     "U.S. ultralight (Part 103 context) trikes, powered hang gliders and lightweight single-seat aircraft",
-     "European ULM and light aircraft whose owners want an explicitly ULM-context review",
-     "Vehicles with a geared engine, where the reduction drive sets propeller RPM; quoted by exact engine, reduction drive and model"
+     "U.S. Part 103 ultralight trikes, powered hang gliders and lightweight single-seat aircraft",
+     "Small two-stroke engines including factory-listed Rotax 447/503 and Polini examples",
+     "A configuration-specific review of geared engines and propeller clearance"
     ],
     "excludes": [
-     "Paramotors: E-PROPS sells its fixed-pitch PLUG'n'FLY series through a separate paramotor line",
-     "Any assumption of universal Part 103 eligibility or two-stroke compatibility without configuration-specific verification",
-     "Light-sport aircraft: see the light-sport page"
+     "A blanket fitment or Part 103 determination based only on engine horsepower",
+     "Larger light-sport aircraft: see the light-sport page"
     ]
    },
    "why": [
     {
-     "heading": "What Part 103 says — and what it does not decide",
-     "text": "14 CFR 103.1 defines an ultralight vehicle as a single-occupant vehicle used only for recreational purposes, with powered empty weight under 254 lb (with specified exceptions), fuel capacity of no more than 5 U.S. gallons, maximum level-flight calibrated airspeed of no more than 55 knots at full power, and power-off stall speed of no more than 24 knots calibrated. Under 14 CFR 103.7 an ultralight vehicle is not required to have an airworthiness certificate, and a qualifying ultralight is not required to be registered or to bear marks, nor is the operator required to hold a certificate. That is not merely the absence of an N-number. These are limits to check on the actual aircraft; we do not determine Part 103 eligibility from a model name or product listing."
+     "heading": "Every ounce counts",
+     "text": "A lightweight carbon propeller can help preserve the weight budget. Actual mass, inertia, diameter, reduction drive and airframe clearance must match the application."
     },
     {
-     "heading": "Real U.S. example aircraft — REV and REV X are distinct",
-     "text": "Evolution Trikes' manufacturer pages describe the REV as a single-seat trike with a Polini Thor 250 engine and list 251 lb empty weight. The REV X is a different, higher-performance model: E-PROPS publishes a REV X single-seat Rotax 582 four-blade E-PROPS reference, and Evolution Trikes keeps a separate REV X page. We do not reuse an Evolution Trikes photo; the manufacturer and E-PROPS pages are linked below as sources. A blog reference alone is not a Part 103 representation, and none of this establishes that any particular trike, engine or propeller is Part 103-eligible."
+     "heading": "Small engines, distinct propellers",
+     "text": "A 40 hp Rotax 447, 46–50 hp Rotax 503 or a Polini two-stroke is not the same application as a 68–156 hp geared aircraft family. Start with the factory catalog for your exact engine."
     },
     {
-     "heading": "Mass, inertia, diameter and exact configuration",
-     "text": "Two propellers of similar mass can behave differently on the same engine. Rotational inertia depends on how mass is spread along the blade and rises quickly with diameter; the reduction drive and engine set acceptable limits. A lighter propeller is only the better choice if inertia, diameter, reduction ratio, clearance and ground handling suit the exact airframe. Quote requests should name the exact engine, reduction drive, airframe model and current propeller; this is a configuration discussion, not flight or repair instruction."
+     "heading": "Real U.S. ultralight context",
+     "text": "Evolution’s historical REV specification lists a 36.5 hp Polini Thor 250 and 251 lb empty weight; its more recent listed configurations include Simonini and Polini engines. The separate REV X Rotax 582 example is not a Part 103 eligibility determination."
     }
    ],
    "families": [
     "durandal",
     "excalibur"
    ],
-   "authorization_heading": "Part 103, ULM context and configuration-specific eligibility",
-   "authorization": "Under 14 CFR 103.7 an ultralight vehicle does not require an airworthiness certificate, so no approval document is issued for a propeller change; the operator remains responsible for staying within 14 CFR 103.1 limits. That applies only if the actual aircraft and configuration qualify; we do not assert universal product eligibility or two-stroke compatibility. A lightweight experimental aircraft is different: its airworthiness certificate and operating limitations govern the change. FAA Advisory Circular 90-89C (14 February 2023) includes flight-testing guidance for ultralights, but it is guidance, not an approval. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement. European ULM examples on this page, including DAR SOLO, are separate from U.S. Part 103.",
-   "evidence_heading": "Ultralight work evidence",
-   "evidence_none": "We have not yet published a Part 103, ULM or other ultralight installation by Lima Charlie Aero here. The Air Creation GTE hero and DAR SOLO images are E-PROPS manufacturer gallery photography shown as application context, not our work and not fitment or Part 103 eligibility claims. The DURANDAL image is an E-PROPS product view.",
+   "authorization_heading": "Part 103 and fitment",
+   "authorization": "Part 103 covers qualifying single-seat recreational vehicles without a U.S. or foreign airworthiness certificate; the current FAA rule governs eligibility.",
+   "evidence_heading": "Factory application context",
+   "evidence_none": "Manufacturer images illustrate applications, not LCA installations or Part 103 eligibility.",
    "questions": [
-    "What is the aircraft make and exact configuration, and is it flown under U.S. Part 103, a European ULM regime or as a lightweight experimental aircraft?",
-    "For Part 103 context, what are the current weighed empty weight, fuel capacity, full-power level speed and power-off stall speed?",
-    "Which exact engine model, reduction-drive ratio and propeller are fitted?",
-    "Is the goal to save weight, improve climb, reduce noise or replace a damaged propeller?",
-    "Has configuration-specific eligibility been checked against the current rule and manufacturer data?"
+    "Which exact aircraft, engine model and reduction-drive ratio are fitted?",
+    "What is the current propeller diameter, blade count, rotation and clearance?",
+    "Is the goal a lighter replacement, climb, noise or a damaged propeller?"
    ],
    "send": [
-    "Aircraft make, model and whether it operates under U.S. Part 103, European ULM or another path",
-    "Weighed empty weight, fuel capacity, speed figures and measurement date/method",
-    "Exact engine model, reduction-drive ratio, and current propeller make, diameter, blade count and weight",
-    "Photos of the propeller, spinner and space around the propeller arc"
+    "Aircraft make and model, engine and reduction-drive details",
+    "Current propeller, diameter, rotation, clearance and weight",
+    "Photos and your priorities for the replacement"
    ],
-   "limits": "Ultralights is a navigation label on this site, not a statement that any aircraft, engine or propeller is eligible under U.S. Part 103 or any other category. Citing FAA 103.1 or 103.7 is context, not an eligibility or compliance determination; the current eCFR text and aircraft records govern. Our weight and diameter comparison is not a compliance determination, and a quote or compatibility statement does not authorize installation. No universal product eligibility or two-stroke compatibility is claimed; use the current E-PROPS, engine and airframe manuals and approved data.",
+   "limits": "Fitment must be verified for the exact engine, drive and aircraft against manufacturer data. A catalog listing or quote does not establish installation approval or Part 103 eligibility.",
    "links": [
     [
      "/e-props-dealer-support",
@@ -349,6 +345,30 @@
     [
      "https://blogen.e-props.fr/archives/9864/evolution-trikes-rev-x-single-seat-rotax-582-4-blade-e-props/",
      "E-PROPS blog — Evolution Trikes REV X single-seat Rotax 582 reference"
+    ],
+    [
+     "https://ppg.e-props.fr/index.php?cPath=1_1083&language=en",
+     "Factory catalog — Rotax 447"
+    ],
+    [
+     "https://ppg.e-props.fr/index.php?cPath=1_1137&language=en",
+     "Factory catalog — Rotax 503 single carb"
+    ],
+    [
+     "https://ppg.e-props.fr/index.php?cPath=1_1190&language=en",
+     "Factory catalog — Rotax 503 dual carb"
+    ],
+    [
+     "https://ppg.e-props.fr/index.php?cPath=1_564&language=en",
+     "Factory catalog — Polini Thor 250"
+    ],
+    [
+     "https://aircraft.e-props.fr/index.php?cPath=1_2298_2308_2309&language=en",
+     "Factory aircraft catalog — example Rotax 582 installation"
+    ],
+    [
+     "https://evolutiontrikes.com/rev-pricing/",
+     "Evolution REV available engine/propeller configurations"
     ]
    ]
   }
