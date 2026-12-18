@@ -9,9 +9,9 @@ Recorded 2026-12-18 (ET) on branch `feat/eprops-national-market-draft`.
 
 Nothing unrun is reported as PASS.
 
-## 1. Build and static verification (implementation commit `cabae68`)
+## 1. Build and static verification (implementation commit `516d205`)
 
-- `python3 tools/build.py` → **exit 0**: 46 HTML pages, 452 files, 15,364,513 bytes, release preview label, no review warnings.
+- `python3 tools/build.py` → **exit 0**: 46 HTML pages, 452 files, 15,365,800 bytes, release preview label, no review warnings.
 - `python3 tools/verify_static.py` → **exit 0**: **6374 checks PASS**, 46 routes, **73 proof subjects**, 0 errors. The proof-subject cap was widened from 55 to 80 because 19 new factory images were registered; exact rendered-subject coverage equality, clean-raster checks, explicit `CLEARED` permission, banned-language scans, CTA/nav checks and all prior assertions remain enforced.
 - 73 subjects = 54 original LCA/E-PROPS proof subjects + 19 new E-PROPS factory-site photographs (owner-stated manufacturer permission; see `ASSET-REGISTER-P3.md`).
 
@@ -23,7 +23,7 @@ Nothing unrun is reported as PASS.
 - `python3 tools/verify_publication.py` → **exit 0 PASS** with local tesseract environment: **82 injected faults rejected; clean controls passed**.
 - `npm run verify:performance` → **exit 0 PASS**: Lighthouse 13.5.0, 9 representative routes desktop+mobile (18 runs): accessibility/best-practices/SEO **100 on every run**; performance 99–100 (after hub hero preload + adaptive mobile source); `/e-props-dealer-support` mobile **100** (LCP 1215 ms, TBT 0, under the unchanged 1800 ms gate), desktop **100** (LCP 548 ms); `/services` mobile 99. (An earlier pre-fix run returned exit 1 because hub mobile LCP was 2492 ms; adaptive mobile source selection fixed it without changing the gate.) Known limitation: the five new market routes are covered by browser/axe/screenshot checks but are not in the performance script's fixed route list.
 
-## 3. P3 capture and mocked form path (`node tools/capture_eprops_p3_review.mjs`, clean `cabae68`)
+## 3. P3 capture and mocked form path (`node tools/capture_eprops_p3_review.mjs`, clean `516d205`)
 
 → **exit 0 PASS**: manifest status PASS, **27 full-page captures, 12 first-fold captures, 0 failures**; all captured images loaded, no console errors, no horizontal overflow, exactly one H1, six market-nav links, direct market-aware primary CTA, **product media contained within frames (no overlap)**, **readable copy column widths**, **hub duo page gutters**, **factory-reel captions/credit in normal flow without overlap**, **mosaic labels left-aligned**, and **all six mobile market-nav links inside the 390px first fold** on every route.
 
@@ -36,6 +36,6 @@ Nothing unrun is reported as PASS.
 
 ## 4. Working-tree state
 
-- Implementation changes: `tools/eprops.py` (P3 renderer + QA corrective rounds), `tools/render_site.py` (hub hero preload only), `templates/site.css` (scoped `.ep3` campaign styles + QA fixes), `tools/verify_static.py` (proof cap + rights-gate label only), `content/eprops-markets.json` (evidence-note reconciliation with factory image provenance), `content/proof-assets.json` + `assets-src/dimensions.json` + `assets-src/images/eprops/factory/*.webp` (19 factory assets), docs (`ASSET-REGISTER-P3.md`, `REVIEW-PACKET-P3.md`, `SOURCE-REGISTER.md`, `EVIDENCE-RIGHTS.md`), `tools/capture_eprops_p3_review.mjs` (new), review artifacts in `review-p3/`.
+- Implementation changes: `tools/eprops.py` (P3 renderer + QA corrective rounds), `tools/render_site.py` (hub hero preload only), `templates/site.css` (scoped `.ep3` campaign styles + QA fixes), `tools/verify_static.py` (proof cap + rights-gate label only), `content/eprops-markets.json` (evidence/claim copy reconciliation with factory image provenance and gyroplanes tractor-only/pusher-review wording), `content/proof-assets.json` + `assets-src/dimensions.json` + `assets-src/images/eprops/factory/*.webp` (19 factory assets), docs (`ASSET-REGISTER-P3.md`, `REVIEW-PACKET-P3.md`, `SOURCE-REGISTER.md`, `EVIDENCE-RIGHTS.md`), `tools/capture_eprops_p3_review.mjs` (new), review artifacts in `review-p3/`.
 - Preserved/reverted: P2 candidate `d63715d` remains in history; old `review/` packet and screenshots untouched; `content/pages.json` DynaVibe reconciliation from P2 unchanged; tracked `evidence/redesign/*` files rewritten by browser/performance runs were restored to HEAD after verification.
 - `dist/` and `.build-evidence/` are gitignored. No merge to `main`, deployment, DNS, Formspree, ad publication, manufacturer contact or spending occurred.

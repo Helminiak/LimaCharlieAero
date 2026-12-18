@@ -24,7 +24,7 @@ P3 replaces the P2 beige card-and-table layout with a **premium aerospace campai
 Two actual rendered concept sites were built in isolated scratch (not prose), responsive at 1440 and 390, with real factory photography and approved claims:
 - **Concept A — "Night Flight"**: dark cinematic full-bleed photographic campaign in LCA navy/sand/orange.
 - **Concept B — "The Propeller Issue"**: bright editorial magazine, oversized typography and staggered photo spreads.
-Rationale and renders remain in the private coordination record (`/home/joe/.local/state/lca-epr-01/p3/concepts/` and `renders/`).
+Rationale and renders remain in the campaign's private coordination record outside this repository; only owner-facing artifacts are committed here.
 
 **Codex independent design critique (read-only, images + HTML/CSS):** chose **A**, scored A/B — product desirability 8/7, LCA brand & flow 9/6, authentic visual quality 8/7, distinct market relevance 7/6, benefit-first hierarchy 7/7, CTA discoverability 8/6, desktop/mobile execution 8/5, accessibility/portability 7/7 — and listed six required fixes before production. **Claude** authored both concepts as creative lead; the final implementation applied Codex's fixes:
 1. *More light on product:* bright carbon/titanium blade detail beside copy early; hero gradient lightened at right.
@@ -67,7 +67,7 @@ All six routes render at 46 total pages; legacy `/e-props-usa-dealer-support` 30
 - `docs/eprops-national-market/review-p3/index.html` — self-contained gallery; links all screenshots, folds, contact sheets, manifest, assertions.
 - `docs/eprops-national-market/review-p3/screenshots/` — 27 full-page JPEGs (1440/390/768 all six routes; 1024/375/320 hub + light sport + specialized).
 - `docs/eprops-national-market/review-p3/folds/` — 12 first-fold JPEGs (1440 and 390 for all six).
-- `docs/eprops-national-market/review-p3/first-fold-comparison-1440.jpg` and `-390.jpg` — readable side-by-side first folds: existing LCA home, preserved rejected P2 hub, new P3 hub, new P3 Light Sport. (Private comparison including E-PROPS France lives in the coordination record.)
+- `docs/eprops-national-market/review-p3/first-fold-comparison-1440.jpg` and `-390.jpg` — readable side-by-side first folds: existing LCA home, preserved rejected P2 hub, new P3 hub, new P3 Light Sport. (A private comparison including E-PROPS France is retained in the campaign coordination record, not committed here.)
 - `docs/eprops-national-market/review-p3/overview-1440.jpg` and `overview-390.jpg` — six-page contact sheets.
 - `docs/eprops-national-market/review-p3/capture-manifest.json` — capture HEAD, timestamps, per-file dimensions/SHA-256, assertions, fold metrics, mocked form test, zero failures.
 - `docs/eprops-national-market/review-p3/TEST-EVIDENCE.md` — actual commands/exits/results for build, static, browser/axe, auxiliary, features, publication, performance and capture.
