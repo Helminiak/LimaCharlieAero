@@ -222,15 +222,15 @@
     }
   },
   "e-props-ultralights": {
-    "title": "E-PROPS Propellers for Part 103 Ultralights and Lightweight Aircraft",
+    "title": "E-PROPS Propellers for Ultralights and Lightweight Aircraft",
     "heading": "E-PROPS for ultralights and lightweight aircraft",
-    "description": "On a Part 103 ultralight, propeller weight counts against the empty-weight limit. Compare E-PROPS options with your weight budget and request a fitment review.",
-    "intro": "On a Part 103 ultralight, the propeller is part of a weight budget the regulation caps. The propeller, hub, spinner and bolts all count toward the vehicle's empty weight, so a lighter propeller can free up margin and a heavier one can take a vehicle out of Part 103. We work from your weighed figures, not brochure numbers. Lightweight experimental aircraft are a separate question, because they are not Part 103 vehicles.",
+    "description": "European ULM and lightweight aircraft reward low mass. DAR SOLO is shown as an open single-seat example; US Part 103 is a separate regulatory category. Request a fitment review.",
+    "intro": "European ULM and lightweight aircraft reward low mass and careful diameter choices; US Part 103 is a separate US regulatory category with its own limits, and no aircraft shown here is presented as Part 103-eligible. The propeller, hub, spinner and bolts all count. We work from your weighed figures, not brochure numbers. Lightweight experimental aircraft are a separate question, and each aircraft's limitations and rules are checked individually.",
     "topic": "eprops",
     "last_modified": "2026-12-18",
-    "hero_id": "eprops-aircraft-closeup-sky-ranger-1200",
-    "hero_caption": "LCA work record · An installed propeller and spinner against a SkyRanger cowling. Shown for the installation detail only; this aircraft is not presented as a Part 103 ultralight.",
-    "hero_alt": "Installed propeller and spinner against an aircraft cowling",
+    "hero_id": "eprops-factory-dar-solo",
+    "hero_caption": "Manufacturer gallery image — E-PROPS · DAR SOLO (Thor 250) open single-seat lightweight aircraft; European ULM/light category; not an LCA installation or fitment determination; US Part 103 eligibility not asserted.",
+    "hero_alt": "Yellow DAR SOLO open single-seat ultralight aircraft with an E-PROPS propeller in a workshop",
     "proof": [
       {
         "proof_id": "eprops-durandal",
@@ -438,10 +438,10 @@
     }
   },
   "e-props-specialized": {
-    "title": "E-PROPS Propellers for Motorgliders, Glider Tugs and Trikes",
-    "heading": "E-PROPS for motorgliders, tugs and trikes",
-    "description": "Glider tugs, motorgliders and trikes ask different things of a propeller, and each requires configuration review. Request a quote or fitment review.",
-    "intro": "A glider tug, a motorglider and a weight-shift trike can carry similar engines and still need very different propellers. The tug spends much of each flight at high power and low airspeed. The motorglider often flies at cruise power or with the engine shut down. The trike runs a pusher propeller close to the wing keel and the cart. We start with what the aircraft actually does, then look for a configuration E-PROPS lists for that job.",
+    "title": "E-PROPS Propellers for Gliders, Motorgliders, ICON and Special Missions",
+    "heading": "E-PROPS for gliders, motorgliders and special missions",
+    "description": "Gliders, motorgliders, ICON aircraft and special-mission aircraft ask different things of a propeller. Factory application images show glider/motorglider and ICON context; request a fitment review.",
+    "intro": "A glider or motorglider, an ICON amphibious light aircraft and a weight-shift trike can carry similar engines and still need very different propellers. Factory application images here show a glider/motorglider and an ICON A5 in context — not LCA installations, endorsements or fitment claims. The tug spends much of each flight at high power and low airspeed; the motorglider often flies at cruise power or with the engine shut down; the trike runs a pusher propeller close to the wing keel and cart. We start with what the aircraft actually does, then look for a configuration E-PROPS lists for that job.",
     "topic": "eprops",
     "last_modified": "2026-12-18",
     "hero_id": null,
@@ -494,7 +494,7 @@
       "authorization_heading": "Approval paths differ by aircraft",
       "authorization": "Tugs, motorgliders and trikes may be type-certificated, light-sport or experimental, depending on the aircraft. The approval path follows the aircraft, not its mission, so we confirm it before quoting. For a type-certificated aircraft, the certified-aircraft path on our E-PROPS overview page applies, and approval of a propeller design is not approval of its installation on a particular aircraft. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
       "evidence_heading": "Specialized work evidence",
-      "evidence_none": "We have not yet published a motorglider, glider tug or trike installation by Lima Charlie Aero here. The ICON and STOL aircraft photographs are E-PROPS manufacturer application images, not LCA installations or fitment claims.",
+      "evidence_none": "We have not yet published a glider, motorglider or specialized installation by Lima Charlie Aero here. The ICON A5 and Pipistrel Taurus motorglider photographs are E-PROPS manufacturer gallery/application images shown in context; they are not LCA installations, endorsements or fitment claims.",
       "questions": [
         "What is the aircraft's main job: towing, soaring, touring or training?",
         "For a tug, what glider weights and tow speeds do you fly, and how do engine temperatures behave in a tow climb now?",

@@ -47,8 +47,8 @@
   "id": "gearbox-pocket-wear-1-800",
   "source": "assets/images/lca-proof/webp_800/gearbox-pocket-wear-1-800.webp",
   "asset": "assets/images/proof/gearbox-pocket-wear-1-800.webp",
-  "alt": "Raised dog gear on a gearbox component, shown for condition review",
-  "caption": "The raised dog gear is shown for condition review.",
+  "alt": "Raised dog gear on a gearbox component, shown as condition context",
+  "caption": "Condition context: raised dog gear on a gearbox component, shown for condition review. Component identity, history and cause are not established by the photograph alone.",
   "redaction": "None identified in inspected image",
   "permission": "CLEARED",
   "provenance": "RC3 subject; owner rights attestation in PR #2 comment 6019001980.",
@@ -61,8 +61,8 @@
   "id": "gearbox-pocket-wear-2-800",
   "source": "assets/images/lca-proof/webp_800/gearbox-pocket-wear-2-800.webp",
   "asset": "assets/images/proof/gearbox-pocket-wear-2-800.webp",
-  "alt": "Close view of the gearbox pocket edge showing chatter wear",
-  "caption": "Owner-documented gearbox chatter wear at the pocket edge, from idle being too low in this observed case.",
+  "alt": "Close view of the gearbox pocket edge showing documented chatter wear",
+  "caption": "Documented wear: chatter wear at the gearbox pocket/ramp edge in this observed 912-series geared-engine case. A mechanism of concern where an equivalent dog-gear/ramp configuration is documented; not a blanket 900-series diagnosis, compatibility statement or operating limit.",
   "redaction": "None identified in inspected image",
   "permission": "CLEARED",
   "provenance": "RC3 subject; owner rights attestation in PR #2 comment 6019001980.",
@@ -75,8 +75,8 @@
   "id": "gearbox-pocket-wear-3-800",
   "source": "assets/images/lca-proof/webp_800/gearbox-pocket-wear-3-800.webp",
   "asset": "assets/images/proof/gearbox-pocket-wear-3-800.webp",
-  "alt": "Additional angle of the gearbox pocket showing chatter wear",
-  "caption": "Additional angle of the same owner-documented chatter wear at the pocket edge in this observed case.",
+  "alt": "Additional angle of the gearbox pocket showing documented chatter wear",
+  "caption": "Documented wear: additional angle of the same observed chatter wear at the gearbox pocket/ramp edge in this observed 912-series geared-engine case. Not a blanket 900-series diagnosis, compatibility statement or operating limit.",
   "redaction": "None identified in inspected image",
   "permission": "CLEARED",
   "provenance": "RC3 subject; owner rights attestation in PR #2 comment 6019001980.",
@@ -717,20 +717,6 @@
   "permission_source": "Owner rights attestation, PR #2 comments 6019001980 and 6019369438."
  },
  {
-  "id": "eprops-glorieuse-916",
-  "source": "assets/images/eprops/products/eprops-glorieuse-916-640.webp",
-  "asset": "assets/images/proof/eprops-glorieuse-916.webp",
-  "alt": "GLORIEUSE 916 propeller product view",
-  "caption": "The product view identifies the GLORIEUSE 916 family.",
-  "redaction": "Visually inspected; metadata stripped.",
-  "permission": "CLEARED",
-  "provenance": "Owner-supplied rollback photo pool, commit 3d48ea6.",
-  "disposition": "Owner attestation covers publication rights with the documented privacy treatment.",
-  "chronology": "Context only.",
-  "focal": "50% 50%",
-  "permission_source": "Owner rights attestation, PR #2 comments 6019001980 and 6019369438."
- },
- {
   "id": "rotax-airbox-focus",
   "source": "assets/images/rotax-airbox-focus-card.webp",
   "asset": "assets/images/proof/rotax-airbox-focus.webp",
@@ -841,18 +827,6 @@
   "redaction": "Metadata stripped; factory photograph inspected.",
   "permission": "CLEARED",
   "provenance": "E-PROPS official aircraft site https://aircraft.e-props.fr/images/banners/Ascalon-3.jpg accessed 2026-12-18; owner-stated manufacturer permission for France website material (2026-12-18); factory-owned image.",
-  "disposition": "Owner-stated manufacturer permission; manufacturer image, not LCA work.",
-  "focal": "50% 50%"
- },
- {
-  "id": "eprops-factory-j24c",
-  "source": "assets/images/eprops/factory/eprops-factory-j24c.webp",
-  "asset": "assets/images/eprops/factory/eprops-factory-j24c.webp",
-  "alt": "Red STOL aircraft with E-PROPS propeller (manufacturer banner image)",
-  "caption": "Red short-takeoff-and-landing aircraft with an E-PROPS propeller on grass, manufacturer photograph. Manufacturer image — E-PROPS.",
-  "redaction": "Metadata stripped; factory photograph inspected.",
-  "permission": "CLEARED",
-  "provenance": "E-PROPS official aircraft site https://aircraft.e-props.fr/images/banners/J24-C.jpg accessed 2026-12-18; owner-stated manufacturer permission for France website material (2026-12-18); factory-owned image.",
   "disposition": "Owner-stated manufacturer permission; manufacturer image, not LCA work.",
   "focal": "50% 50%"
  },
@@ -1082,6 +1056,30 @@
   "permission": "CLEARED",
   "provenance": "E-PROPS official gallery https://aircraft.e-props.fr/images/aeronefs/a/SAVANNAH-s-09.jpg accessed 2026-12-18; gallery card 'ICP Savannah S / Rotax 912S / E-Props' with alt text naming a three-blade DURANDAL carbon propeller (pictures.php?language=en&page=27; catalog cPath=1_33_265); owner-stated manufacturer permission for private-draft use (issue #30 comment 7846992687, 2026-12-18).",
   "disposition": "Private draft under owner-stated factory permission; third-party photographer rights not independently established — resolve before release. Manufacturer gallery image, not LCA work; category caveat applies and no US Part 103 claim.",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "eprops-factory-icon-a5",
+  "source": "assets/images/eprops/factory/eprops-factory-icon-a5.webp",
+  "asset": "assets/images/eprops/factory/eprops-factory-icon-a5.webp",
+  "alt": "ICON A5 amphibious light aircraft on the water with an E-PROPS propeller",
+  "caption": "ICON A5 (912S) with E-PROPS propeller on the water · Manufacturer gallery image — E-PROPS · gallery card 'ICON A5 / 912S / E-Props'; aircraft application context, not an LCA installation, endorsement or fitment claim.",
+  "redaction": "Metadata stripped; factory gallery photograph (600 px source).",
+  "permission": "CLEARED",
+  "provenance": "E-PROPS official gallery https://aircraft.e-props.fr/images/aeronefs/a/ICON-08.jpg accessed 2026-12-18; gallery card 'ICON A5 / 912S / E-Props' (pictures.php?language=en&page=10); owner-stated manufacturer permission for private-draft use (issue #30 comment 7846992687, 2026-12-18).",
+  "disposition": "Private draft under owner-stated factory permission; third-party photographer rights not independently established — resolve before release. Manufacturer gallery image, not LCA work; no endorsement or fitment claim.",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "eprops-factory-taurus",
+  "source": "assets/images/eprops/factory/eprops-factory-taurus.webp",
+  "asset": "assets/images/eprops/factory/eprops-factory-taurus.webp",
+  "alt": "Pipistrel Taurus motorglider on grass with its E-PROPS propeller extended",
+  "caption": "Pipistrel Taurus (Rotax 503) motorglider/glider with E-PROPS propeller · Manufacturer gallery image — E-PROPS · gallery card 'PIPISTREL TAURUS / Rotax 503 / E-Props'; aircraft application context, not an LCA installation, endorsement or fitment claim.",
+  "redaction": "Metadata stripped; factory gallery photograph (600 px source).",
+  "permission": "CLEARED",
+  "provenance": "E-PROPS official gallery https://aircraft.e-props.fr/images/aeronefs/a/TAURUS-02.jpg accessed 2026-12-18; gallery card 'PIPISTREL TAURUS / Rotax 503 / E-Props' (pictures.php?language=en&page=6); owner-stated manufacturer permission for private-draft use (issue #30 comment 7846992687, 2026-12-18).",
+  "disposition": "Private draft under owner-stated factory permission; third-party photographer rights not independently established — resolve before release. Manufacturer gallery image, not LCA work; no endorsement or fitment claim.",
   "focal": "50% 50%"
  }
 ]

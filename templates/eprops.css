@@ -313,7 +313,37 @@
 
 .ep3 .ep3-warranty-cta a, .ep3-sand .ep3-warranty-cta a { color: #fff !important; }
 
-/* P4 mobile fold: seven market tabs in two rows; compact hero band so all tabs fit 390x844 */
+/* P5 targeted owner amendments: prominent engineering topics, compact range, warranty benefit */
+.ep3-eng-topics { margin-top: 26px; padding: 22px 24px; background: rgba(255,255,255,.08); border: 1px solid #3b5a76; border-radius: 10px; }
+.ep3-eng-topics .ep3-eyebrow { color: var(--amber); margin-bottom: 12px; }
+.ep3-topic-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.ep3-topic-card { display: flex; flex-direction: column; gap: 6px; padding: 14px 14px 16px; background: #fff; color: var(--ink); text-decoration: none; border-radius: 8px; border-top: 4px solid var(--amber); min-height: 128px; }
+.ep3-topic-card b { font-size: 1rem; line-height: 1.25; }
+.ep3-topic-card span { font-size: .84rem; line-height: 1.4; color: var(--ink-2); }
+.ep3-topic-card:hover b, .ep3-topic-card:focus-visible b { text-decoration: underline; }
+.ep3-topic-compare { background: var(--amber); color: var(--night); border-top-color: var(--night); }
+.ep3-topic-compare span { color: var(--night); }
+.ep3-eng-topics .ep3-acts { margin-top: 14px; }
+.ep3-range-compact { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+.ep3-range-card { display: flex; flex-direction: column; gap: 6px; padding: 18px; background: #fff; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); text-decoration: none; }
+.ep3-range-card h3 { font-size: 1.15rem; margin: 0; }
+.ep3-range-card p { margin: 0; font-size: .9rem; line-height: 1.42; }
+.ep3-range-card span { margin-top: auto; font-weight: 700; font-size: .88rem; color: var(--navy); }
+.ep3-range-card > picture, .ep3-range-card > .ep3-range-thumb { display: block; width: 100%; margin-bottom: 6px; }
+.ep3-range-thumb { height: 120px; object-fit: cover; border-radius: 6px; }
+.ep3-range-card:hover h3 { text-decoration: underline; }
+@media (max-width: 980px) {
+  .ep3-topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ep3-range-compact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .ep3-eng-topics { padding: 16px 14px; }
+  .ep3-topic-grid { grid-template-columns: 1fr; }
+  .ep3-topic-card { min-height: 0; }
+  .ep3-range-compact { grid-template-columns: 1fr; }
+}
+/* P5 ROTAX documented sequence at top */
+.ep3-hub .ep3-topic-grid a.ep3-topic-card { color: var(--ink); }
 @media (max-width: 760px) {
   .ep3-nav ul { grid-template-columns: repeat(12, 1fr); }
   .ep3-nav li:nth-child(-n+4) { grid-column: span 3; }

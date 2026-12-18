@@ -100,7 +100,7 @@ P3_HUB = {
     'hero_alt': 'Blue low-wing aircraft with a three-blade black carbon E-PROPS propeller, photographed head-on on grass',
     'hero_eyebrow': 'E-PROPS dealer · Lima Charlie Aero',
     'h1': 'Light is right.',
-    'h1_accent': 'Carbon-titanium is why.',
+    'h1_accent': 'Carbon-titanium is the why.',
     'hero_lead': 'French-built E-PROPS propellers, matched to your aircraft and engine by a working maintenance shop in North Carolina.',
     'hero_secondary': ('#range', 'See the propellers'),
     'macro': 'eprops-factory-glorieuse-blades',
@@ -112,10 +112,10 @@ P3_HUB = {
         'Every bit of power your engine makes leaves through the blades. Less rotating mass and a profile shaped for your airframe can change how the same engine feels in climb, cruise and cockpit noise.',
         'E-PROPS builds carbon blades with a titanium leading edge in France. The range runs from ground-adjustable DURANDAL and EXCALIBUR for geared engines, to in-flight variable-pitch GLORIEUSE, to ASCALON for direct-drive Lycoming and Continental engines.',
     ],
-    'range_eyebrow': 'The range',
-    'range_h2': 'Three ways to take the air.',
-    'range_intro': 'Start with your engine: geared or direct drive. Then decide how much control you want over pitch.',
-    'range_cards': ['durandal', 'glorieuse', 'ascalon'],
+    'range_eyebrow': 'Four families, two drive paths',
+    'range_h2': 'Configured to your engine and aircraft.',
+    'range_intro': 'DURANDAL and EXCALIBUR are geared ground-adjustable (clockwise / counter-clockwise). GLORIEUSE is geared in-flight variable pitch. ASCALON is direct drive for listed Lycoming and Continental engines, with certification in progress.',
+    'range_cards': ['durandal', 'excalibur', 'glorieuse', 'ascalon'],
     'test': 'eprops-factory-resonator',
     'test_alt': 'Carbon propeller mounted on the E-PROPS RESONATOR torsional vibration test bench',
     'test_eyebrow': 'Inside the E-PROPS factory',
@@ -134,7 +134,7 @@ P3_HUB = {
         ('e-props-gyroplanes', 'eprops-factory-ela10-eclipse', 'Gyroplanes', 'Pusher clearance and vibration, reviewed individually', 'Orange ELA 10 Eclipse gyroplane rotor and E-PROPS propeller in close detail'),
         ('e-props-ultralights', 'eprops-factory-savannah', 'Ultralights', 'When every pound counts', 'ICP Savannah S ultralight aircraft in flight with an E-PROPS DURANDAL carbon propeller'),
         ('e-props-experimental', 'eprops-factory-ascalon3', 'Experimental', 'Geared or direct drive, built your way', 'High-performance aircraft with E-PROPS ASCALON propeller'),
-        ('e-props-specialized', 'eprops-factory-icon', 'Specialized', 'Tugs, motorgliders, trikes and special missions', 'ICON amphibious light aircraft with E-PROPS propeller'),
+        ('e-props-specialized', 'eprops-factory-icon', 'Specialized', 'Gliders, motorgliders, ICON and special missions', 'ICON amphibious light aircraft with E-PROPS propeller'),
     ],
     'why_eyebrow': 'Why buy through LCA',
     'why_h2': 'A shop behind the propeller.',
@@ -143,8 +143,8 @@ P3_HUB = {
     'work_h2': 'The part after the photo.',
     'work_social': 'eprops-aircraft-closeup-sky-ranger-1200',
     'work_social_caption': 'LCA work record: installed E-PROPS propeller on a SkyRanger cowling.',
-    'final': 'eprops-factory-marco',
-    'final_alt': 'Two E-PROPS propeller-equipped aircraft on a mountain airfield',
+    'final': 'eprops-factory-glorieuse-hangar',
+    'final_alt': 'E-PROPS aircraft with a carbon propeller in a hangar',
     'final_h2': 'Tell us what you fly.',
     'final_p': 'Send the aircraft, the engine and what you want to improve. We will come back with the fitment questions that matter.',
 }
@@ -197,13 +197,13 @@ P3_MARKETS = {
         'kicker': 'E-PROPS for ultralights & lightweight aircraft',
         'h1': 'Every pound counts.',
         'h1_accent': 'So does every RPM.',
-        'lead': 'Part 103 and lightweight aircraft reward low mass and careful diameter choices. The propeller, hub, spinner and bolts all count — and each aircraft’s limitations and rules are checked individually.',
-        'hero': 'eprops-factory-savannah',
-        'hero_credit': 'Manufacturer gallery image — E-PROPS · ICP Savannah S (Rotax 912S) with E-PROPS DURANDAL carbon propeller shown in flight; European ULM/light category; not an LCA installation or fitment determination; US Part 103 eligibility not asserted',
-        'hero_alt': 'ICP Savannah S high-wing ultralight aircraft in flight with an E-PROPS carbon propeller',
-        'section_image': 'eprops-factory-dar-solo',
-        'section_alt': 'Yellow DAR SOLO single-seat light aircraft (Thor 250) with an E-PROPS propeller in a workshop',
-        'section_caption': 'DAR SOLO light aircraft · Manufacturer gallery image — E-PROPS; lightweight category, US Part 103 eligibility not asserted; not an LCA installation',
+        'lead': 'European ULM and lightweight aircraft reward low mass and careful diameter choices; US Part 103 is a separate US regulatory category with its own limits, and no aircraft shown here is presented as Part 103-eligible. The propeller, hub, spinner and bolts all count — and each aircraft’s limitations and rules are checked individually.',
+        'hero': 'eprops-factory-dar-solo',
+        'hero_credit': 'Manufacturer gallery image — E-PROPS · DAR SOLO (Thor 250) open single-seat lightweight aircraft; European ULM/light category; not an LCA installation or fitment determination; US Part 103 eligibility not asserted',
+        'hero_alt': 'Yellow DAR SOLO open single-seat ultralight aircraft with an E-PROPS propeller in a workshop',
+        'section_image': 'eprops-factory-savannah',
+        'section_alt': 'ICP Savannah S high-wing aircraft in flight with an E-PROPS DURANDAL carbon propeller',
+        'section_caption': 'ICP Savannah S in flight · Manufacturer gallery image — E-PROPS; European ULM/light category; US Part 103 eligibility not asserted; not an LCA installation',
         'why_h2': 'Weight, inertia and diameter are different conversations.',
         'range_h2': 'Light blades for light airframes.',
         'range_lead': 'Published E-PROPS figures put a three-blade ground-adjustable propeller at about 2 kg (4.4 lb). Fit, diameter and drive ratio still decide what your aircraft can use.',
@@ -230,7 +230,7 @@ P3_MARKETS = {
         'why_h2': 'Experimental means choices. These are the ones that matter.',
         'range_h2': 'From geared aerobatic to big direct drive.',
         'range_lead': 'E-PROPS lists ASCALON for direct-drive Lycoming and Continental engines 100–270 hp, plus DURANDAL, EXCALIBUR and GLORIEUSE for geared ROTAX applications.',
-        'family_images': {'durandal': 'eprops-durandal', 'excalibur': 'eprops-factory-marco', 'glorieuse': 'eprops-glorieuse-916', 'ascalon': 'eprops-factory-ascalon3', 'vorpaline': ''},
+        'family_images': {'durandal': 'eprops-durandal', 'excalibur': 'eprops-factory-marco', 'glorieuse': 'eprops-glorieuse-912', 'ascalon': 'eprops-factory-ascalon3', 'vorpaline': ''},
         'final_h2': 'Tell us what you built.',
         'final_p': 'Send the airframe, engine, gearbox or direct-drive setup, operating limitations and what you want from the propeller.',
         'proof_extra': [],
@@ -243,20 +243,24 @@ P3_MARKETS = {
         },
     },
     'specialized': {
-        'kicker': 'E-PROPS for motorgliders, tugs, trikes & special missions',
+        'kicker': 'E-PROPS for gliders, motorgliders & special missions',
         'h1': 'Special missions need a propeller',
         'h1_accent': 'matched to the mission.',
-        'lead': 'A tug, a motorglider and a weight-shift trike can share an engine and need very different propellers. We review the mission, clearance and approval path before quoting.',
-        'hero': 'eprops-factory-icon',
-        'hero_credit': 'Manufacturer image — E-PROPS · ICON application aircraft, not an LCA installation',
-        'hero_alt': 'ICON amphibious light aircraft with an E-PROPS propeller on the water',
-        'section_image': 'eprops-factory-j24c',
-        'section_alt': 'Red STOL aircraft with an E-PROPS propeller on grass',
-        'section_caption': 'E-PROPS application aircraft · Manufacturer image — E-PROPS; representative factory photo, not a claimed LCA installation',
+        'lead': 'A glider or motorglider, an ICON amphibious light aircraft and a weight-shift trike can share an engine and need very different propellers. Factory application images here show a glider/motorglider and an ICON A5 in context — not LCA installations, endorsements or fitment claims. We review the mission, clearance and approval path before quoting.',
+        'hero': 'eprops-factory-icon-a5',
+        'hero_credit': 'Manufacturer gallery image — E-PROPS · ICON A5 (912S) shown with an E-PROPS propeller on the water; aircraft application context, not an LCA installation, endorsement or fitment claim',
+        'hero_alt': 'ICON A5 amphibious light aircraft on the water with an E-PROPS propeller',
+        'section_image': 'eprops-factory-taurus',
+        'section_alt': 'Pipistrel Taurus motorglider on grass with its E-PROPS propeller extended',
+        'section_caption': 'Glider/motorglider application context · Manufacturer gallery image — E-PROPS · Pipistrel Taurus (Rotax 503) with E-PROPS propeller; not an LCA installation, endorsement or fitment claim',
         'why_h2': 'One engine, three different propeller problems.',
         'range_h2': 'Two families, reviewed configuration by configuration.',
         'range_lead': 'DURANDAL and EXCALIBUR cover geared applications across the specialized fleet; direct-drive options depend on the engine and E-PROPS’s current list.',
-        'family_images': {'durandal': 'eprops-durandal', 'excalibur': 'eprops-factory-marco'},
+        'family_images': {'durandal': 'eprops-durandal', 'excalibur': 'eprops-factory-icon'},
+        'family_credits': {
+            'durandal': 'Product image · Manufacturer image — E-PROPS; DURANDAL product view, not a specialized-aircraft installation or fitment claim',
+            'excalibur': 'ICON application context · Manufacturer image — E-PROPS; ICON banner aircraft shown, not an EXCALIBUR installation, endorsement or fitment claim',
+        },
         'final_h2': 'Describe the mission.',
         'final_p': 'Send the aircraft, engine, typical power setting, propeller clearance and the approvals you work under. We will map the fitment path.',
         'proof_extra': [],
@@ -308,6 +312,17 @@ def warranty_page(key, p, pages, site, images, cases, notices):
         f'<p class="ep3-eyebrow">{E(cfg["journey_eyebrow"])}</p><h2>{E(cfg["journey_h2"])}</h2></div>'
         f'<div class="ep3-lenses">{journey_cards}</div>'
         f'<p class="ep3-credit">{E(cfg["journey_intro"])}</p></div></section>'
+    )
+    # Conditional individual-blade return benefit and separate DynaVibe service
+    out += (
+        '<section class="ep3-sand ep3-pad ep3-warranty-benefit" id="service-benefit"><div class="ep3-wrap">'
+        '<p class="ep3-eyebrow">Conditional service benefit</p>'
+        '<h2>An individual blade, where the factory authorizes it.</h2>'
+        '<p>Depending on the actual serial-specific manufacturer authorization and approved instructions, Lima Charlie Aero can arrange return or replacement of an individual damaged blade rather than shipping the entire propeller assembly. That may reduce shipping cost and time compared with returning the whole assembly; it is not a guaranteed outcome and not an automatic entitlement.</p>'
+        '<p>E-PROPS retains factory claim authority. Any return, repair or replacement requires the applicable airworthiness or OEM replacement documentation and approved instructions for your exact propeller. Not every blade is replaceable; this page does not provide a repair procedure or authorize flight with damage. Do not operate with known damage.</p>'
+        '<div class="ep3-eng-callout"><p class="ep3-eyebrow">Separate DynaVibe measurement benefit</p>'
+        '<p>After the appropriate approved repair or installation, LCA can separately offer DynaVibe dynamic balancing and measurement to document the installed result. This is an independent measurement service, separate from the factory warranty decision and not a guaranteed outcome.</p></div>'
+        '</div></section>'
     )
     # Evidence gallery (warranty proof assets, excluding the hero)
     used = {cfg.get('hero')}
@@ -698,50 +713,53 @@ def hub_page(key, p, pages, site, images, cases, notices):
         + ''.join(f'<p>{E(x)}</p>' for x in h['macro_p']) +
         f'<p class="ep3-credit">E-PROPS manufacturer information · aircraft.e-props.fr/design.php, accessed 18 December 2026</p></div></section>'
     )
-    # Range
-    cards = ''
-    top = h['range_cards'][0]
-    rest = h['range_cards'][1:]
-    f = FAMILIES[top]
-    cards += (
-        f'<article class="ep3-leadframe">'
-        f'{fimg(images, f["image"], cls="ep3-frame-img", eager=False, sizes="100vw")}'
-        f'<div class="ep3-wrap ep3-leadframe-copy"><div><p class="ep3-kind">{E(f["kind"])}</p><h3>{E(f["name"])}</h3></div>'
-        f'<div><p>{E(f["blurb"])}</p><ul class="ep3-facts">{ "".join(f"<li>{E(x)}</li>" for x in f["facts"]) }</ul>'
-        f'<p class="ep3-credit">{E(f["credit"])}</p><p class="ep3-more"><a href="{safe_link(f["link"])}">{E(f["link_label"])} →</a></p></div></div></article>'
-    )
-    rest_cards = ''
-    for fid in rest:
-        ff = FAMILIES[fid]
-        rest_cards += (
-            f'<article class="ep3-frame ep3-splitframe">{fimg(images, ff["image"], cls="ep3-frame-img", sizes="(max-width:760px) 100vw, 50vw")}'
-            f'<div class="ep3-frame-copy"><p class="ep3-kind">{E(ff["kind"])}</p><h3>{E(ff["name"])}</h3><p>{E(ff["blurb"])}</p>'
-            f'<ul class="ep3-facts">{ "".join(f"<li>{E(x)}</li>" for x in ff["facts"]) }</ul>'
-            f'<p class="ep3-credit">{E(ff["credit"])}</p><p class="ep3-more"><a href="{safe_link(ff["link"])}">{E(ff["link_label"])} →</a></p></div></article>'
-        )
-    out += (
-        f'<section class="ep3-sand ep3-pad" id="range"><div class="ep3-wrap ep3-range-head">'
-        f'<div><p class="ep3-eyebrow">{E(h["range_eyebrow"])}</p><h2>{E(h["range_h2"])}</h2></div><p>{E(h["range_intro"])}</p></div>'
-        f'<div class="ep3-range">{cards}<div class="ep3-duo">{rest_cards}</div></div>'
-        f'<div class="ep3-wrap"><p class="ep3-credit">Manufacturer figures: E-PROPS product, data-sheet and TBO pages, accessed 18 December 2026. '
-        f'Weight varies with diameter and TBO with model; the certified EPGU3 limits are <strong>TBO 2,000 h or 84 months, life limit 4,000 h</strong>. '
-        f'FAA TCDS P00126IB covers the geared-only DURANDAL EPGU3 three-blade propeller; it is not approval of any particular installation. '
-        f'<a href="#tech">Technical details</a> · <a href="/e-props-engineering">Engineering &amp; Technology</a> · <a href="/e-props-engineering#compare">Compare your propeller</a></p></div></section>'
-    )
-    # Factory test band
+    # Factory test band — directly after the propeller-feel section (owner flow)
     reel = ''
     for rid, title, text, alt in h['test_reel']:
         reel += (f'<figure class="ep3-reel-item">{fimg(images, rid, alt=alt, cls="ep3-reel-img", sizes="(max-width:760px) 100vw, 33vw")}'
                  f'<figcaption><b>{E(title)}</b>{E(text)}</figcaption></figure>')
+    eng_topics = [
+        ('#design', 'Design &amp; LUKY', 'How a blade is matched to one engine, airframe and mission.'),
+        ('#testing', 'Factory testing &amp; flight comparison', 'Benches, ELIAS and the controlled flight-test method.'),
+        ('#inertia', 'Weight &amp; moment of inertia', 'Why mass distribution matters to the powerplant.'),
+        ('#materials', 'Materials &amp; noise', 'Carbon, titanium, process and claim limits.'),
+    ]
+    topic_cards = ''.join(
+        f'<a class="ep3-topic-card" href="{safe_link("/e-props-engineering" + anchor)}">'
+        f'<b>{title}</b><span>{E(text)}</span></a>'
+        for anchor, title, text in eng_topics)
+    topic_cards += ('<a class="ep3-topic-card ep3-topic-compare" href="/e-props-engineering#compare">'
+                    '<b>Compare your propeller</b><span>Open the interactive comparison with your current propeller and engine data.</span></a>')
     out += (
-        f'<section class="ep3-test"><figure class="ep3-test-media">{fimg(images, h["test"], alt=h["test_alt"], cls="ep3-test-img", sizes="100vw")}</figure>'
+        f'<section class="ep3-test" id="factory"><figure class="ep3-test-media">{fimg(images, h["test"], alt=h["test_alt"], cls="ep3-test-img", sizes="100vw")}</figure>'
         f'<div class="ep3-wrap"><div class="ep3-test-top"><div><p class="ep3-eyebrow">{E(h["test_eyebrow"])}</p><h2>{E(h["test_h2"])}</h2></div>'
         f'<p>{E(h["test_intro"])}</p></div><div class="ep3-reel">{reel}</div>'
         f'<p class="ep3-credit">Manufacturer images — E-PROPS. Factory testing is E-PROPS work, not LCA work.</p>'
-        f'<div class="ep3-eng-teaser"><p class="ep3-eyebrow">Go deeper into the engineering</p>'
-        f'<p>See how LUKY models a blade, what the test benches measure and how to compare a current propeller with sourced E-PROPS data.</p>'
-        f'<p class="ep3-acts"><a class="ep3-btn ep3-btn-hot" href="/e-props-engineering#compare">Compare your current propeller</a>'
-        f'<a class="ep3-btn ep3-btn-ghost" href="/e-props-engineering">Engineering &amp; Technology</a></p></div></div></section>'
+        f'<div class="ep3-eng-topics" aria-label="Engineering &amp; Technology topics"><p class="ep3-eyebrow">Engineering &amp; Technology · five direct paths</p>'
+        f'<div class="ep3-topic-grid">{topic_cards}</div>'
+        f'<p class="ep3-acts"><a class="ep3-btn ep3-btn-ghost" href="/e-props-engineering">Open Engineering &amp; Technology</a></p></div>'
+        f'</div></section>'
+    )
+    # Compact range — concise grouping after factory proof
+    range_images = {'durandal': 'eprops-durandal', 'excalibur': 'eprops-factory-marco',
+                    'glorieuse': 'eprops-glorieuse-912', 'ascalon': 'eprops-factory-pena-ascalon'}
+    range_cards = ''
+    for fid in h['range_cards']:
+        ff = FAMILIES[fid]
+        thumb = fimg(images, range_images[fid], cls='ep3-range-thumb', sizes='(max-width:760px) 50vw, 25vw')
+        range_cards += (
+            f'<a class="ep3-range-card" href="{safe_link(ff["link"])}">'
+            f'{thumb}<p class="ep3-kind">{E(ff["kind"])}</p><h3>{E(ff["name"])}</h3>'
+            f'<p>{E(ff["blurb"])}</p><span>{E(ff["link_label"])} →</span></a>'
+        )
+    out += (
+        f'<section class="ep3-sand ep3-pad" id="range"><div class="ep3-wrap ep3-range-head">'
+        f'<div><p class="ep3-eyebrow">{E(h["range_eyebrow"])}</p><h2>{E(h["range_h2"])}</h2></div><p>{E(h["range_intro"])}</p></div>'
+        f'<div class="ep3-wrap"><div class="ep3-range-compact">{range_cards}</div>'
+        f'<p class="ep3-credit">Manufacturer figures: E-PROPS product, data-sheet and TBO pages, accessed 18 December 2026. '
+        f'Weight varies with diameter and TBO with model; the certified EPGU3 limits are <strong>TBO 2,000 h or 84 months, life limit 4,000 h</strong>. '
+        f'FAA TCDS P00126IB covers the geared-only DURANDAL EPGU3 three-blade propeller; it is not approval of any particular installation. '
+        f'<a href="#tech">Technical details</a> · <a href="/e-props-engineering">Engineering &amp; Technology</a> · <a href="/e-props-engineering#compare">Compare your propeller</a></p></div></section>'
     )
     # Market mosaic
     tiles = ''

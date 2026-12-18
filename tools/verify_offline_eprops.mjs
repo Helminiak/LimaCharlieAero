@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
 
-const root = process.argv[2] || '/home/joe/.local/state/lca-epr-01/p4/offline-draft';
+const root = process.argv[2] || '/home/joe/.local/state/lca-epr-01/p5/offline-draft';
 const failures = [], checks = [];
 const ok = (name, cond, detail = '') => { checks.push({name, pass: !!cond, detail}); if (!cond) failures.push({name, detail}); };
 const browser = await chromium.launch({headless: true, timeout: 20000});

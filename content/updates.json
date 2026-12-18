@@ -348,6 +348,17 @@
     "source_verified": "2026-12-18",
     "reviewer": "LCA source check; not an FAA AD, ROTAX bulletin, airworthiness finding or operational sign-off",
     "source_note": "Fetched and read the FOCA English page on 18 December 2026; companion German SAND 2024-003 page retrieved. No English SAND page was available at the attempted URL (404); no root-cause conclusion is asserted.",
+    "archive_check": {
+      "checked_on": "2026-12-18",
+      "status": "verified for linked pages — FOCA English update and German SAND 2024-003 page retrieved; attempted English SAND URL returned 404 (inaccessible, disclosed)",
+      "verified": [
+        "FOCA English update on engine faults with ROTAX carburetor engines, published 9 December 2026; page fetched and read 18 December 2026.",
+        "Companion German SAND 2024-003 page retrieved from bazl.admin.ch on 18 December 2026."
+      ],
+      "not_verified": [
+        "English-language SAND page: the attempted URL returned 404; only the accessible German SAND page is linked and labelled."
+      ]
+    },
     "severity": "advisory",
     "status": "advisory",
     "rotax_category": "recommended",

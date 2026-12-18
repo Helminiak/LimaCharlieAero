@@ -82,12 +82,19 @@ def hub(records,images,card):
     body+='<div class="table-wrap" tabindex="0" role="region" aria-label="ROTAX bulletin archive"><table><thead><tr>'
     body+=''.join('<th scope="col">'+label+'</th>' for label in ('Document','Rev/issued','Engines','Category','Status','Source checked'))+'</tr></thead><tbody>'
     for r in sorted(records,key=lambda x:x['issue_date'],reverse=True):
+        sc=r.get('source_check')
         for d in r['documents']:
             ad=r['faa_ad'] if d['variant']=='certified' else None
             status=('AD in effect · FAA AD '+ad['number']+' (certified)') if ad and r['status']=='ad_in_effect' else r['state'].title() if r['state']!='published' else 'Current bulletin'
+            if sc:
+                checked=('<strong>'+E(date_label(sc['checked_on']))+' check · partial</strong>'
+                         '<br>Linked official documents retrieved/compared; ROTAX library index not enumerated.'
+                         '<br><span class="source-note">Prior review '+E(date_label(r['source_verified']))+' retained (original issue date preserved)</span>')
+            else:
+                checked=E(r['source_verified'])
             body+='<tr><th scope="row">'+doc_link(d)+f'<br><a href="/{E(r["slug"])}">Owner notice</a></th>'
-            body+=''.join('<td>'+E(v)+'</td>' for v in (d['revision']+' · '+date_label(d['issue_date']),d['engines'],r['rotax_category'].title(),status,r['source_verified']))+'</tr>'
-    return body+'</tbody></table></div><p>This maintained selection covers issues relevant to our services. Search the <a href="'+LIBRARY+'">ROTAX publication library</a> for other bulletins.</p></section>'
+            body+=''.join('<td>'+E(v)+'</td>' for v in (d['revision']+' · '+date_label(d['issue_date']),d['engines'],r['rotax_category'].title(),status))+ '<td>'+checked+'</td></tr>'
+    return body+'</tbody></table></div><p class="source-note">Per-source check 18 December 2026: the directly linked ROTAX PDFs and the FAA/EASA records listed on each notice were retrieved and compared; the dynamic ROTAX publication library was not fully enumerated, so each notice is flagged partial. Original revision/issue dates and the prior 21 November 2026 review dates are retained. This is not an aircraft compliance determination. Search the <a href="'+LIBRARY+'">ROTAX publication library</a> for other bulletins.</p></section>'
 
 def detail(r,meta,review):
     ad=r['faa_ad']; regulatory=''.join('<p>'+E(v)+'</p>' for v in r['body'])

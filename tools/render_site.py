@@ -107,24 +107,38 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
         render(key, p, aliases + body)
     for r in public:
         p = {'title': r['title'], 'description': r['summary'], 'last_modified': r['last_modified']}
-        meta = f"""<p class="meta">Published {r['published']} · Substantive update {r['last_modified']}""" + (f" · Source checked {r['last_review']}" if r['type'] in ('notice', 'advisory') else '') + '</p>'
+        sc_check = r.get('source_check') or r.get('archive_check')
+        check_meta = ''
+        if sc_check:
+            check_state = sc_check.get('status', '').split('—')[0].strip() or sc_check.get('status', '')
+            check_meta = f" · Latest source check {sc_check.get('checked_on', '')} ({E(check_state)}) · Prior full review {r['last_review']}"
+        meta = f"""<p class="meta">Published {r['published']} · Substantive update {r['last_modified']}""" + (f" · Source checked {r['last_review']}" if r['type'] in ('notice', 'advisory') else '') + check_meta + '</p>'
         review = f"""<p class="source-note">Review status: source checked {r['last_review']}; next review {r['next_review']}. Reviewer: {E(r['reviewer'])}.</p>""" if r['type'] in ('notice', 'advisory') else ''
+        if sc_check:
+            check_state = sc_check.get('status', '').split('—')[0].strip() or sc_check.get('status', '')
+            review = (f'<p class="source-note"><strong>Latest source check {E(sc_check.get("checked_on", ""))} — {E(check_state)}.</strong> '
+                      f'Only the sources listed as verified were retrieved and compared; see the not-verified note. '
+                      f'The prior full review date ({E(r["last_review"])}) is retained. Reviewer: {E(r.get("reviewer") or "LCA source check")}.</p>')
         if r.get('source_note'):
             checked = date.fromisoformat(r['last_review'])
             note = r['source_note'].replace('{last_review}', f'{checked:%B} {checked.day}, {checked.year}')
             review = '<p class="source-note">' + E(note) + '</p>'
             if r['reviewer']:
                 review += '<p>Reviewer: ' + E(r['reviewer']) + '.</p>'
+            if sc_check:
+                check_state = sc_check.get('status', '').split('—')[0].strip() or sc_check.get('status', '')
+                review += (f'<p class="source-note"><strong>Latest source check {E(sc_check.get("checked_on", ""))} — {E(check_state)}.</strong> '
+                           'Only sources listed as verified were retrieved and compared; original review date retained.</p>')
         state = f"""<p class="notice-strip">This entry is {r['state']}. """ + (f"""<a href="/{E(r['replaced_by'])}">Read the replacement notice</a>.""" if r.get('replaced_by') else 'It is retained for reference; check current source documents.') + '</p>' if r['state'] != 'published' else ''
         doc = f"""<p><strong>Manufacturer reference:</strong> {E(r['document'])} · Issue {r['issue_date']}</p><p class="meta">Supersedes {E(r.get('supersedes', ''))}. Source documents were checked; this is not an aircraft compliance determination. Check the manufacturer portal for later revisions.</p>""" + review if r['type'] == 'notice' else (f"""<p><strong>Advising authority:</strong> {E(r.get('advising_authority', ''))} · {E(r.get('jurisdiction', ''))} · Published {E(r.get('issue_date', ''))}</p><p class="meta">External authority advisory — not an FAA AD, ROTAX bulletin or airworthiness directive. This is not an aircraft compliance or operational determination.</p>""" + review if r['type'] == 'advisory' else '')
         source_check_html = ''
-        sc = r.get('source_check')
+        sc = r.get('source_check') or r.get('archive_check')
         if sc:
             vitems = ''.join('<li>' + E(x) + '</li>' for x in sc.get('verified', []))
             nvitems = ''.join('<li>' + E(x) + '</li>' for x in sc.get('not_verified', []))
             source_check_html = ('<details class="source-check"><summary>Source refresh check ' + E(sc.get('checked_on', '')) + ' — ' + E(sc.get('status', '')) + '</summary><ul>' + vitems + '</ul>'
                 + ('<p><strong>Not verified:</strong></p><ul>' + nvitems + '</ul>' if nvitems else '')
-                + '<p class="source-note">Original last-review/source-verified dates are retained where a full current revision comparison could not be completed. This check records what was actually retrieved and compared.</p></details>')
+                + '<p class="source-note">Only sources listed as verified were retrieved and compared; original issue and review dates are retained. This check records what was actually retrieved and compared.</p></details>')
         sources = '<h2>Official source documents</h2><ul class="source-list">' + ''.join((f'''<li><a href="{safe_link(u)}">{('Manufacturer document: ' + E(r.get('document', '')) if i == 0 else 'ROTAX technical documentation portal' if 'technical-documentation' in u else ('FAA AD 2026-22-03 — official rule' if '2026-22307' in u else 'FAA AD 2026-16-11 — official rule') if 'govinfo.gov' in u else 'Federal Register correction to FAA AD 2026-22-03' if '/C1-2026-22307/' in u else 'EASA AD 2026-0170 — official record' if 'ad.easa.europa.eu' in u else 'Swiss FOCA advisory (English)' if '/en/update-zu-stoerungen' in u else 'Swiss FOCA SAND 2024-003 (German page)' if 'foca-sand-2024-003' in u else urlparse(u).netloc)}</a></li>''' for i, u in enumerate(r['sources']))) + '</ul>' if r['sources'] else ''
         body = '<section class="hero"><div class="container"><p class="eyebrow">' + ('Owner notice' if r['type'] == 'notice' else 'External safety advisory' if r['type'] == 'advisory' else 'Owner answer') + '</p><h1>' + E(r['title']) + '</h1><p class="lead">' + E(r['summary']) + '</p></div></section><section class="section"><div class="container prose">' + state + meta + doc + source_check_html + ''.join(('<p>' + E(t) + '</p>' for t in r['body'])) + sources + actions(r.get('topic', 'unsure')) + '<a href="/updates">All owner answers and updates</a></div></section>'
         if r.get('change'):
@@ -141,9 +155,17 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
             hero = body.split('</section>',1)[0]+'</section>'
             advisory_block = ''
             if advisory_records:
+                advisory_cards = ''.join(card(a, 'External safety advisory') for a in advisory_records)
+                advisory_checks = ''
+                for a in advisory_records:
+                    ac = a.get('archive_check') or a.get('source_check')
+                    if ac:
+                        advisory_checks += (f'<p class="source-note"><strong>{E(a["title"])}</strong> — checked {E(ac.get("checked_on", ""))}: '
+                                           f'{E(ac.get("status", ""))}. <a href="/{E(a["slug"])}">Read the advisory detail and source scope</a> '
+                                           f'· <a href="#external-advisories">External authority advisories</a></p>')
                 advisory_block = ('<section id="external-advisories"><h2>External authority advisories</h2>'
                     '<p class="source-note">Separate from ROTAX bulletins and FAA airworthiness directives. These are external authority notices retained for reference; they do not replace or hide the active directives above and are not operational approvals.</p>'
-                    '<div class="cards">' + ''.join(card(a, 'External safety advisory') for a in advisory_records) + '</div></section>')
+                    '<div class="cards">' + advisory_cards + '</div>' + advisory_checks + '</section>')
             body = hero+'<section class="section"><div class="container notice-hub">'+rotax_notices.hub(archive_records,images,card)+advisory_block+'<div class="prose">'+hub_content+'</div></div></section>'
         render(key, {'title': title, 'description': summary, 'last_modified': max([site['date']] + [r['last_modified'] for r in items])}, body)
     return routes

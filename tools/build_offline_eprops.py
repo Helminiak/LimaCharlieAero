@@ -12,7 +12,7 @@ from pathlib import Path
 from lxml import html as LH
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_OUT = Path('/home/joe/.local/state/lca-epr-01/p4/offline-draft')
+DEFAULT_OUT = Path('/home/joe/.local/state/lca-epr-01/p5/offline-draft')
 BANNER = 'Offline review draft — external links and live forms are disabled; no data leaves this browser.'
 INTERCEPT = """<script>
 (function(){

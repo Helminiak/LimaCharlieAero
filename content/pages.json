@@ -1215,8 +1215,8 @@
   "rotax-gearbox-propeller-vibration": {
     "title": "ROTAX propeller vibration and gearbox concerns",
     "heading": "ROTAX propeller vibration and gearbox concerns",
-    "description": "Describe a new vibration, unusual gearbox behavior or a propeller concern and begin a review of the aircraft and maintenance history.",
-    "intro": "Describe a new vibration, unusual gearbox behavior or a propeller concern and begin a review of the aircraft and maintenance history.",
+    "description": "Documented 912-series geared-engine gearbox pocket chatter wear is shown first. Describe a new vibration, unusual gearbox behavior or a propeller concern and begin a review of the aircraft and maintenance history.",
+    "intro": "Documented gearbox pocket chatter wear from an observed 912-series geared-engine case is shown first as a mechanism of concern where an equivalent dog-gear/ramp configuration is documented. Describe a new vibration, unusual gearbox behavior or a propeller concern and begin a review of the aircraft and maintenance history.",
     "sections": [
       {
         "heading": "Understanding the concern",
@@ -1346,36 +1346,38 @@
       },
       {
         "src": "assets/images/proof/gearbox-pocket-wear-1-800.webp",
-        "alt": "Raised dog gear on a gearbox component, shown for condition review",
-        "caption": "The raised dog gear is shown for condition review.",
+        "alt": "Raised dog gear on a gearbox component, shown as condition context",
+        "caption": "Condition context: raised dog gear on a gearbox component, shown for condition review. Component identity, history and cause are not established by the photograph alone.",
         "proof_id": "gearbox-pocket-wear-1-800"
       },
       {
         "src": "assets/images/proof/gearbox-pocket-wear-2-800.webp",
-        "alt": "Close view of the gearbox pocket edge showing chatter wear",
-        "caption": "Owner-documented gearbox chatter wear at the pocket edge, from idle being too low in this observed case.",
+        "alt": "Close view of the gearbox pocket edge showing documented chatter wear",
+        "caption": "Documented wear: chatter wear at the gearbox pocket/ramp edge in this observed 912-series geared-engine case. A mechanism of concern where an equivalent dog-gear/ramp configuration is documented; not a blanket 900-series diagnosis, compatibility statement or operating limit.",
         "proof_id": "gearbox-pocket-wear-2-800"
       },
       {
         "src": "assets/images/proof/gearbox-pocket-wear-3-800.webp",
-        "alt": "Additional angle of the gearbox pocket showing chatter wear",
-        "caption": "Additional angle of the same owner-documented chatter wear at the pocket edge in this observed case.",
+        "alt": "Additional angle of the gearbox pocket showing documented chatter wear",
+        "caption": "Documented wear: additional angle of the same observed chatter wear at the gearbox pocket/ramp edge in this observed 912-series geared-engine case. Not a blanket 900-series diagnosis, compatibility statement or operating limit.",
         "proof_id": "gearbox-pocket-wear-3-800"
       },
       {
         "src": "assets/images/proof/dynavibe-good-0-04-ips-800.webp",
         "alt": "DynaVibe instrument showing the after-work reading of 0.04 IPS",
-        "caption": "After the same work: 0.04 IPS, an approximately 97% reduction in the measured IPS reading. The sequence is owner-attested. The aircraft, measurement conditions and the work between readings are not published here. This is one measured example, not a promised result, a safety approval or proof of a single cause. This example is not attributed to a propeller change.",
+        "caption": "After the same work: 0.04 IPS, an approximately 97% reduction in the measured IPS reading. The sequence is owner-attested. The aircraft, measurement conditions and the work between readings are not published here. This is one measured example, not a promised result, a safety approval or proof of a single cause. This example is not attributed to a propeller change and is not presented as the same event as the gearbox wear photographs.",
         "proof_id": "dynavibe-good-0-04-ips-800"
       },
       {
         "src": "assets/images/proof/dynavibe-kit-secured-seat-800.webp",
         "alt": "DynaVibe measurement equipment secured in an aircraft seat",
-        "caption": "Diagnostic measurement setup: the DynaVibe equipment is secured in the aircraft seat for measurement work; it is not damage itself.",
+        "caption": "Equipment context: DynaVibe measurement equipment secured in an aircraft seat for measurement work; it is not damage itself and is separate from the observed gearbox wear photographs.",
         "proof_id": "dynavibe-kit-secured-seat-800"
       }
     ],
-    "hero_id": "eprops-aircraft-closeup-sky-ranger-1200",
+    "hero_id": "gearbox-pocket-wear-3-800",
+    "hero_alt": "Documented chatter wear at the gearbox pocket/ramp edge in an observed 912-series geared-engine case",
+    "hero_caption": "FIG. 05 — Documented wear: additional angle of the same observed gearbox pocket chatter wear shown in FIG. 04, this observed 912-series geared-engine case. Mechanism of concern where an equivalent dog-gear/ramp configuration is documented; not a blanket 900-series diagnosis, compatibility statement or operating limit.",
     "service": {
       "systems": [
         "Engine",
@@ -2798,12 +2800,6 @@
         "src": "assets/images/proof/eprops-glorieuse-912.webp",
         "alt": "GLORIEUSE 912 propeller product view",
         "caption": "E-PROPS product image · The product view identifies the GLORIEUSE 912 family."
-      },
-      {
-        "proof_id": "eprops-glorieuse-916",
-        "src": "assets/images/proof/eprops-glorieuse-916.webp",
-        "alt": "GLORIEUSE 916 propeller product view",
-        "caption": "E-PROPS product image · The product view identifies the GLORIEUSE 916 family."
       },
       {
         "proof_id": "dynavibe-bad-1-27-ips-800",
