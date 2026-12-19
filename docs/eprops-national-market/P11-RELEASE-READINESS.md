@@ -1,0 +1,9 @@
+# P11 release candidate — authorization gate
+
+Owner requested final warranty refinements and preparation for publish, explicitly pending final approval (Dec 18, 20:31 ET). No deployment now.
+
+- Production source at preparation: main 20c93ddba1ca384a3ef33620c9749bcf46e6bc88 (ancestor verified). Existing Cloudflare Pages Git integration builds production only on main; feature branches do not deploy; see docs/DEPLOYMENT.md. No domain, DNS, email or hosting change.
+- Candidate: feat/eprops-national-market-draft final exact SHA in issue #7 and campaign #30. Private offline ZIP and viewport evidence, no live form submission.
+- The three original return photos are owner-authorized visible LCA/business information; no custom zoom behavior. Previous separate engineering/checklist redactions remain. Factory-origin photographs use owner-stated manufacturer website permission; any contrary third-party rights need resolution before promotion. Separate PPG catalog claims are configuration-specific; no price, availability, blanket fitment or approval promise. Confirm PPG commercial terms as part of owner's release decision.
+- Before merge: verify exact remote candidate and unchanged production main, successful deterministic release checks and independent nonauthor review; resolve any remaining defects. Require explicit owner final publication approval. Only then merge/deploy via existing main workflow (no force-push).
+- After any separately authorized deployment, verify actual successful Cloudflare deployment for expected SHA, live canonical routes, image assets, nav, owner-notices and support request form behavior without unrequested real customer submissions. If deployment fails, preserve/restore prior verified production through Cloudflare rollback or controlled git revert as documented. Never alter DNS or mail.

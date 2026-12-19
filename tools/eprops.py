@@ -290,7 +290,7 @@ P3_WARRANTY = {
     'journey_eyebrow': 'The warranty journey',
     'journey_h2': 'How a warranty case moves.',
     'journey_intro': 'Five steps, documented as they happen. The manufacturer decides the remedy; we do not promise an outcome.',
-    'evidence_eyebrow': 'Redacted records',
+    'evidence_eyebrow': 'Return documentation',
     'evidence_h2': 'From a documented propeller return.',
     'limits_h2': 'What this page does not promise.',
 }
@@ -313,28 +313,17 @@ def warranty_page(key, p, pages, site, images, cases, notices):
         f'</div></section>'
     )
     out += market_nav('warranty')
-    # Journey — reuse the lens-card grid
+    # Five-step claim sequence with deliberate image placement.
     journey_cards = ''
     for i, step in enumerate(e.get('journey', [])):
-        journey_cards += (f'<article class="ep3-lens-card"><span class="ep3-num">{i + 1:02d}</span><h3>{E(step["title"])}</h3>'
-                          f'<p>{E(step["text"])}</p></article>')
+        journey_cards += (f'<li class="ep3-journey-step"><span class="ep3-num">{i + 1:02d}</span><h3>{E(step["title"])}</h3>'
+                          f'<p>{E(step["text"])}</p></li>')
     out += (
-        f'<section class="ep3-why ep3-why-market ep3-pad" id="journey"><div class="ep3-wrap"><div class="ep3-why-head">'
-        f'<p class="ep3-eyebrow">{E(cfg["journey_eyebrow"])}</p><h2>{E(cfg["journey_h2"])}</h2></div>'
+        f'<section class="ep3-why ep3-pad ep3-warranty-journey" id="journey"><div class="ep3-wrap">'
+        f'<div class="ep3-journey-heading"><div><p class="ep3-eyebrow">{E(cfg["journey_eyebrow"])}</p><h2>{E(cfg["journey_h2"])}</h2>'
+        f'<p>{E(cfg["journey_intro"])}</p></div>'
         + proof_figure(images, 'eprops-blade-damage-closeup-800', p['proof'][0]['caption'], 'ep3-section-fig') +
-        f'<div class="ep3-lenses">{journey_cards}</div>'
-        f'<p class="ep3-credit">{E(cfg["journey_intro"])}</p></div></section>'
-    )
-    # Conditional individual-blade return benefit and separate DynaVibe service
-    out += (
-        '<section class="ep3-sand ep3-pad ep3-warranty-benefit" id="service-benefit"><div class="ep3-wrap">'
-        '<p class="ep3-eyebrow">Conditional service benefit</p>'
-        '<h2>An individual blade, where the factory authorizes it.</h2>'
-        '<p>Depending on the actual serial-specific manufacturer authorization and approved instructions, Lima Charlie Aero can arrange return or replacement of an individual damaged blade rather than shipping the entire propeller assembly. That may reduce shipping cost and time compared with returning the whole assembly; it is not a guaranteed outcome and not an automatic entitlement.</p>'
-        '<p>E-PROPS retains factory claim authority. Any return, repair or replacement requires the applicable airworthiness or OEM replacement documentation and approved instructions for your exact propeller. Not every blade is replaceable; this page does not provide a repair procedure or authorize flight with damage. Do not operate with known damage.</p>'
-        '<div class="ep3-eng-callout"><p class="ep3-eyebrow">Separate DynaVibe measurement benefit</p>'
-        '<p>After the appropriate approved repair or installation, LCA can separately offer DynaVibe dynamic balancing and measurement to document the installed result. This is an independent measurement service, separate from the factory warranty decision and not a guaranteed outcome.</p></div>'
-        '</div></section>'
+        f'</div><ol class="ep3-journey-steps">{journey_cards}</ol></div></section>'
     )
     # Evidence: real return photographs first, then existing redacted technical records.
     used = {cfg.get('hero'), 'eprops-blade-damage-closeup-800'}
@@ -360,6 +349,17 @@ def warranty_page(key, p, pages, site, images, cases, notices):
             '<p>We include an Apple AirTag in outbound propeller shipments. In addition to your carrier tracking number, we can share the AirTag’s location through Apple Find My with your agreement. A compatible Apple Account and device are required; updates depend on the Find My network and are not continuous GPS tracking.</p></div>'
             f'<div class="ep3-return-documents">{documents}</div></div></section>'
         )
+    # Conditional individual-blade return benefit and separate DynaVibe service
+    out += (
+        '<section class="ep3-sand ep3-pad ep3-warranty-benefit" id="service-benefit"><div class="ep3-wrap">'
+        '<p class="ep3-eyebrow">Conditional service benefit</p>'
+        '<h2>An individual blade, where the factory authorizes it.</h2>'
+        '<p>Depending on the actual serial-specific manufacturer authorization and approved instructions, Lima Charlie Aero can arrange return or replacement of an individual damaged blade rather than shipping the entire propeller assembly. That may reduce shipping cost and time compared with returning the whole assembly; it is not a guaranteed outcome and not an automatic entitlement.</p>'
+        '<p>E-PROPS retains factory claim authority. Any return, repair or replacement requires the applicable airworthiness or OEM replacement documentation and approved instructions for your exact propeller. Not every blade is replaceable; this page does not provide a repair procedure or authorize flight with damage. Do not operate with known damage.</p>'
+        '<div class="ep3-eng-callout"><p class="ep3-eyebrow">Separate DynaVibe measurement benefit</p>'
+        '<p>After the appropriate approved repair or installation, LCA can separately offer DynaVibe dynamic balancing and measurement to document the installed result. This is an independent measurement service, separate from the factory warranty decision and not a guaranteed outcome.</p></div>'
+        '</div></section>'
+    )
     # Limits / honesty — factory decision authority
     out += (
         f'<section class="ep3-auth" id="limits"><div class="ep3-wrap"><p class="ep3-eyebrow">Factory decision authority</p>'

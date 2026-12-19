@@ -395,3 +395,18 @@
   .ep3-return-photos .ep3-doc img { height: min(420px,110vw); }
   .ep3-return-documents { grid-template-columns: 1fr; }
 }
+
+/* P11: coherent warranty journey, then actual return/transport evidence, then benefits. */
+.ep3-journey-heading { display:grid; grid-template-columns:1fr 1fr; gap:clamp(22px,5vw,64px); align-items:center; }
+.ep3-journey-heading .ep3-section-fig { margin:0; }
+.ep3-journey-heading .ep3-section-fig img { width:100%; max-height:350px; object-fit:contain; background:#eae4da; }
+.ep3-journey-heading p:not(.ep3-eyebrow) { max-width:50ch; }
+.ep3-journey-steps { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:18px; list-style:none; margin:38px 0 0; padding:0; }
+.ep3-journey-step { border-top:3px solid var(--orange); padding-top:14px; min-width:0; }
+.ep3-journey-step h3 { font-size:clamp(1.05rem,1.4vw,1.4rem); line-height:1.16; margin:8px 0; }
+.ep3-journey-step p { color:var(--ink-2); font-size:.92rem; }
+@media(max-width:980px){.ep3-journey-steps {grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:760px){.ep3-journey-heading,.ep3-journey-steps{grid-template-columns:1fr}.ep3-journey-steps{gap:14px;margin-top:22px}.ep3-journey-heading .ep3-section-fig img{max-height:250px}}
+
+.ep3-warranty-journey > .ep3-wrap { display:block; }
+@media(max-width:359px){.ep3-nav a {white-space:normal;text-align:center;line-height:1.15;}}

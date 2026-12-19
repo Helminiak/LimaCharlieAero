@@ -670,7 +670,7 @@
   "title": "E-PROPS Warranty Work: Damage Intake, Factory Claim and Return",
   "heading": "E-PROPS warranty work",
   "description": "How Lima Charlie Aero handles a damaged or questionable E-PROPS propeller: intake, documentation, a factory-routed claim, the manufacturer's decision and the return.",
-  "intro": "When an E-PROPS propeller is damaged or a question arises about it, the path runs through the manufacturer. Lima Charlie Aero collects the aircraft, configuration and condition details, organizes the claim with photographs and documentation, and routes it to E-PROPS. E-PROPS evaluates the case and determines any remedy. This page shows how that work is documented, using redacted records from a propeller return. It is not a warranty promise: the manufacturer decides, and outcomes depend on the case.",
+  "intro": "When an E-PROPS propeller is damaged or a question arises about it, the path runs through the manufacturer. Lima Charlie Aero collects the aircraft, configuration and condition details, organizes the claim with photographs and documentation, and routes it to E-PROPS. E-PROPS evaluates the case and determines any remedy. This page shows how that work is documented, using photographs and supporting documentation from a propeller return. It is not a warranty promise: the manufacturer decides, and outcomes depend on the case.",
   "topic": "eprops",
   "last_modified": "2026-12-18",
   "hero_id": "eprops-blades-box-documents",
@@ -686,19 +686,19 @@
    {
     "proof_id": "eprops-customs-spinner-documents",
     "src": "assets/images/proof/eprops-customs-spinner-documents.webp",
-    "alt": "Propeller hub beside customs documents, private details masked",
-    "caption": "Hub and customs paperwork (details redacted)."
+    "alt": "Propeller hub beside customs, packing and commercial return documentation",
+    "caption": "Hub and customs paperwork."
    },
    {
     "proof_id": "eprops-return-tracker-blades",
     "src": "assets/images/proof/eprops-return-tracker-blades.webp",
-    "alt": "Apple AirTag in a carton beside a sleeved propeller blade, return label details redacted",
+    "alt": "Apple AirTag on a bilingual return notice beside a sleeved propeller blade in a carton",
     "caption": "Apple AirTag packed with sleeved blades."
    },
    {
     "proof_id": "eprops-spinner-return-paperwork",
     "src": "assets/images/proof/eprops-spinner-return-paperwork.webp",
-    "alt": "Carbon spinner and carton, with private paperwork details masked",
+    "alt": "Carbon spinner and hub beside cardboard carton and return paperwork",
     "caption": "Carbon spinner, carton and return paperwork."
    },
    {
@@ -720,7 +720,7 @@
    "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
    "hero_points": [
     "Intake, documentation and a factory-routed claim, step by step",
-    "Redacted records from a documented propeller return",
+    "Photographs and supporting records from a documented propeller return",
     "The manufacturer evaluates and decides; LCA does not promise an outcome"
    ],
    "journey_heading": "How a warranty case moves",
