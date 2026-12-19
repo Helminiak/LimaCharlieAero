@@ -355,3 +355,12 @@
 @media (max-width: 359px) {
   .ep3-nav a { font-size: .72rem; }
 }
+
+/* P8: keep the actual single-seat trike recognizable on phones. */
+@media (max-width: 860px) {
+  .ep3-market-ultralights .ep3-hero-media { height: clamp(215px, 55vw, 340px); }
+  .ep3-market-ultralights .ep3-hero-img { object-position: 50% 68%; }
+  .ep3-market-ultralights .ep3-hero-media::after {
+    background: linear-gradient(0deg, #061624 0%, rgba(6, 22, 36, .24) 18%, transparent 40%);
+  }
+}

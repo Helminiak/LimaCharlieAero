@@ -1,0 +1,34 @@
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+const root=process.argv[2], out=process.argv[3], b=await chromium.launch({headless:true});
+let checks=0;const ok=(v,m)=>{if(!v)throw Error(m);checks++};
+try{for(const width of [1440,390]){
+const ctx=await b.newContext({viewport:{width,height:width>500?960:844},deviceScaleFactor:1});
+const p=await ctx.newPage(), errors=[], network=[];
+p.on('pageerror',e=>errors.push(e.message));p.on('request',r=>{if(/^https?:/.test(r.url()))network.push(r.url())});
+await p.goto(pathToFileURL(path.join(root,'e-props-ultralights.html')).href);
+await p.evaluate(()=>document.querySelectorAll('img').forEach(i=>i.loading='eager'));await p.waitForTimeout(300);
+const hero=p.locator('main .ep3-hero img[data-subject="eprops-factory-revx-582"]');
+const detail=p.locator('main img[data-subject="eprops-factory-badland-f3"]');
+ok(await hero.count()===1&&await hero.evaluate(i=>i.naturalWidth>0),'REV-X hero loaded');
+ok(await detail.count()===1&&await detail.evaluate(i=>i.naturalWidth>0),'Badland supporting photo loaded');
+ok(await p.locator('main img[data-subject*="eprops-factory-air-creation-gte"],main img[data-subject*="eprops-factory-dar-solo"],main img[data-subject*="eprops-factory-tetras"],main img[data-subject*="eprops-factory-skyranger-flight"]').count()===0,'no European aircraft imagery');
+ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no horizontal overflow');
+const legal=await p.locator('#approval > div > p').nth(1).innerText();
+ok(legal.includes('without a U.S. or foreign airworthiness certificate')&&legal.split(' ').length<30,'short precise rule');
+ok(await p.locator('#approval a[data-offline-url*="section-103.1"]').count()===1,'FAA reference');
+ok(!(await p.content()).includes('1_2298_2308_2309'),'no Catalina URL');
+await p.screenshot({path:path.join(out,'LCA-Ultralights-'+(width>500?'Desktop':'Mobile')+'.jpg'),type:'jpeg',quality:86,fullPage:true});
+await p.getByRole('link',{name:'See the propellers'}).click();
+ok(p.url().endsWith('#range'),'See propellers lands at options');
+const link=p.locator('#range').getByRole('link',{name:/Ask about your 582 setup/});
+const target=await link.getAttribute('href');
+ok(target.includes('support-request')&&target.includes('market=ultralights'),'582 routes to fitment');
+await link.click();
+ok(p.url().includes('support-request')&&p.url().includes('market=ultralights'),'582 click lands at offline fitment form');
+ok(errors.length===0&&network.length===0,'no page errors or external requests');
+await ctx.close();
+}}finally{await b.close()}
+console.log(JSON.stringify({status:'PASS',checks,viewports:[1440,390]}));

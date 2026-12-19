@@ -627,14 +627,6 @@
   600,
   600
  ],
- "images/eprops/factory/eprops-factory-tetras.webp": [
-  600,
-  600
- ],
- "images/eprops/factory/eprops-factory-dar-solo.webp": [
-  300,
-  300
- ],
  "images/eprops/factory/eprops-factory-savannah.webp": [
   600,
   600
@@ -647,8 +639,12 @@
   600,
   600
  ],
- "images/eprops/factory/eprops-factory-air-creation-gte.webp": [
+ "images/eprops/factory/eprops-factory-revx-582.webp": [
   600,
-  600
+  601
+ ],
+ "images/eprops/factory/eprops-factory-badland-f3.webp": [
+  605,
+  605
  ]
 }

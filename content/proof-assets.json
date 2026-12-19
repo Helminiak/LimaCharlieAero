@@ -1023,42 +1023,6 @@
   "focal": "50% 50%"
  },
  {
-  "id": "eprops-factory-tetras",
-  "source": "assets/images/eprops/factory/eprops-factory-tetras.webp",
-  "asset": "assets/images/eprops/factory/eprops-factory-tetras.webp",
-  "alt": "Humbert Tetras high-wing light aircraft with an E-PROPS propeller in a snowy mountain setting",
-  "caption": "Humbert Tétras high-wing light aircraft (Rotax 912S) with E-PROPS propeller · Manufacturer gallery image — E-PROPS · European ULM/light category shown; US Part 103 eligibility not asserted.",
-  "redaction": "Metadata stripped; factory gallery photograph.",
-  "permission": "CLEARED",
-  "provenance": "E-PROPS official gallery https://aircraft.e-props.fr/images/aeronefs/a/TETRAS-02.jpg accessed 2026-12-18; gallery card 'HUMBERT Tétras / Rotax 912S / E-Props' (pictures.php?language=en&page=6; catalog cPath=1_33_294); owner-stated manufacturer permission for private-draft use (issue #30 comment 7846992687, 2026-12-18).",
-  "disposition": "Private draft under owner-stated factory permission; third-party photographer rights not independently established — resolve before release. Manufacturer gallery image, not LCA work. Category caveat applies; no US Part 103 claim.",
-  "focal": "50% 50%"
- },
- {
-  "id": "eprops-factory-air-creation-gte",
-  "source": "assets/images/eprops/factory/eprops-factory-air-creation-gte.webp",
-  "asset": "assets/images/eprops/factory/eprops-factory-air-creation-gte.webp",
-  "alt": "Single occupant flying an open Air Creation GTE weight-shift trike with an E-PROPS propeller over a valley",
-  "caption": "Air Creation GTE weight-shift trike with an E-PROPS propeller · Manufacturer gallery image — E-PROPS · gallery listing 'GTE / Rotax 582 / Arplast', alt naming an E-PROPS DURANDAL carbon three-blade propeller; single occupant visible; manufacturer context, not an LCA installation or fitment claim; US Part 103 eligibility not asserted.",
-  "redaction": "Metadata stripped; factory gallery photograph (600 px source).",
-  "permission": "CLEARED",
-  "provenance": "E-PROPS official gallery https://aircraft.e-props.fr/images/aeronefs/a/GTE-02.jpg accessed 2026-12-18; gallery card 'GTE / Rotax 582 / Arplast' with alt 'AIR CREATION GTE hélice tripale E-PROPS DURANDAL Carbone' (pictures.php?language=en&page=5); factory delta-trike catalogue https://aircraft.e-props.fr/index.php?cPath=1_44&language=en; owner-stated manufacturer permission for private-draft use (issue #30 comment 7846992687, 2026-12-18).",
-  "disposition": "Private draft under owner-stated factory permission; third-party photographer rights not independently established — resolve before release. Manufacturer gallery image, not LCA work; no US Part 103 claim.",
-  "focal": "50% 50%"
- },
- {
-  "id": "eprops-factory-dar-solo",
-  "source": "assets/images/eprops/factory/eprops-factory-dar-solo.webp",
-  "asset": "assets/images/eprops/factory/eprops-factory-dar-solo.webp",
-  "alt": "Yellow DAR SOLO single-seat light aircraft with an E-PROPS propeller in a workshop",
-  "caption": "DAR SOLO light aircraft (Thor 250) with E-PROPS propeller · Manufacturer gallery image — E-PROPS · E-PROPS gallery lightweight/ultralight category; US Part 103 eligibility not asserted.",
-  "redaction": "Metadata stripped; factory gallery photograph (300 px source).",
-  "permission": "CLEARED",
-  "provenance": "E-PROPS official gallery https://aircraft.e-props.fr/images/aeronefs/a/DAR-02.jpg accessed 2026-12-18; gallery card 'DAR SOLO / Thor 250 / E-Props' (pictures.php?language=en&page=20); owner-stated manufacturer permission for private-draft use (issue #30 comment 7846992687, 2026-12-18).",
-  "disposition": "Private draft under owner-stated factory permission; third-party photographer rights not independently established — resolve before release. Manufacturer gallery image, not LCA work. Category caveat applies; no US Part 103 claim.",
-  "focal": "50% 50%"
- },
- {
   "id": "eprops-factory-savannah",
   "source": "assets/images/eprops/factory/eprops-factory-savannah.webp",
   "asset": "assets/images/eprops/factory/eprops-factory-savannah.webp",
@@ -1092,6 +1056,30 @@
   "permission": "CLEARED",
   "provenance": "E-PROPS official gallery https://aircraft.e-props.fr/images/aeronefs/a/TAURUS-02.jpg accessed 2026-12-18; gallery card 'PIPISTREL TAURUS / Rotax 503 / E-Props' (pictures.php?language=en&page=6); owner-stated manufacturer permission for private-draft use (issue #30 comment 7846992687, 2026-12-18).",
   "disposition": "Private draft under owner-stated factory permission; third-party photographer rights not independently established — resolve before release. Manufacturer gallery image, not LCA work; no endorsement or fitment claim.",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "eprops-factory-revx-582",
+  "source": "assets/images/eprops/factory/eprops-factory-revx-582.webp",
+  "asset": "assets/images/eprops/factory/eprops-factory-revx-582.webp",
+  "alt": "Blue-wing Evolution REV-X single-seat weight-shift trike parked on grass",
+  "caption": "Evolution REV-X · Rotax 582 and E-PROPS, as pictured in the factory gallery.",
+  "redaction": "Converted to WebP at native dimensions without EXIF or cropping.",
+  "permission": "CLEARED",
+  "provenance": "E-PROPS gallery https://aircraft.e-props.fr/pictures.php?page=8, original https://aircraft.e-props.fr/images/aeronefs/a/REVX-04.jpg; verified 2026-12-19 UTC, SHA256 0b60b0931f06c7e631edffb9a4b35acc6e641f2f7f8a86fd453afcbbd8883666. Owner-stated E-PROPS factory-content permission for private draft (campaign #30 comment 7846992687); independent photographer rights not confirmed; verify before release.",
+  "disposition": "Owner-stated E-PROPS factory-content permission for private draft (campaign #30 comment 7846992687); independent photographer rights not confirmed; verify before release.",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "eprops-factory-badland-f3",
+  "source": "assets/images/eprops/factory/eprops-factory-badland-f3.webp",
+  "asset": "assets/images/eprops/factory/eprops-factory-badland-f3.webp",
+  "alt": "White high-wing Badland F3 single-seat aircraft in flight",
+  "caption": "Badland F3 · Polini Thor 250 and two-blade E-PROPS, as pictured in the factory gallery.",
+  "redaction": "Converted to WebP at native dimensions without EXIF or cropping.",
+  "permission": "CLEARED",
+  "provenance": "E-PROPS gallery https://aircraft.e-props.fr/pictures.php?page=4, original https://aircraft.e-props.fr/images/aeronefs/a/BADLAND-01.jpg; verified 2026-12-19 UTC, SHA256 be3248c2185564dbad7302f1126b4082d8ac292ff0c92e782b688ec87f02085a. Owner-stated E-PROPS factory-content permission for private draft (campaign #30 comment 7846992687); independent photographer rights not confirmed; verify before release.",
+  "disposition": "Owner-stated E-PROPS factory-content permission for private draft (campaign #30 comment 7846992687); independent photographer rights not confirmed; verify before release.",
   "focal": "50% 50%"
  }
 ]

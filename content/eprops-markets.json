@@ -228,17 +228,10 @@
   "intro": "Every ounce matters on a Part 103 ultralight. Start with the exact engine and reduction drive, not a larger aircraft propeller family.",
   "topic": "eprops",
   "last_modified": "2026-12-18",
-  "hero_id": "eprops-factory-air-creation-gte",
-  "hero_caption": "Manufacturer gallery image — E-PROPS · Air Creation GTE weight-shift trike (gallery listing: Rotax 582; alt names an E-PROPS DURANDAL carbon three-blade propeller); single occupant visible; not an LCA installation, fitment or U.S. Part 103 eligibility determination",
-  "hero_alt": "Single occupant flying an open Air Creation GTE weight-shift trike with an E-PROPS propeller over a valley",
-  "proof": [
-   {
-    "proof_id": "eprops-durandal",
-    "src": "assets/images/proof/eprops-durandal.webp",
-    "alt": "Three-blade DURANDAL propeller product view",
-    "caption": "E-PROPS product image · DURANDAL three-blade product view, a ground-adjustable family for geared engines. Manufacturer product context; not an ultralight installation and not LCA work."
-   }
-  ],
+  "hero_id": "eprops-factory-revx-582",
+  "hero_caption": "Evolution REV-X · Rotax 582 and E-PROPS, as pictured in the factory gallery.",
+  "hero_alt": "Blue-wing Evolution REV-X single-seat weight-shift trike parked on grass",
+  "proof": [],
   "eprops": {
    "market": "ultralights",
    "nav_label": "Ultralights",
@@ -284,7 +277,7 @@
    ],
    "authorization_heading": "Part 103 and fitment",
    "authorization": "Part 103 covers qualifying single-seat recreational vehicles without a U.S. or foreign airworthiness certificate; the current FAA rule governs eligibility.",
-   "evidence_heading": "Factory application context",
+   "evidence_heading": "From the factory",
    "evidence_none": "Manufacturer images illustrate applications, not LCA installations or Part 103 eligibility.",
    "questions": [
     "Which exact aircraft, engine model and reduction-drive ratio are fitted?",
@@ -363,8 +356,8 @@
      "Factory catalog — Polini Thor 250"
     ],
     [
-     "https://aircraft.e-props.fr/index.php?cPath=1_2298_2308_2309&language=en",
-     "Factory aircraft catalog — example Rotax 582 installation"
+     "/support-request?topic=eprops&market=ultralights",
+     "Ask about your Rotax 582 setup"
     ],
     [
      "https://evolutiontrikes.com/rev-pricing/",

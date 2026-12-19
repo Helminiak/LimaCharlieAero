@@ -189,20 +189,17 @@ P3_MARKETS = {
         'h1': 'Part 103 ultralights.',
         'h1_accent': 'Every ounce counts.',
         'lead': 'Lightweight carbon propellers for single-seat trikes and ultralight aircraft. Find a factory-listed option for your exact engine, reduction drive and airframe.',
-        'hero': 'eprops-factory-air-creation-gte',
-        'hero_credit': 'Manufacturer gallery image — E-PROPS · Air Creation GTE weight-shift trike (gallery listing: Rotax 582; alt names an E-PROPS DURANDAL carbon three-blade propeller); single occupant visible; not an LCA installation, fitment or U.S. Part 103 eligibility determination',
-        'hero_alt': 'Single occupant flying an open Air Creation GTE weight-shift trike with an E-PROPS propeller above a valley',
-        'section_image': 'eprops-factory-dar-solo',
-        'section_alt': 'Yellow DAR SOLO open single-seat aircraft with an E-PROPS propeller in a workshop',
-        'section_caption': 'European ULM/light category context · Manufacturer gallery image — E-PROPS · DAR SOLO (Thor 250) open single-seat aircraft; European ULM example, not a U.S. Part 103 claim; not an LCA installation or fitment determination',
+        'hero': 'eprops-factory-revx-582',
+        'hero_credit': 'Evolution REV-X · Rotax 582 and E-PROPS, as pictured in the factory gallery. Manufacturer image, not an LCA installation.',
+        'hero_alt': 'Blue-wing Evolution REV-X single-seat weight-shift trike parked on grass',
+        'section_image': 'eprops-factory-badland-f3',
+        'section_alt': 'White high-wing Badland F3 single-seat aircraft in flight',
+        'section_caption': 'Badland F3 · Polini Thor 250 and two-blade E-PROPS, as pictured in the factory gallery. Manufacturer image, not an LCA installation.',
         'why_h2': 'Made for light flying.',
         'range_h2': 'Small-engine propellers, matched to your aircraft.',
-        'range_lead': 'E-PROPS offers a separate small-engine catalog; the 68–156 hp Durandal/Excalibur range serves larger geared aircraft. We verify the exact application before quoting.',
-        'family_images': {'durandal': 'eprops-factory-tetras', 'excalibur': 'eprops-factory-skyranger-flight'},
-        'family_credits': {
-            'durandal': 'Ultralight application context · Manufacturer gallery image — E-PROPS; Humbert Tétras (Rotax 912S) shown, European ULM/light category; not a DURANDAL installation or fitment claim; US Part 103 eligibility not asserted',
-            'excalibur': 'Ultralight application context · Manufacturer image — E-PROPS; E-PROPS SkyRanger test ultralight shown on the ground; not an LCA installation, EXCALIBUR installation or fitment claim; US Part 103 eligibility not asserted',
-        },
+        'range_lead': 'The factory paramotor catalog includes lightweight PLUG’n’FLY options. The 68–156 hp Durandal/Excalibur aircraft range is listed separately. We check fitment by engine, drive and airframe before quoting.',
+        'family_images': {},
+        'family_credits': {},
         'final_h2': 'Building or flying something light?',
         'final_p': 'Send your exact aircraft, engine, reduction drive and current propeller. We will check the factory application before a quote.',
         'proof_extra': [],
@@ -827,16 +824,15 @@ def themed_hub_details(p, site):
 
 def ultralight_families(e, cfg, images):
     entries = [
-        ('Rotax 447', '40 hp', 'Small-engine factory catalog', 'https://ppg.e-props.fr/index.php?cPath=1_1083&language=en'),
-        ('Rotax 503', '46–50 hp', 'Single or dual carburetor applications', 'https://ppg.e-props.fr/index.php?cPath=1_1190&language=en'),
-        ('Polini Thor 250', 'Small two-stroke', 'Factory-listed PLUG’n’FLY options', 'https://ppg.e-props.fr/index.php?cPath=1_564&language=en'),
-        ('Rotax 582', 'About 65 hp', 'Example aircraft-catalog configuration only', 'https://aircraft.e-props.fr/index.php?cPath=1_2298_2308_2309&language=en'),
+        ('Rotax 447', '40 hp', 'Factory paramotor catalog example', 'https://ppg.e-props.fr/index.php?cPath=1_1083&language=en'),
+        ('Rotax 503', '46–50 hp', 'Factory paramotor catalog: single- or dual-carb options', 'https://ppg.e-props.fr/index.php?cPath=1_1190&language=en'),
+        ('Polini Thor 250', 'Small two-stroke', 'Factory paramotor catalog: PLUG’n’FLY options', 'https://ppg.e-props.fr/index.php?cPath=1_564&language=en'),
+        ('Rotax 582', 'About 65 hp', 'Fitment depends on the airframe and reduction drive', '/support-request?topic=eprops&market=ultralights'),
     ]
-    cards = ''.join(f'<article class="ep3-lens-card"><p class="ep3-eyebrow">{E(power)}</p><h3>{E(name)}</h3><p>{E(note)}</p><p><a href="{E(url)}">Factory catalog →</a></p></article>' for name,power,note,url in entries)
-    context = ''.join(proof_figure(images, pid, cfg['family_credits'][family], 'ep3-doc') for family,pid in cfg['family_images'].items())
+    cards = ''.join(f'<article class="ep3-lens-card"><p class="ep3-eyebrow">{E(power)}</p><h3>{E(name)}</h3><p>{E(note)}</p><p><a href="{E(url)}">{E("Ask about your 582 setup" if name == "Rotax 582" else "Paramotor catalog")} →</a></p></article>' for name,power,note,url in entries)
     return (f'<section class="ep3-sand ep3-pad" id="range"><div class="ep3-wrap"><p class="ep3-eyebrow">Small-engine fitment</p><h2>{E(cfg["range_h2"])}</h2><p>{E(cfg["range_lead"])}</p>'
             f'<div class="ep3-scope-grid">{cards}</div><p class="ep3-credit">Rotax 503 <a href="https://ppg.e-props.fr/index.php?cPath=1_1137&amp;language=en">single-carb catalog</a> · Larger geared light aircraft: <a href="/e-props-light-sport">Light sport</a>. Catalog links are application examples, not universal compatibility or inventory claims.</p>'
-            f'<details><summary>European ULM and light-aircraft catalog context</summary><div class="ep3-docs">{context}</div></details></div></section>')
+            f'</div></section>')
 
 
 def market_families(e, cfg, images):
@@ -859,7 +855,8 @@ def market_page(key, p, pages, site, images, cases, notices):
     e = p['eprops']
     market = e['market']
     cfg = P3_MARKETS[market]
-    out = '<div class="ep3 ep3-market">'
+    market_class = ' ep3-market-ultralights' if market == 'ultralights' else ''
+    out = f'<div class="ep3 ep3-market{market_class}">'
     # Hero
     out += (
         f'<section class="ep3-hero ep3-hero-market">'

@@ -133,7 +133,7 @@ for phrase,limit in zip(repetition,[3,10,12,5,2]):ck(len(repetition[phrase])<=li
 for path in root.glob('assets/*.css'):
  for target in re.findall(r'url\([\"\']?([^\)\"\']+)',path.read_text()):
   if not urlsplit(target).scheme:ck((path.parent/target).exists(),'CSS reference '+target)
-proof=json.loads((R/'content/proof-assets.json').read_text());pages=json.loads((R/'content/pages.json').read_text());ck(len(actual_subjects)==81,'proof subject count');ck(all(x['permission']=='CLEARED' for x in proof),'permission statuses explicit')
+proof=json.loads((R/'content/proof-assets.json').read_text());pages=json.loads((R/'content/pages.json').read_text());ck(len(actual_subjects)==80,'proof subject count');ck(all(x['permission']=='CLEARED' for x in proof),'permission statuses explicit')
 proof_by_id={x['id']:x for x in proof}
 for key,p in pages.items():
  for image in p.get('proof',[]):
