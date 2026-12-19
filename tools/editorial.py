@@ -26,7 +26,7 @@ def select_editorial(records, pages, asof):
         if not re.fullmatch('[a-z0-9]+(?:-[a-z0-9]+)*', r['slug']) or r['slug'] in slugs or r['slug'] in pages:
             raise ValueError('Invalid or duplicate slug')
         slugs.add(r['slug'])
-        if r['type'] not in ['notice', 'answer', 'work-note'] or r['state'] not in ['published', 'draft', 'superseded', 'archived']:
+        if r['type'] not in ['notice', 'answer', 'work-note', 'advisory'] or r['state'] not in ['published', 'draft', 'superseded', 'archived']:
             raise ValueError('Invalid record classification')
         for key in ['published', 'last_modified', 'last_review', 'next_review']:
             date.fromisoformat(r[key])
@@ -38,6 +38,8 @@ def select_editorial(records, pages, asof):
             safe_link(u)
         if r['type'] == 'notice' and (not all((r.get(k) for k in ['document', 'issue_date', 'sources']))):
             raise ValueError('Notice needs official document evidence')
+        if r['type'] == 'advisory' and (not all((r.get(k) for k in ['document', 'issue_date', 'sources', 'advising_authority']))):
+            raise ValueError('Advisory needs authority and document evidence')
         if not r.get('internal') and (not r.get('placeholder')) and (r['state'] in ['published', 'superseded', 'archived']) and (date.fromisoformat(r['published']) <= asof):
             if date.fromisoformat(r['last_modified']) > asof:
                 raise ValueError('Published content has future modifications')

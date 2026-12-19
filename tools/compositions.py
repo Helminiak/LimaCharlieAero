@@ -95,6 +95,37 @@ def related_cases(cases, slugs):
 
 def service_page(key,p,pages,site,img,actions,cases,notices,table):
     sections=p['sections'];model=p['service'];result=hero(p,key,img,actions)
+    sequence_ids = ['gearbox-pocket-wear-1-800', 'gearbox-pocket-wear-2-800', 'dynavibe-kit-secured-seat-800']
+    sequence_labels = {
+        'gearbox-pocket-wear-1-800': 'FIG. 03',
+        'gearbox-pocket-wear-2-800': 'FIG. 04',
+        'dynavibe-kit-secured-seat-800': 'FIG. 06',
+    }
+    if key == 'rotax-gearbox-propeller-vibration':
+        by_id = {i['proof_id']: i for i in p.get('proof', [])}
+        figs = ''
+        for pid in sequence_ids:
+            item = by_id.get(pid)
+            if not item:
+                continue
+            markup = img.image(pid, 'evidence', alt=item.get('alt'), caption=item.get('caption'))
+            figs += (f'<figure class="evidence-figure"><figcaption><span class="fig-label">{sequence_labels[pid]}</span> '
+                     f'{E(item.get("caption", ""))}</figcaption>{markup}</figure>')
+        result += band(
+            '<h2>Documented gearbox inspection sequence</h2>'
+            '<p>The observed 912-series geared-engine chatter and dog-gear ramp contact/pocket wear are shown first: '
+            'FIG. 05 (the hero image above) and FIG. 04 document wear at the pocket/ramp edge; FIG. 03 preserves the '
+            'surrounding dog-gear condition for comparison; FIG. 06 shows measurement equipment, not damage. '
+            'This is a mechanism of concern where an equivalent dog-gear/ramp configuration is documented — not a '
+            'blanket 900-series diagnosis, compatibility statement or operating limit. Use the exact OEM documentation '
+            'for any maintenance or operating decision. The DynaVibe measurement example below is a separate '
+            'owner-attested record, not presented as the same event as these gearbox photographs.</p>'
+            f'<div class="proof-grid">{figs}</div>')
+        # Do not render the same sequence or hero image again in the later "From the work" gallery.
+        p = {**p, 'proof': [i for i in p.get('proof', []) if i['proof_id'] not in sequence_ids and i['proof_id'] != p.get('hero_id')]}
+        proof = p['proof']
+    else:
+        proof = p.get('proof', [])
     if key=='rotax-engine-systems-support':
         rows=[('/'+k,v['heading'],v.get('index_thumbnail_id',v['hero_id']),v['intro']) for k,v in pages.items() if k.startswith('rotax-') and k!=key]
         result+=band('<h2>Find your ROTAX concern</h2>'+service_index(rows,img)+notices)
@@ -118,7 +149,8 @@ def service_page(key,p,pages,site,img,actions,cases,notices,table):
         pair=[i for i in proof if 'dynavibe-' in i['proof_id'] and ('good-' in i['proof_id'] or 'bad-' in i['proof_id'])]
         result+=band('<h2>Measured, not guessed</h2><div class="pair">'+''.join(img.figure(i['proof_id'],caption=i['caption']) for i in pair)+'</div>')
         proof=[i for i in proof if i not in pair]
-    result+=band('<h2>From the work</h2>'+gallery(proof[:4],img))
+    if proof:
+        result+=band('<h2>From the work</h2>'+gallery(proof[:4],img))
     used.update(i for i, section in enumerate(sections)
                 if section['text'] in ('@workflow', model['limits']))
     extra = (p['themes'][0], gallery(proof[4:],img)) if proof[4:] else None
@@ -129,12 +161,15 @@ def service_page(key,p,pages,site,img,actions,cases,notices,table):
 
 def showcase(key,p,pages,site,img,actions,cases,notices,table):
     if key=='index':return home(p,site,img,actions,cases,notices)
+    if key.startswith('e-props-') and p.get('eprops'):
+        from eprops import eprops_page
+        return eprops_page(key,p,pages,site,img,actions,cases,notices)
     if 'service' in p:return service_page(key,p,pages,site,img,actions,cases,notices,table)
     result=hero(p,key,img,actions)
     if key=='our-work':
         legend='<ol class="legend">'+''.join(f'<li><b>{name}</b> {text}</li>' for name,text in STAGES.items())+'</ol>'
         limits_title = 'What these cases do and don’t show' if cases else 'What these photographs show'
-        return result+band('<h2>How we document the work</h2>'+legend)+band(case_stories(cases,img.figure) if cases else '<h2>Evidence from the work</h2>'+gallery(pages['index']['proof'][:4],img)+links([('/rotax-installation-review','Installation review'),('/rotax-gearbox-propeller-vibration','Vibration measurements')]),'sand')+band('<aside class="limits"><h2>'+limits_title+'</h2><p>'+E(p['limits'])+'</p></aside>'+actions())
+        return result+band('<h2>How we document the work</h2>'+legend)+band(case_stories(cases,img.figure)+links([('/rotax-gearbox-propeller-vibration','Gearbox vibration measurements')]) if cases else '<h2>Evidence from the work</h2>'+gallery(pages['index']['proof'][:4],img)+links([('/rotax-installation-review','Installation review'),('/rotax-gearbox-propeller-vibration','Vibration measurements')]),'sand')+band('<aside class="limits"><h2>'+limits_title+'</h2><p>'+E(p['limits'])+'</p></aside>'+actions())
     if key=='services':
         rows=[(t['destination'],t['title'],t.get('index_image',t['image']),t['line']) for t in pages['index']['tiles']]
         result+=band('<h2>Aircraft systems and service paths</h2>'+system_map(site))+band('<h2>Choose a starting point</h2>'+service_index(rows,img),'sand')

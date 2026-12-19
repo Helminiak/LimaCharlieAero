@@ -1,0 +1,124 @@
+{
+  "market": "overview",
+  "nav_label": "Overview",
+  "eyebrow": "E-PROPS dealer · Lima Charlie Aero",
+  "hero_points": [
+    "Fitment and authorization path reviewed before an order is treated as final",
+    "Geared and direct-drive families discussed against your actual engine",
+    "Setup, records, warranty and damage help after the sale"
+  ],
+  "hero_mode": "photo",
+  "diagram": "gearing",
+  "angle": "Choosing an E-PROPS propeller starts with the aircraft, its engine and its approval path, and the catalogue comes after that.",
+  "index_line": "Start here for the families, the review process and the certified-aircraft path.",
+  "audience": {
+    "heading": "Who this is for",
+    "includes": [
+      "Owners of light-sport, experimental, gyroplane, ultralight and specialized aircraft considering an E-PROPS propeller",
+      "Owners of type-certificated aircraft who need to know what an approval path would involve",
+      "Operators with an E-PROPS propeller already installed who need setup, inspection or vibration help",
+      "Owners with a damaged blade or spinner, or a warranty question to coordinate with E-PROPS"
+    ],
+    "excludes": [
+      "Anyone looking for a list of approved aircraft: we do not publish one, because approval depends on the individual aircraft",
+      "Orders based on an aircraft model name alone, without engine, gearbox and records information",
+      "Paramotor propellers: PLUG'n'FLY is a separate E-PROPS line and is not covered by these market pages"
+    ]
+  },
+  "why": [
+    {
+      "heading": "Fitment and authorization reviewed before the order",
+      "text": "We look at the aircraft category, engine, gearbox, current propeller and clearances before an order is treated as final. If the airframe manufacturer or another party has to agree to the change, we identify that first. A configuration that can be bought is not always one that can be installed."
+    },
+    {
+      "heading": "Installation and verification on record",
+      "text": "Our installation work is organized around written criteria: component identity, hardware, pitch, torque, ground-run and flight RPM, and balance when required. The engineering packet and installation checklist shown below come from our own job file. Your records should show what was proposed, what was confirmed and what was measured."
+    },
+    {
+      "heading": "Help after the sale",
+      "text": "If a blade is damaged or a warranty question comes up, we help gather the identity, photos and history E-PROPS needs, and coordinate the return packaging and paperwork. Overhaul, blade replacement and warranty decisions stay with E-PROPS."
+    }
+  ],
+  "families": [
+    "durandal",
+    "excalibur",
+    "glorieuse",
+    "ascalon",
+    "vorpaline"
+  ],
+  "authorization_heading": "Certified-aircraft inquiry path",
+  "authorization": "FAA Type Certificate P00126IB (TCDS Rev. 0, 24 November 2026) covers the DURANDAL EPGU3 three-blade propeller. The TCDS limits it to geared engines; it must not be operated on direct-drive engines. Approval of the propeller design is not approval of its installation on a particular aircraft. An inquiry for a type-certificated aircraft begins with that aircraft's own type certificate data sheet, any supplemental type certificates and its records. ASCALON is outside this certificate's scope. E-PROPS states ASCALON is undergoing EASA certification, with FAA certification to follow (manufacturer site, accessed 18 December 2026).",
+  "evidence_heading": "From the work",
+  "evidence_none": null,
+  "questions": [
+    "How is the aircraft certificated, and what do its documents say about changing the propeller?",
+    "Which engine model and variant is installed, and is it geared or direct drive?",
+    "Does the airframe manufacturer need to support or authorize the change?",
+    "Is the goal climb, cruise, smoothness, lower weight or replacing a damaged propeller?",
+    "Do you want ground-adjustable pitch or in-flight variable pitch, and does the engine suit both?",
+    "Who will install the propeller, and how will pitch, torque, RPM and vibration be recorded?"
+  ],
+  "send": [
+    "Aircraft make, model and certification category",
+    "Engine make, model and variant, with gearbox ratio if it has one",
+    "Current propeller make, model, diameter, blade count and pitch setting",
+    "Photos of the propeller, spinner, flange area and surrounding clearances",
+    "Any operating limitations, Letter of Authorization or manufacturer correspondence you have",
+    "What you want to improve, or what went wrong"
+  ],
+  "limits": "The market names on these pages are navigation labels, not statements about any aircraft's airworthiness category or eligibility. A quote or compatibility statement does not authorize installation. The aircraft's own documents and the current E-PROPS, engine and airframe manufacturer manuals and approved data govern the work. Family data comes from the manufacturer sources shown, and every proposed installation requires configuration review.",
+  "links": [
+    [
+      "/e-props-light-sport",
+      "E-PROPS for light-sport aircraft"
+    ],
+    [
+      "/e-props-gyroplanes",
+      "E-PROPS for gyroplanes"
+    ],
+    [
+      "/e-props-ultralights",
+      "E-PROPS for ultralights"
+    ],
+    [
+      "/e-props-experimental",
+      "E-PROPS for experimental aircraft"
+    ],
+    [
+      "/e-props-specialized",
+      "E-PROPS for motorgliders, glider tugs and trikes"
+    ],
+    [
+      "/rotax-gearbox-propeller-vibration",
+      "ROTAX propeller vibration and gearbox concerns"
+    ],
+    [
+      "/s-lsa-e-lsa-maintenance",
+      "Light-sport inspection and maintenance"
+    ],
+    [
+      "/rotax-installation-review",
+      "ROTAX engine installation review"
+    ]
+  ],
+  "hub_extra": {
+    "hero_h1": "E-PROPS propellers for light aircraft, fitted and supported",
+    "scope_line": "Propeller sales and remote fitment support nationwide; hands-on installation and measurement at KAKH by appointment.",
+    "measure_heading": "How we verify an installation",
+    "measure_label": "LCA measurement-process example",
+    "measure_caveat": "After the same work: 0.04 IPS, an approximately 97% reduction in the measured IPS reading. The sequence is owner-attested. The aircraft, measurement conditions and the work between readings are not published here. This is one measured example, not a promised result, a safety approval or proof of a single cause. This example is not attributed to a propeller change.",
+    "assurance_steps": [
+      "Application intake",
+      "Configuration and authorization review",
+      "Selection and quotation",
+      "Order and fulfillment",
+      "Installation and measurement support within qualified scope",
+      "Follow-up"
+    ],
+    "dar_faa": "Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
+    "market_index_heading": "Five markets, one fitment-first process",
+    "why_heading": "Why buy through Lima Charlie Aero",
+    "families_heading": "E-PROPS families to discuss",
+    "measure_before": "DynaVibe reading before the work: 1.27 IPS."
+  }
+}

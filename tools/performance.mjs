@@ -12,7 +12,8 @@ const root = args.find(a => !a.startsWith('--')) || 'dist';
 const nestedBaseline = 'cache-baseline/LCA_WEBSITE_v101_1_5I_DEPLOYABLE 2';
 const routes = ['/', '/services', '/e-props-dealer-support', '/rotax-engine-systems-support',
   '/rotax-gearbox-propeller-vibration', '/rotax-installation-review', '/light-sport-prebuy-evaluation',
-  '/support-request', '/our-work'];
+  '/support-request', '/our-work', '/e-props-warranty', '/e-props-engineering',
+  '/e-props-gyroplanes', '/e-props-ultralights'];
 const selected = process.env.LCA_PERF_ROUTES?.split(',') || routes;
 if (selected.some(route => !routes.includes(route)) || new Set(selected).size !== selected.length) {
   throw Error('Unknown or duplicate performance route: ' + selected.join(','));

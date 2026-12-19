@@ -1215,8 +1215,8 @@
   "rotax-gearbox-propeller-vibration": {
     "title": "ROTAX propeller vibration and gearbox concerns",
     "heading": "ROTAX propeller vibration and gearbox concerns",
-    "description": "Describe a new vibration, unusual gearbox behavior or a propeller concern and begin a review of the aircraft and maintenance history.",
-    "intro": "Describe a new vibration, unusual gearbox behavior or a propeller concern and begin a review of the aircraft and maintenance history.",
+    "description": "Documented 912-series geared-engine gearbox pocket chatter wear is shown first. Describe a new vibration, unusual gearbox behavior or a propeller concern and begin a review of the aircraft and maintenance history.",
+    "intro": "Documented gearbox pocket chatter wear from an observed 912-series geared-engine case is shown first as a mechanism of concern where an equivalent dog-gear/ramp configuration is documented. Describe a new vibration, unusual gearbox behavior or a propeller concern and begin a review of the aircraft and maintenance history.",
     "sections": [
       {
         "heading": "Understanding the concern",
@@ -1290,7 +1290,7 @@
       },
       {
         "heading": "Comparable data needs comparable conditions",
-        "text": "Describe whether vibration is felt on the ground, in climb or cruise and identify the RPM range and load. Separate the timing of propeller changes, gearbox work and other maintenance. An instrument reading needs measurement setup and operating context before comparison. The illustrated DynaVibe displays are measurement examples; the supplied evidence does not prove a paired repair result. Gearbox wear photographs similarly require component identity, history and the applicable inspection basis before a conclusion can be drawn.",
+        "text": "Comparable data needs comparable conditions. Describe whether vibration is felt on the ground, in climb or cruise and identify the RPM range and load. Separate the timing of propeller changes, gearbox work and other maintenance. An instrument reading needs measurement setup and operating context before comparison. The DynaVibe example on this site is one owner-attested measurement sequence: 1.27 IPS before the work and 0.04 IPS after the same work, an approximately 97% reduction in the measured IPS reading. The aircraft, measurement conditions and the work between readings are not published here. This is one measured example, not a promised result, a safety approval or proof of a single cause, and it is not attributed to a propeller change. Gearbox wear photographs similarly require component identity, history and the applicable inspection basis before a conclusion can be drawn.",
         "items": [
           "RPM and load",
           "onset and repeatability",
@@ -1303,7 +1303,7 @@
       },
       {
         "heading": "Preserve the conditions attached to the reading",
-        "text": "A measured vibration value needs more than a photograph of the display. The record should connect the aircraft configuration, measurement setup, operating condition and the relevant work history. The two display photographs shown here record separate readings; they are not presented as proof of a particular correction. Without a verified chronology, a smaller number in a second image cannot establish what changed or why. This distinction prevents a useful measurement from becoming an unsupported outcome claim.",
+        "text": "Preserve the conditions attached to the reading. A measured vibration value needs more than a photograph of the display. The record should connect the aircraft configuration, measurement setup, operating condition and the relevant work history. The two display photographs shown here record the same work before and after, according to the owner's attestation; the aircraft, measurement conditions and the work between readings are not published here. The sequence is a single measured example, not a guarantee, a safety or airworthiness approval, or proof of a single cause, and it is not attributed to a propeller change.",
         "theme": "Comparable measurements"
       },
       {
@@ -1340,42 +1340,44 @@
     "proof": [
       {
         "src": "assets/images/proof/dynavibe-bad-1-27-ips-800.webp",
-        "alt": "DynaVibe instrument displaying a vibration reading",
-        "caption": "A DynaVibe reading of 1.27 IPS.",
+        "alt": "DynaVibe instrument showing the before-work reading of 1.27 IPS",
+        "caption": "DynaVibe reading before the work: 1.27 IPS.",
         "proof_id": "dynavibe-bad-1-27-ips-800"
       },
       {
         "src": "assets/images/proof/gearbox-pocket-wear-1-800.webp",
-        "alt": "Gearbox component surface shown for condition review",
-        "caption": "The gearbox pocket shows wear on its inner surface.",
+        "alt": "Raised dog gear on a gearbox component, shown as condition context",
+        "caption": "Condition context: raised dog gear on a gearbox component, shown for condition review. Component identity, history and cause are not established by the photograph alone.",
         "proof_id": "gearbox-pocket-wear-1-800"
       },
       {
         "src": "assets/images/proof/gearbox-pocket-wear-2-800.webp",
-        "alt": "Close view of a gearbox component pocket",
-        "caption": "The close view shows the pocket edge and adjacent surface.",
+        "alt": "Close view of the gearbox pocket edge showing documented chatter wear",
+        "caption": "Documented wear: chatter wear at the gearbox pocket/ramp edge in this observed 912-series geared-engine case. A mechanism of concern where an equivalent dog-gear/ramp configuration is documented; not a blanket 900-series diagnosis, compatibility statement or operating limit.",
         "proof_id": "gearbox-pocket-wear-2-800"
       },
       {
         "src": "assets/images/proof/gearbox-pocket-wear-3-800.webp",
-        "alt": "Additional angle of a gearbox component",
-        "caption": "This additional angle preserves the observed surface for review.",
+        "alt": "Additional angle of the gearbox pocket showing documented chatter wear",
+        "caption": "Documented wear: additional angle of the same observed chatter wear at the gearbox pocket/ramp edge in this observed 912-series geared-engine case. Not a blanket 900-series diagnosis, compatibility statement or operating limit.",
         "proof_id": "gearbox-pocket-wear-3-800"
       },
       {
         "src": "assets/images/proof/dynavibe-good-0-04-ips-800.webp",
-        "alt": "DynaVibe instrument displaying a separate vibration reading",
-        "caption": "A DynaVibe reading of 0.04 IPS.",
+        "alt": "DynaVibe instrument showing the after-work reading of 0.04 IPS",
+        "caption": "After the same work: 0.04 IPS, an approximately 97% reduction in the measured IPS reading. The sequence is owner-attested. The aircraft, measurement conditions and the work between readings are not published here. This is one measured example, not a promised result, a safety approval or proof of a single cause. This example is not attributed to a propeller change and is not presented as the same event as the gearbox wear photographs.",
         "proof_id": "dynavibe-good-0-04-ips-800"
       },
       {
         "src": "assets/images/proof/dynavibe-kit-secured-seat-800.webp",
         "alt": "DynaVibe measurement equipment secured in an aircraft seat",
-        "caption": "The equipment is secured in the aircraft for measurement work.",
+        "caption": "Equipment context: DynaVibe measurement equipment secured in an aircraft seat for measurement work; it is not damage itself and is separate from the observed gearbox wear photographs.",
         "proof_id": "dynavibe-kit-secured-seat-800"
       }
     ],
-    "hero_id": "eprops-aircraft-closeup-sky-ranger-1200",
+    "hero_id": "gearbox-pocket-wear-3-800",
+    "hero_alt": "Documented chatter wear at the gearbox pocket/ramp edge in an observed 912-series geared-engine case",
+    "hero_caption": "FIG. 05 — Documented wear: additional angle of the same observed gearbox pocket chatter wear shown in FIG. 04, this observed 912-series geared-engine case. Mechanism of concern where an equivalent dog-gear/ramp configuration is documented; not a blanket 900-series diagnosis, compatibility statement or operating limit.",
     "service": {
       "systems": [
         "Engine",
@@ -2660,7 +2662,7 @@
       },
       {
         "heading": "Sales, setup, warranty and repair support",
-        "text": "Lima Charlie Aero keeps selection, configuration, order coordination, setup, inspection, warranty, repair, records, manufacturer coordination, and follow-up on one owner path. E-PROPS currently organizes its product line around Durandal / Excalibur for ground-adjustable ROTAX gear-drive applications, Glorieuse for applicable in-flight variable-pitch ROTAX 9xx applications, Ascalon for supported Lycoming and Continental direct-drive applications, and PLUG'n'FLY for paramotor applications. A Jabiru-specific line is expected separately.",
+        "text": "Lima Charlie Aero keeps selection, configuration, order coordination, setup, inspection, warranty, repair, records, manufacturer coordination, and follow-up on one owner path. E-PROPS currently organizes its product line around Durandal / Excalibur for ground-adjustable ROTAX gear-drive applications, Glorieuse for applicable in-flight variable-pitch ROTAX 9xx applications, Ascalon for supported Lycoming and Continental direct-drive applications, and PLUG'n'FLY for paramotor applications. VORPALINE and BELISANDRE (Jabiru/VW direct-drive) are listed by E-PROPS as under development; availability is not confirmed.",
         "items": [],
         "theme": "Warranty, damage & returns"
       },
@@ -2766,44 +2768,50 @@
       {
         "src": "assets/images/proof/eprops-engineering-packet-fanout-1200-clean.webp",
         "alt": "E-PROPS Sting Sport engineering packet and compatibility statement",
-        "caption": "The packet identifies the DUR-3-175-C4-T configuration, tightening torques and engineering compatibility reference EP-2026-398.",
+        "caption": "LCA job-file record (manufacturer document, redacted) · The packet identifies the DUR-3-175-C4-T configuration, tightening torques and engineering compatibility reference EP-2026-398.",
         "proof_id": "eprops-engineering-packet-fanout-1200-clean"
       },
       {
         "src": "assets/images/proof/eprops-install-checklist-preview-1200.webp",
         "alt": "Sting Sport installation and verification checklist",
-        "caption": "The checklist records torque, pitch, ground-run, flight RPM and vibration acceptance criteria.",
+        "caption": "LCA job-file record (manufacturer document, redacted) · The checklist records torque, pitch, ground-run, flight RPM and vibration acceptance criteria.",
         "proof_id": "eprops-install-checklist-preview-1200"
       },
       {
         "src": "assets/images/proof/eprops-blades-box-documents.webp",
         "alt": "Three sleeved E-PROPS blades beside a shipping carton and customs pouch",
-        "caption": "Blade sleeves, shipping documents and the carton are kept together for the return.",
+        "caption": "LCA work record · Blade sleeves, shipping documents and the carton are kept together for the return.",
         "proof_id": "eprops-blades-box-documents"
       },
       {
         "src": "assets/images/proof/eprops-blade-damage-closeup-800.webp",
         "alt": "Close view of visible propeller blade surface damage",
-        "caption": "The close view shows the damaged surface at the blade edge.",
+        "caption": "LCA work record · The close view shows the damaged surface at the blade edge.",
         "proof_id": "eprops-blade-damage-closeup-800"
       },
       {
         "proof_id": "eprops-durandal",
         "src": "assets/images/proof/eprops-durandal.webp",
         "alt": "Three-blade DURANDAL propeller product view",
-        "caption": "The DURANDAL reference shows its three-blade configuration."
+        "caption": "E-PROPS product image · The DURANDAL reference shows its three-blade configuration."
       },
       {
         "proof_id": "eprops-glorieuse-912",
         "src": "assets/images/proof/eprops-glorieuse-912.webp",
         "alt": "GLORIEUSE 912 propeller product view",
-        "caption": "The product view identifies the GLORIEUSE 912 family."
+        "caption": "E-PROPS product image · The product view identifies the GLORIEUSE 912 family."
       },
       {
-        "proof_id": "eprops-glorieuse-916",
-        "src": "assets/images/proof/eprops-glorieuse-916.webp",
-        "alt": "GLORIEUSE 916 propeller product view",
-        "caption": "The product view identifies the GLORIEUSE 916 family."
+        "proof_id": "dynavibe-bad-1-27-ips-800",
+        "src": "assets/images/proof/dynavibe-bad-1-27-ips-800.webp",
+        "alt": "DynaVibe instrument showing the before-work reading of 1.27 IPS",
+        "caption": "DynaVibe reading before the work: 1.27 IPS."
+      },
+      {
+        "proof_id": "dynavibe-good-0-04-ips-800",
+        "src": "assets/images/proof/dynavibe-good-0-04-ips-800.webp",
+        "alt": "DynaVibe instrument showing the after-work reading of 0.04 IPS",
+        "caption": "After the same work: 0.04 IPS, an approximately 97% reduction in the measured IPS reading. The sequence is owner-attested. The aircraft, measurement conditions and the work between readings are not published here. This is one measured example, not a promised result, a safety approval or proof of a single cause. This example is not attributed to a propeller change."
       }
     ],
     "hero_id": "eprops-aircraft-closeup-sky-ranger-1200",
@@ -4168,11 +4176,26 @@
     "last_modified": "2026-11-21",
     "intro": "Six aircraft cases follow the evidence from the first question through the work, checks and records. Each identifies the decisions and tests still pending.",
     "limits": "Each case follows one aircraft configuration. The records show which checks were completed and which decisions still belong to the owner or manufacturer.",
-    "hero_id": "gearbox-pocket-wear-1-800",
+    "hero_id": "gearbox-pocket-wear-2-800",
     "empty": {
       "title": "Our Work: Evidence from Light-Sport & Experimental Aircraft",
       "description": "Photographs and measurements from aircraft we have worked on: what was found and how it was documented. Detailed case records are published after the aircraft owner has reviewed them.",
       "intro": "Photographs and measurements from aircraft we have worked on: what was found and how it was documented. Detailed case records are published after the aircraft owner has reviewed them."
+    }
+  },
+  "e-props-engineering": {
+    "title": "E-PROPS Engineering & Technology: LUKY, Testing, Comparison, Inertia",
+    "heading": "E-PROPS Engineering & Technology",
+    "description": "How E-PROPS designs propellers with LUKY, tests them on ground benches and flight-test aircraft, compares installations and evaluates weight, inertia, materials and noise.",
+    "intro": "An original Lima Charlie Aero guide to the engineering methods E-PROPS publishes: from multiobjective design and factory testing to flight comparison, moment of inertia, materials and the limits of manufacturer claims.",
+    "topic": "eprops",
+    "last_modified": "2026-12-18",
+    "hero_id": null,
+    "proof": [],
+    "eprops": {
+      "market": "engineering",
+      "nav_label": "Engineering & Technology",
+      "eyebrow": "E-PROPS engineering · Lima Charlie Aero"
     }
   }
 }

@@ -41,7 +41,8 @@ def check_notices(root):
     if not doc.xpath('//li[a[contains(@href,"2026-22307.pdf")]]/following-sibling::li[1]/a[@href=$url]', url=CORRECTION):
         raise ValueError('Missing adjacent A1-02 correction link')
     metadata = doc.xpath('string(//main//p[@class="meta"][1])')
-    checked = date.fromisoformat(metadata.split('Source checked ')[-1])
+    match = re.search(r'Source checked (\d{4}-\d{2}-\d{2})', metadata)
+    checked = date.fromisoformat(match.group(1))
     source = SOURCE.replace('November 21, 2026', f'{checked:%B} {checked.day}, {checked.year}')
     if not doc.xpath('//p[@class="source-note" and text()=$source]', source=source):
         raise ValueError('Missing A1-02 source line')

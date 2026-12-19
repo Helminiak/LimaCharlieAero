@@ -1,0 +1,588 @@
+{
+  "purpose": "E-PROPS national-market review capture (DRAFT ONLY — not deployed)",
+  "git_head": "5812eac568e96fe11359d8b3a78f18bfda2592b5",
+  "timestamp": "2026-12-18T06:24:25.666Z",
+  "server": "http://127.0.0.1:8796",
+  "source_root": "dist",
+  "capture_provenance": "git_head is the committed HEAD observed when capture ran; build dist from that same clean commit; screenshots and manifest are committed as review artifacts in a later metadata-only commit",
+  "routes": [
+    {
+      "slug": "e-props-dealer-support",
+      "market": "overview",
+      "path": "/e-props-dealer-support"
+    },
+    {
+      "slug": "e-props-light-sport",
+      "market": "light-sport",
+      "path": "/e-props-light-sport"
+    },
+    {
+      "slug": "e-props-gyroplanes",
+      "market": "gyroplanes",
+      "path": "/e-props-gyroplanes"
+    },
+    {
+      "slug": "e-props-ultralights",
+      "market": "ultralights",
+      "path": "/e-props-ultralights"
+    },
+    {
+      "slug": "e-props-experimental",
+      "market": "experimental",
+      "path": "/e-props-experimental"
+    },
+    {
+      "slug": "e-props-specialized",
+      "market": "specialized",
+      "path": "/e-props-specialized"
+    }
+  ],
+  "captures": [
+    {
+      "route": "/e-props-dealer-support",
+      "market": "overview",
+      "width": 320,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-320.jpg",
+      "width_px": 320,
+      "height_px": 12577,
+      "bytes": 683704,
+      "sha256": "5b4d8f56d77620875f4f1452dc7ad62ac0e062cc0022415480a98b03ba86a19a",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "hub_has_P00126IB": true,
+        "hub_has_1_27_IPS": true,
+        "hub_has_0_04_IPS": true
+      }
+    },
+    {
+      "route": "/e-props-light-sport",
+      "market": "light-sport",
+      "width": 320,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-light-sport-320.jpg",
+      "width_px": 320,
+      "height_px": 10243,
+      "bytes": 562202,
+      "sha256": "4d6650166586ad8c7909457c1f957a53c804f210843d932699f5722279b3ee98",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-specialized",
+      "market": "specialized",
+      "width": 320,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-specialized-320.jpg",
+      "width_px": 320,
+      "height_px": 9485,
+      "bytes": 514515,
+      "sha256": "eae21dd5794870d0dccdabd7ca352541fca17ce90be59526e407c36587bc777f",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-dealer-support",
+      "market": "overview",
+      "width": 375,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-375.jpg",
+      "width_px": 375,
+      "height_px": 11861,
+      "bytes": 722564,
+      "sha256": "0e4207ce0519fa828dd85e1c2d9990c69b35a7a129d82b3d5558987731b7d55c",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "hub_has_P00126IB": true,
+        "hub_has_1_27_IPS": true,
+        "hub_has_0_04_IPS": true
+      }
+    },
+    {
+      "route": "/e-props-light-sport",
+      "market": "light-sport",
+      "width": 375,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-light-sport-375.jpg",
+      "width_px": 375,
+      "height_px": 9370,
+      "bytes": 578073,
+      "sha256": "70685482f1a0e242626d4c8a1864c439817d8d8152ed79bfdab8a0fd90a16c3a",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-specialized",
+      "market": "specialized",
+      "width": 375,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-specialized-375.jpg",
+      "width_px": 375,
+      "height_px": 8586,
+      "bytes": 531457,
+      "sha256": "678dc190b3d17e01c512978c55b3f4b4332a6ef28c0279ee4bee1121e193ba6c",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-dealer-support",
+      "market": "overview",
+      "width": 390,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-390.jpg",
+      "width_px": 390,
+      "height_px": 11772,
+      "bytes": 743004,
+      "sha256": "b6b6d2da8ca3c503e7507c3bf2f0411c1f99a2c229d5100886290a47c671679a",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "hub_has_P00126IB": true,
+        "hub_has_1_27_IPS": true,
+        "hub_has_0_04_IPS": true
+      }
+    },
+    {
+      "route": "/e-props-light-sport",
+      "market": "light-sport",
+      "width": 390,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-light-sport-390.jpg",
+      "width_px": 390,
+      "height_px": 9357,
+      "bytes": 588806,
+      "sha256": "7345886ab1153f151f99285d6d1f693e62be683a0adfd542cd02baa29985f9c1",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-gyroplanes",
+      "market": "gyroplanes",
+      "width": 390,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-gyroplanes-390.jpg",
+      "width_px": 390,
+      "height_px": 8517,
+      "bytes": 537976,
+      "sha256": "08195f2a6c352c780bf25e41ef82e3e35c64a81c18ab26126128efb12e6c40d1",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-ultralights",
+      "market": "ultralights",
+      "width": 390,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-ultralights-390.jpg",
+      "width_px": 390,
+      "height_px": 8439,
+      "bytes": 536754,
+      "sha256": "02bebcd8dd34600581a406a10be79c85ff5de0b3d02f248c677ef89741203b2c",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-experimental",
+      "market": "experimental",
+      "width": 390,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-experimental-390.jpg",
+      "width_px": 390,
+      "height_px": 9547,
+      "bytes": 573814,
+      "sha256": "e7998d29d149ce5377545f1879d5d7eac82d0d538debe3b3de8bd271139e43f1",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-specialized",
+      "market": "specialized",
+      "width": 390,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-specialized-390.jpg",
+      "width_px": 390,
+      "height_px": 8459,
+      "bytes": 538855,
+      "sha256": "f11ea78cc4b0e168a5a7e2385eab237c7fd255719f9eed2838a268f3c0639fd6",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-dealer-support",
+      "market": "overview",
+      "width": 768,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-768.jpg",
+      "width_px": 768,
+      "height_px": 9403,
+      "bytes": 881262,
+      "sha256": "a80738bf7435d1375485bf69f8610e12c55061d89671b529d5c07e9a48403ad1",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "hub_has_P00126IB": true,
+        "hub_has_1_27_IPS": true,
+        "hub_has_0_04_IPS": true
+      }
+    },
+    {
+      "route": "/e-props-light-sport",
+      "market": "light-sport",
+      "width": 768,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-light-sport-768.jpg",
+      "width_px": 768,
+      "height_px": 7520,
+      "bytes": 719274,
+      "sha256": "13120a4fc36ce530e99623ba838ec2ec0749fc797f1674890f2d93fa1c01af69",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-gyroplanes",
+      "market": "gyroplanes",
+      "width": 768,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-gyroplanes-768.jpg",
+      "width_px": 768,
+      "height_px": 7028,
+      "bytes": 648147,
+      "sha256": "fb13007fb900b6a6417482b4f18480d8d9846c3a9d1f9187b00373d35626f802",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-ultralights",
+      "market": "ultralights",
+      "width": 768,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-ultralights-768.jpg",
+      "width_px": 768,
+      "height_px": 6993,
+      "bytes": 642611,
+      "sha256": "2d30e4fa5dd961765f19924f18fb0a5b466cb388dfa7f8f58cd9c80e758393d5",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-experimental",
+      "market": "experimental",
+      "width": 768,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-experimental-768.jpg",
+      "width_px": 768,
+      "height_px": 8137,
+      "bytes": 701093,
+      "sha256": "c5414e2bd668b79248b16fc3359fde8cd7625187803d3d42c95c2735b5adf4d2",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-specialized",
+      "market": "specialized",
+      "width": 768,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-specialized-768.jpg",
+      "width_px": 768,
+      "height_px": 7083,
+      "bytes": 661538,
+      "sha256": "d3c823ba2bf78943b407de108dae38b3d684e7b580fbaacbdb3c0d1e527505db",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-dealer-support",
+      "market": "overview",
+      "width": 1024,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-1024.jpg",
+      "width_px": 1024,
+      "height_px": 9623,
+      "bytes": 1119943,
+      "sha256": "f9e3e0575182880a7aba11b578de29a8c3d049b7ef266ea290f6907a5866fc17",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "hub_has_P00126IB": true,
+        "hub_has_1_27_IPS": true,
+        "hub_has_0_04_IPS": true
+      }
+    },
+    {
+      "route": "/e-props-light-sport",
+      "market": "light-sport",
+      "width": 1024,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-light-sport-1024.jpg",
+      "width_px": 1024,
+      "height_px": 7366,
+      "bytes": 793935,
+      "sha256": "ec539be27d4528f3ea8d030687d3541fba499d029ec1ded03427b0c69b2bb418",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-specialized",
+      "market": "specialized",
+      "width": 1024,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-specialized-1024.jpg",
+      "width_px": 1024,
+      "height_px": 7197,
+      "bytes": 723594,
+      "sha256": "b1c9ecd28843e9461713c97ea0ff72eabd7bb2e0b1c936daa3d293ba39d1f7b6",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-dealer-support",
+      "market": "overview",
+      "width": 1440,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-dealer-support-1440.jpg",
+      "width_px": 1440,
+      "height_px": 10026,
+      "bytes": 1331669,
+      "sha256": "5fa60400fa5d8ea2b9feb0d4749d397080236d379c5b3e96f170e648c132c9ad",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "hub_has_P00126IB": true,
+        "hub_has_1_27_IPS": true,
+        "hub_has_0_04_IPS": true
+      }
+    },
+    {
+      "route": "/e-props-light-sport",
+      "market": "light-sport",
+      "width": 1440,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-light-sport-1440.jpg",
+      "width_px": 1440,
+      "height_px": 7885,
+      "bytes": 895544,
+      "sha256": "c78bdfc09792c8420197f3e9395408c70e2a6131c43a28d9209d326d262d612e",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-gyroplanes",
+      "market": "gyroplanes",
+      "width": 1440,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-gyroplanes-1440.jpg",
+      "width_px": 1440,
+      "height_px": 7579,
+      "bytes": 803872,
+      "sha256": "80b962a99cdd944efc1c2b3259ed5ac10b9c0c0482b4d474f445490f5351fcc8",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-ultralights",
+      "market": "ultralights",
+      "width": 1440,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-ultralights-1440.jpg",
+      "width_px": 1440,
+      "height_px": 7653,
+      "bytes": 837012,
+      "sha256": "7b58cf857f54ed0c6a6ab632fb81f123514135442d1e19eb51f75980e7d96d86",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-experimental",
+      "market": "experimental",
+      "width": 1440,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-experimental-1440.jpg",
+      "width_px": 1440,
+      "height_px": 8588,
+      "bytes": 953420,
+      "sha256": "0346d1ad803adbcb843e183315b61d81eda655b62383a2752427e2f05e58f3c7",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    },
+    {
+      "route": "/e-props-specialized",
+      "market": "specialized",
+      "width": 1440,
+      "file": "docs/eprops-national-market/review/screenshots/e-props-specialized-1440.jpg",
+      "width_px": 1440,
+      "height_px": 7686,
+      "bytes": 833674,
+      "sha256": "57095727512e42f3081947597c0e5fb5e9a4ad3dc4336932ffa79cb23713fe4a",
+      "assertions": {
+        "no_console_errors": true,
+        "all_images_loaded": true,
+        "no_horizontal_overflow": true,
+        "exactly_one_h1": true,
+        "six_market_nav_links": true,
+        "cta_market_link": true
+      }
+    }
+  ],
+  "hub_fold_390": {
+    "viewport": 844,
+    "h1_top": 220,
+    "cta_top": 914,
+    "first_market_link_top": 1711,
+    "first_market_link_href": "/e-props-light-sport",
+    "limit": 1266,
+    "within_1_5_viewport_heights": false,
+    "ratio_of_limit": {
+      "h1": 0.17377567140600317,
+      "cta": 0.721958925750395,
+      "first_market_link": 1.3515007898894156
+    },
+    "status": "OBSERVATION — first market link exceeds 1.5-viewport target; open item, see REVIEW-PACKET.md"
+  },
+  "form_test": {
+    "path": "/support-request?topic=eprops&market=light-sport",
+    "prefill": true,
+    "edit_controls": {
+      "changed": {
+        "market": "gyroplanes",
+        "text": "Selected topic: Propeller / E-PROPS. You can change it below. Market context: Gyroplanes. You can change it below."
+      },
+      "cleared": {
+        "market": "",
+        "text": "Selected topic: Propeller / E-PROPS. You can change it below."
+      },
+      "topicChanged": {
+        "topic": "service",
+        "market": "",
+        "text": "Selected topic: Service or inspection planning. You can change it below."
+      },
+      "restored": {
+        "topic": "eprops",
+        "market": "light-sport",
+        "text": "Selected topic: Propeller / E-PROPS. You can change it below. Market context: Light Sport. You can change it below."
+      }
+    },
+    "status_text": "Request submitted. Lima Charlie Aero will review your inquiry and contact you to discuss the next step. This does not co",
+    "request_count": 1,
+    "status_success": true,
+    "market_in_payload": true,
+    "editable_and_clearable": true,
+    "no_live_network": true,
+    "kind": "LOCAL MOCK"
+  },
+  "failures": [],
+  "status": "PASS"
+}

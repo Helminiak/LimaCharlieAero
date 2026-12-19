@@ -62,6 +62,19 @@
       "applicability_note": "Listed certified engines with qualifying installed gearboxes",
       "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-13/pdf/2026-16512.pdf",
       "corrections": []
+    },
+    "source_check": {
+      "checked_on": "2026-12-18",
+      "status": "partial — linked official documents verified; restricted and authority sources not checked",
+      "verified": [
+        "ROTAX ASB-2026-001R00 and ASB_A-2026-001R01 direct document URLs retrieved; headers match recorded revision and issue dates (22 Jun 2026 and 2 Jul 2026).",
+        "FAA AD 2026-16-11 Federal Register document 2026-16512 checked via official Federal Register API: published 13 Aug 2026, effective 28 Aug 2026.",
+        "EASA AD 2026-0170 page checked: issue 1 Sep 2026, effective 8 Sep 2026, revision/correction not applicable, supersedure none.",
+        "Complete public all-document English ROTAX result index enumerated 18 Dec 2026 (see owner-notices manual reference); restricted/subscription documents and separate FAA/EASA authority indexes not queried. Original review/history dates retained."
+      ],
+      "not_verified": [
+        "Restricted/subscription ROTAX documents and separate FAA/EASA authority indexes; check official sources before relying on this summary."
+      ]
     }
   },
   {
@@ -136,7 +149,20 @@
     "scope": "Criterion A uses the §4.1 engine serial lists: 916 iSc A/B in the certified bulletin and 915 iS A, 916 iS A and 916 iS B in the ASTM bulletin. Criterion B uses the §4.2 spare-part serial list for turbocharger assembly part 893102.",
     "records_needed": "Gather engine model and serial, installed turbocharger part and serial, valve-housing identification, replacement history and any Initial Issue modification or marking record.",
     "next_step": "ROTAX §1.5 calls for action on affected installed engines before next flight and at the latest one year from the Initial Issue. Use the applicable bulletin and directive to establish the action for the installed equipment.",
-    "approval": "DOA EASA.21J.048 (certified bulletin)"
+    "approval": "DOA EASA.21J.048 (certified bulletin)",
+    "source_check": {
+      "checked_on": "2026-12-18",
+      "status": "partial — linked official documents verified; restricted and authority sources not checked",
+      "verified": [
+        "ROTAX ASB-2026-002R01 and ASB_A-2026-002R01 direct document URLs retrieved; headers state they supersede the 3 Sep 2026 initial issue and match Revision 01 dated 11 Sep 2026.",
+        "FAA AD 2026-22-03 official Federal Register document 2026-22307 checked via API: published 2 Nov 2026, effective 4 Nov 2026; correction C1-2026-22307 published 18 Nov 2026.",
+        "EASA AD 2026-0178-E page checked: issue 14 Sep 2026, effective 16 Sep 2026, revision/correction not applicable, supersedure none; later approved revision of ASB-2026-002 permitted for compliance.",
+        "Complete public all-document English ROTAX result index enumerated 18 Dec 2026 (see owner-notices manual reference); restricted/subscription documents and separate FAA/EASA authority indexes not queried. Original review/history dates retained."
+      ],
+      "not_verified": [
+        "Restricted/subscription ROTAX documents and separate FAA/EASA authority indexes; check official sources before relying on this summary."
+      ]
+    }
   },
   {
     "slug": "rotax-915-tbo-extension",
@@ -217,7 +243,18 @@
     "scope": "Since hour zero the engine must have used XPS AIRCRAFT 5W50 exclusively, stayed at or below 120 °C oil temperature, and received maintenance per approved instructions. Under §3.2 the aircraft OEM must establish the temperature limit and exclusive oil rule for the aircraft type. Section 1.7 notes that the measures may affect aircraft certification.",
     "records_needed": "Gather the engine identity, logbooks, oil purchase and service records, temperature history and aircraft-manufacturer instructions covering the installation from initial entry into service.",
     "next_step": "Check the serial range and the complete operating history with the applicable instructions. Section 3.3 adds gearbox and rocker-arm-bushing items for 2,000-hour engines. Section 3.4 requires confirmation in the logbook. Section 3 restricts execution to authorized persons, including appropriately rated iRMT Line/Heavy personnel, distributors and service centres, or authority-approved persons.",
-    "approval": "DOA EASA.21J.048 (certified); BRP-Rotax QMS (ASTM)"
+    "approval": "DOA EASA.21J.048 (certified); BRP-Rotax QMS (ASTM)",
+    "source_check": {
+      "checked_on": "2026-12-18",
+      "status": "partial — linked ROTAX PDFs verified; restricted and authority sources not checked",
+      "verified": [
+        "ROTAX SB-2026-003 and SB_A-2026-003 direct document URLs retrieved; headers match Initial Issue and describe optional extension from 1,200 h to 2,000 h for 915 iSc / 915 iS series.",
+        "Complete public all-document English ROTAX result index enumerated 18 Dec 2026 (see owner-notices manual reference); restricted/subscription documents and separate FAA/EASA authority indexes not queried. Original review/history dates retained."
+      ],
+      "not_verified": [
+        "Restricted/subscription ROTAX documents and separate FAA/EASA authority indexes; check official sources before relying on this summary."
+      ]
+    }
   },
   {
     "slug": "start-with-the-symptom",
@@ -281,5 +318,56 @@
     "next_review": "2027-01-04",
     "reviewer": "Codex: source document/content review; not an aircraft compliance or human maintenance signoff",
     "owner_question": "What affects the estimate and time the aircraft is unavailable?"
+  },
+  {
+    "slug": "foca-rotax-carburetor-power-loss-advisory",
+    "type": "advisory",
+    "title": "Swiss FOCA advisory: carbureted ROTAX 912 S/ULS and 914 power-loss investigation",
+    "card_title": "FOCA advisory: carbureted ROTAX 912 S/ULS and 914 power losses",
+    "owner_question": "What does the Swiss FOCA update say about carbureted ROTAX 912 S/ULS and 914 power losses?",
+    "summary": "Swiss FOCA published an update on 9 December 2026 about reported power losses, particularly during take-off, in carbureted ROTAX 912 S/ULS and 914 engines. The investigation is ongoing; no root cause or new FAA airworthiness directive is established by this update.",
+    "body": [
+      "The Swiss Federal Office of Civil Aviation (FOCA) published “Update on engine faults with ROTAX carburetor engines” on 9 December 2026. It describes reported mysterious power losses, particularly during the take-off phase, in powered aircraft and ultralights with carbureted engines from the ROTAX 912 S/ULS and 914 series. FOCA states that it has collected hundreds of data points with EASA and the manufacturer, that possible causes and solutions have been discussed in aviation media, and that further data collection, measurements and tests are required for a deeper analysis.",
+      "This is an external authority advisory from Switzerland, not an FAA airworthiness directive, not a ROTAX service bulletin and not a finding of a proven root cause. It does not replace the active FAA ADs or ROTAX alert service bulletins shown on this site, which remain separately listed and in effect where applicable. FOCA’s English page points readers to its current SAND safety notification; the accessible Swiss/German SAND 2024-003 page is linked below for reference.",
+      "Applicability is jurisdiction- and engine-specific: the FOCA notice concerns Swiss aviation and carbureted 912 S/ULS and 914 engines. Owners outside Switzerland should check their own authority and the manufacturer’s current instructions. The advisory does not tell an owner to change operation, maintenance or components beyond official guidance, and this page is not an airworthiness determination. Preserve engine/aircraft records and consult official guidance and a qualified maintenance provider about specific concerns."
+    ],
+    "document": "FOCA update on engine faults with ROTAX carburetor engines (9 Dec 2026); companion Swiss SAND 2024-003",
+    "advising_authority": "Swiss Federal Office of Civil Aviation (FOCA)",
+    "jurisdiction": "Switzerland",
+    "issue_date": "2026-12-09",
+    "sources": [
+      "https://www.bazl.admin.ch/en/update-zu-stoerungen-mit-rotax-vergasermotoren-en",
+      "https://www.bazl.admin.ch/de/foca-sand-2024-003-de"
+    ],
+    "topic": "notice",
+    "state": "published",
+    "published": "2026-12-18",
+    "last_modified": "2026-12-18",
+    "last_review": "2026-12-18",
+    "next_review": "2026-12-25",
+    "source_verified": "2026-12-18",
+    "reviewer": "LCA source check; not an FAA AD, ROTAX bulletin, airworthiness finding or operational sign-off",
+    "source_note": "Fetched and read the FOCA English page on 18 December 2026; companion German SAND 2024-003 page retrieved. No English SAND page was available at the attempted URL (404); no root-cause conclusion is asserted.",
+    "archive_check": {
+      "checked_on": "2026-12-18",
+      "status": "verified for linked pages — FOCA English update and German SAND 2024-003 page retrieved; attempted English SAND URL returned 404 (inaccessible, disclosed)",
+      "verified": [
+        "FOCA English update on engine faults with ROTAX carburetor engines, published 9 December 2026; page fetched and read 18 December 2026.",
+        "Companion German SAND 2024-003 page retrieved from bazl.admin.ch on 18 December 2026."
+      ],
+      "not_verified": [
+        "English-language SAND page: the attempted URL returned 404; only the accessible German SAND page is linked and labelled."
+      ]
+    },
+    "severity": "advisory",
+    "status": "advisory",
+    "rotax_category": "recommended",
+    "prominence": "advisory",
+    "faa_ad": null,
+    "engine_families": [
+      "912 S/ULS",
+      "914"
+    ],
+    "subject": "carbureted ROTAX 912 S/ULS and 914 power-loss advisory"
   }
 ]
