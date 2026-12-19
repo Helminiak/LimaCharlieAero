@@ -414,3 +414,6 @@
 /* P11 release qualification: 8 markets fit from 320px through tablet widths. */
 .ep3-nav li { min-width:0; flex:1 1 0; }
 .ep3-nav a { white-space:normal; text-align:center; line-height:1.15; padding-inline:clamp(2px,.8vw,18px); }
+
+/* P11 accessibility: amber labels belong on dark panels; use a darker brand accent on white cards. */
+.ep3-sand .ep3-range-card .ep3-kind { color:#8b4308; }
