@@ -1,6 +1,7 @@
 e-props-light-sport
 e-props-gyroplanes
 e-props-ultralights
+e-props-paramotors
 e-props-experimental
 e-props-specialized
 e-props-warranty

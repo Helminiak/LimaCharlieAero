@@ -366,6 +366,93 @@
    ]
   }
  },
+ "e-props-paramotors": {
+  "title": "E-PROPS Paramotor & Powered Paragliding Propellers | U.S. Fitment",
+  "heading": "E-PROPS for paramotors and powered paragliding",
+  "description": "Explore E-PROPS PLUG’n’FLY lightweight carbon fixed-pitch propellers for powered paragliding. Engine-specific fitment inquiries through Lima Charlie Aero.",
+  "intro": "Every gram is carried by the pilot. Find the factory-listed propeller for your engine and reduction drive.",
+  "topic": "eprops",
+  "last_modified": "2026-12-18",
+  "hero_id": "eprops-ppg-beach",
+  "hero_caption": "E-PROPS paramotor factory photograph — beach, foot-launch equipment.",
+  "hero_alt": "Orange-caged backpack paramotor with carbon propeller on a beach",
+  "proof": [],
+  "eprops": {
+   "market": "paramotors",
+   "nav_label": "Paramotors",
+   "eyebrow": "E-PROPS · Powered paragliding",
+   "hero_points": [
+    "Lightweight carbon",
+    "Engine-specific fixed pitch",
+    "Foot-launch and wheeled-launch"
+   ],
+   "hero_mode": "photo",
+   "diagram": "weight",
+   "angle": "Start with your exact engine, reduction drive and propeller clearance.",
+   "index_line": "Powered paragliding (PPG), paramotors and wheeled paratrikes.",
+   "audience": {
+    "heading": "Is this your setup?",
+    "includes": [
+     "Foot-launched paramotors and wheeled-launch PPG equipment",
+     "Engine-specific replacement propeller and spare-blade inquiries",
+     "Instructors and schools looking for a reliable parts source"
+    ],
+    "excludes": [
+     "Unpowered paragliders do not use a propeller",
+     "Larger fixed-wing and weight-shift ultralights: see Ultralights"
+    ]
+   },
+   "why": [
+    {
+     "heading": "Carry less",
+     "text": "Lightweight carbon construction is a practical benefit when the motor is on your back."
+    },
+    {
+     "heading": "Thrust, not guesswork",
+     "text": "Match the factory model to the exact reduction ratio, diameter, rotation and engine configuration."
+    },
+    {
+     "heading": "Replace only what is authorized",
+     "text": "Factory listings identify individually serialized blades on applicable models. Ask about the exact serial number and replacement path."
+    }
+   ],
+   "families": [],
+   "authorization_heading": "Fitment first. Then a quote.",
+   "authorization": "Qualifying U.S. powered ultralights may operate under Part 103; the aircraft configuration determines eligibility. Always follow the applicable equipment and manufacturer requirements.",
+   "evidence_heading": "Carbon construction, up close",
+   "evidence_none": "",
+   "questions": [
+    "Which engine model and reduction ratio?",
+    "What are the present propeller model, diameter and rotation?",
+    "Foot-launch frame or wheeled trike, and what clearance is available?"
+   ],
+   "send": [
+    "Manufacturer and model of motor and frame",
+    "Propeller markings, serial number and photos",
+    "Current diameter, reduction ratio and delivery ZIP",
+    "Replacement blade, spare propeller or a complete new propeller"
+   ],
+   "limits": "Factory product examples do not establish compatibility, certification of your installation, U.S. dealer availability or delivered price. We will confirm the exact application and supply terms before quoting.",
+   "links": [
+    [
+     "https://ppg.e-props.fr/plug.php",
+     "Manufacturer PLUG’n’FLY design and technical data"
+    ],
+    [
+     "https://ppg.e-props.fr/index.php?cPath=1&language=en",
+     "Manufacturer paramotor catalog"
+    ],
+    [
+     "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103/subpart-A/section-103.1",
+     "FAA Part 103 requirements"
+    ],
+    [
+     "/e-props-ultralights",
+     "Fixed-wing ultralights and weight-shift aircraft"
+    ]
+   ]
+  }
+ },
  "e-props-experimental": {
   "title": "E-PROPS Propellers for Experimental Aircraft and Direct-Drive Engines",
   "heading": "E-PROPS for experimental aircraft",

@@ -19,7 +19,7 @@ except ValueError as error:
 expected.update({'our-work.html','rotax-915-tbo-extension.html','foca-rotax-carburetor-power-loss-advisory.html'})
 eprops_routes=[k.strip() for k in (R/'docs/eprops-national-market/ROUTES.txt').read_text().splitlines() if k.strip()]
 expected.update(k+'.html' for k in eprops_routes)
-ck({r['file'] for r in routes}==expected,'49 expected routes');ck(len(routes)==49,'route count');ck(files==json.loads((E/'deployment-manifest.json').read_text()),'frozen output manifest')
+ck({r['file'] for r in routes}==expected,'50 expected routes');ck(len(routes)==50,'route count');ck(files==json.loads((E/'deployment-manifest.json').read_text()),'frozen output manifest')
 ck(not any(p.split('/')[0] in ['docs','baselines','tools','content','evidence','templates','assets-src'] for p in files),'source excluded from public output')
 redirects={l.split()[0]:l.split()[1] for l in (root/'_redirects').read_text().splitlines() if l.strip() and not l.startswith('#')}
 xml=(root/'sitemap.xml').read_text();repetition={x:[] for x in ['Owner information','Unsure where to start?','What happens next','Inspection context','diagnosis and serviceability require aircraft-specific evidence and applicable instructions']};voices={x:0 for x in ['Joe','Joseph','we','our','us','team','technician','shop','Lima Charlie Aero']}
@@ -133,7 +133,7 @@ for phrase,limit in zip(repetition,[3,10,12,5,2]):ck(len(repetition[phrase])<=li
 for path in root.glob('assets/*.css'):
  for target in re.findall(r'url\([\"\']?([^\)\"\']+)',path.read_text()):
   if not urlsplit(target).scheme:ck((path.parent/target).exists(),'CSS reference '+target)
-proof=json.loads((R/'content/proof-assets.json').read_text());pages=json.loads((R/'content/pages.json').read_text());ck(len(actual_subjects)==80,'proof subject count');ck(all(x['permission']=='CLEARED' for x in proof),'permission statuses explicit')
+proof=json.loads((R/'content/proof-assets.json').read_text());pages=json.loads((R/'content/pages.json').read_text());ck(len(actual_subjects)==83,'proof subject count');ck(all(x['permission']=='CLEARED' for x in proof),'permission statuses explicit')
 proof_by_id={x['id']:x for x in proof}
 for key,p in pages.items():
  for image in p.get('proof',[]):

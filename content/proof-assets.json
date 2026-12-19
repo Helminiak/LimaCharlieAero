@@ -1081,5 +1081,41 @@
   "provenance": "E-PROPS gallery https://aircraft.e-props.fr/pictures.php?page=4, original https://aircraft.e-props.fr/images/aeronefs/a/BADLAND-01.jpg; verified 2026-12-19 UTC, SHA256 be3248c2185564dbad7302f1126b4082d8ac292ff0c92e782b688ec87f02085a. Owner-stated E-PROPS factory-content permission for private draft (campaign #30 comment 7846992687); independent photographer rights not confirmed; verify before release.",
   "disposition": "Owner-stated E-PROPS factory-content permission for private draft (campaign #30 comment 7846992687); independent photographer rights not confirmed; verify before release.",
   "focal": "50% 50%"
+ },
+ {
+  "id": "eprops-ppg-beach",
+  "source": "assets/images/eprops/factory/eprops-ppg-beach.webp",
+  "asset": "assets/images/eprops/factory/eprops-ppg-beach.webp",
+  "alt": "Orange-caged backpack paramotor with carbon propeller on a beach",
+  "caption": "E-PROPS paramotor factory photograph — beach, foot-launch equipment.",
+  "redaction": "Native dimensions; WebP re-encoded with metadata stripped.",
+  "permission": "CLEARED",
+  "provenance": "Official E-PROPS paramotor homepage https://ppg.e-props.fr/ original image https://ppg.e-props.fr/images/banners/PARAM-PROPS-01.jpg, accessed Dec 18 2026 ET; original SHA-256 fa54f7eb6be8dac49f49762ac32db43310b05f9d43a112e6d8ec9d35000d3a3a. Owner-stated factory website content permission for private draft; verify PPG image publication rights and product dealer scope before public release; no third-party reuse assumed.",
+  "disposition": "Owner-stated factory website content permission for private draft; verify PPG image publication rights and product dealer scope before public release; no third-party reuse assumed.",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "eprops-ppg-wheel",
+  "source": "assets/images/eprops/factory/eprops-ppg-wheel.webp",
+  "asset": "assets/images/eprops/factory/eprops-ppg-wheel.webp",
+  "alt": "Orange-caged wheeled paramotor with a carbon propeller on a grass field",
+  "caption": "E-PROPS paramotor factory photograph — wheeled-launch equipment.",
+  "redaction": "Native dimensions; WebP re-encoded with metadata stripped.",
+  "permission": "CLEARED",
+  "provenance": "Official E-PROPS paramotor homepage https://ppg.e-props.fr/ original image https://ppg.e-props.fr/images/banners/PARAM-PROPS-02.jpg, accessed Dec 18 2026 ET; original SHA-256 7cecad293a5d7e3009b9f68a6dc56483b6af2877208edec8934cf327b7db07ef. Owner-stated factory website content permission for private draft; verify PPG image publication rights and product dealer scope before public release; no third-party reuse assumed.",
+  "disposition": "Owner-stated factory website content permission for private draft; verify PPG image publication rights and product dealer scope before public release; no third-party reuse assumed.",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "eprops-ppg-carbon",
+  "source": "assets/images/eprops/factory/eprops-ppg-carbon.webp",
+  "asset": "assets/images/eprops/factory/eprops-ppg-carbon.webp",
+  "alt": "Close-up of black E-PROPS carbon propeller blade above sunflowers",
+  "caption": "E-PROPS factory photograph — carbon propeller detail.",
+  "redaction": "Native dimensions; WebP re-encoded with metadata stripped.",
+  "permission": "CLEARED",
+  "provenance": "Official E-PROPS paramotor homepage https://ppg.e-props.fr/ original image https://ppg.e-props.fr/images/banners/PARAM-PROPS-03, accessed Dec 18 2026 ET; original SHA-256 78bc9bc323f78c205852141400d841f046a7706094c1f5eeddcc7cba163790f7. Owner-stated factory website content permission for private draft; verify PPG image publication rights and product dealer scope before public release; no third-party reuse assumed.",
+  "disposition": "Owner-stated factory website content permission for private draft; verify PPG image publication rights and product dealer scope before public release; no third-party reuse assumed.",
+  "focal": "50% 50%"
  }
 ]

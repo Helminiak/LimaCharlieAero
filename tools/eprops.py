@@ -68,6 +68,7 @@ MARKETS = [
     {'key': 'e-props-light-sport', 'market': 'light-sport', 'label': 'Light Sport'},
     {'key': 'e-props-gyroplanes', 'market': 'gyroplanes', 'label': 'Gyroplanes'},
     {'key': 'e-props-ultralights', 'market': 'ultralights', 'label': 'Ultralights'},
+    {'key': 'e-props-paramotors', 'market': 'paramotors', 'label': 'Paramotors'},
     {'key': 'e-props-experimental', 'market': 'experimental', 'label': 'Experimental'},
     {'key': 'e-props-specialized', 'market': 'specialized', 'label': 'Specialized'},
     {'key': 'e-props-warranty', 'market': 'warranty', 'label': 'Warranty work'},
@@ -124,6 +125,7 @@ P3_HUB = {
         ('e-props-light-sport', 'eprops-factory-alto', 'Light Sport', 'S-LSA and E-LSA, from training to touring', 'Red and white light-sport aircraft with E-PROPS propeller'),
         ('e-props-gyroplanes', 'eprops-factory-ela10-eclipse', 'Gyroplanes', 'Pusher clearance and vibration, reviewed individually', 'Orange ELA 10 Eclipse gyroplane rotor and E-PROPS propeller in close detail'),
         ('e-props-ultralights', 'eprops-factory-savannah', 'Ultralights', 'When every pound counts', 'ICP Savannah S ultralight aircraft in flight with an E-PROPS DURANDAL carbon propeller'),
+        ('e-props-paramotors', 'eprops-ppg-beach', 'Paramotors', 'Powered paragliding and wheel-launch PPG', 'Orange-caged paramotor with carbon propeller on a beach'),
         ('e-props-experimental', 'eprops-factory-ascalon3', 'Experimental', 'Geared or direct drive, built your way', 'High-performance aircraft with E-PROPS ASCALON propeller'),
         ('e-props-specialized', 'eprops-factory-icon', 'Specialized', 'Gliders, motorgliders, ICON and special missions', 'ICON amphibious light aircraft with E-PROPS propeller'),
     ],
@@ -202,6 +204,27 @@ P3_MARKETS = {
         'family_credits': {},
         'final_h2': 'Building or flying something light?',
         'final_p': 'Send your exact aircraft, engine, reduction drive and current propeller. We will check the factory application before a quote.',
+        'proof_extra': [],
+    },
+    'paramotors': {
+        'kicker': 'E-PROPS · Powered paragliding (PPG)',
+        'h1': 'Less to carry.',
+        'h1_accent': 'More reason to fly.',
+        'lead': 'PLUG’n’FLY carbon propellers for foot-launch paramotors and wheeled paratrikes. Start with your exact engine, frame and reduction drive.',
+        'hero': 'eprops-ppg-beach',
+        'hero_credit': 'Manufacturer photograph — E-PROPS · paramotor equipment',
+        'hero_alt': 'Orange-caged backpack paramotor with carbon propeller on a beach',
+        'section_image': 'eprops-ppg-wheel',
+        'section_alt': 'Orange-caged wheeled paramotor on a grass field',
+        'section_caption': 'Manufacturer photograph — E-PROPS · wheeled-launch equipment.',
+        'why_h2': 'Made to go light.',
+        'range_h2': 'PLUG’n’FLY carbon propellers.',
+        'range_lead': 'Fixed-pitch, factory-configured propellers. The right model depends on your engine, drive and frame clearance.',
+        'family_images': {},
+        'family_credits': {},
+        'final_h2': 'Tell us what you fly.',
+        'final_p': 'Send the engine, frame, reduction ratio and current propeller. We will check the exact configuration and supply terms before quoting.',
+        'evidence_feature': {'image':'eprops-ppg-carbon','h2':'Carbon, where weight matters.','eyebrow':'From the factory','alt':'Close-up of a black carbon propeller blade above sunflowers','caption':'Manufacturer photograph — E-PROPS · carbon propeller detail.'},
         'proof_extra': [],
     },
     'experimental': {
@@ -835,9 +858,22 @@ def ultralight_families(e, cfg, images):
             f'</div></section>')
 
 
+def paramotor_families(e, cfg, images):
+    options = [
+        ('Vittorazi Moster 185', 'Check your engine variant, reducer ratio and diameter.', 'https://ppg.e-props.fr/index.php?cPath=1_418&language=en'),
+        ('Polini Thor', 'Examples include Thor 250; match your precise model.', 'https://ppg.e-props.fr/index.php?cPath=1_564&language=en'),
+        ('Miniplane Top 80', 'Different reduction ratios have dedicated factory listings.', 'https://ppg.e-props.fr/index.php?cPath=1_726&language=en'),
+    ]
+    cards = ''.join(f'<article class="ep3-lens-card"><p class="ep3-eyebrow">Factory application</p><h3>{E(name)}</h3><p>{E(note)}</p><a href="{E(url)}">Factory catalog →</a></article>' for name,note,url in options)
+    return (f'<section class="ep3-sand ep3-pad" id="range"><div class="ep3-wrap"><p class="ep3-eyebrow">Paramotor propellers</p><h2>{E(cfg["range_h2"])}</h2><p>{E(cfg["range_lead"])}</p>'
+            f'<div class="ep3-lenses ep3-ppg-grid">{cards}</div><p class="ep3-credit">Factory examples, not universal fitment or U.S. stock claims. <a href="https://ppg.e-props.fr/index.php?cPath=1&amp;language=en">Other engines in the manufacturer catalog</a>.</p></div></section>')
+
+
 def market_families(e, cfg, images):
     if e.get('market') == 'ultralights':
         return ultralight_families(e, cfg, images)
+    if e.get('market') == 'paramotors':
+        return paramotor_families(e, cfg, images)
     fams = e.get('families', [])
     released = [x for x in fams if x != 'vorpaline']
     four = ' ep3-four' if len(released) == 4 else ''
@@ -855,7 +891,7 @@ def market_page(key, p, pages, site, images, cases, notices):
     e = p['eprops']
     market = e['market']
     cfg = P3_MARKETS[market]
-    market_class = ' ep3-market-ultralights' if market == 'ultralights' else ''
+    market_class = f' ep3-market-{market}' if market in ('ultralights', 'paramotors') else ''
     out = f'<div class="ep3 ep3-market{market_class}">'
     # Hero
     out += (
@@ -875,7 +911,7 @@ def market_page(key, p, pages, site, images, cases, notices):
     out += market_families(e, cfg, images)
     # Audience scope
     aud = e['audience']
-    out += (
+    scope_section = (
         f'<section class="ep3-sand ep3-pad ep3-scope"><div class="ep3-wrap">'
         f'<p class="ep3-eyebrow">Fitment scope</p><h2>{E(aud["heading"])}</h2>'
         f'<div class="ep3-scope-grid"><div class="ep3-scope-card ep3-good"><h3>Good fit</h3><ul>'
@@ -893,11 +929,12 @@ def market_page(key, p, pages, site, images, cases, notices):
     if cfg.get('section_image'):
         section_fig = (f'<figure class="ep3-section-fig">{fimg(images, cfg["section_image"], alt=cfg["section_alt"], cls="ep3-section-img", sizes="(max-width:760px) 100vw, 40vw")}'
                        f'<figcaption>{E(cfg["section_caption"])}</figcaption></figure>')
-    out += (
+    why_section = (
         f'<section class="ep3-why ep3-why-market ep3-pad"><div class="ep3-wrap"><div class="ep3-why-head">'
         f'<p class="ep3-eyebrow">What matters on this aircraft</p><h2>{E(cfg["why_h2"])}</h2>{section_fig}</div>'
         f'<div class="ep3-lenses">{why_cards}</div></div></section>'
     )
+    out += why_section + scope_section if market in ('ultralights', 'paramotors') else scope_section + why_section
     # Authorization
     out += (
         f'<section class="ep3-auth" id="approval"><div class="ep3-wrap"><p class="ep3-eyebrow">Approval path</p>'
@@ -957,7 +994,7 @@ def market_page(key, p, pages, site, images, cases, notices):
     out += (
         f'<section class="ep3-sand ep3-pad ep3-tech-section" id="tech"><div class="ep3-wrap"><h2>Technical details</h2>'
         f'<div class="ep3-tech">'
-        + (f'<details><summary>Family specifications</summary>{spec_table(e.get("families", []))}</details>' if market != 'ultralights' else '') +
+        + (f'<details><summary>Family specifications</summary>{spec_table(e.get("families", []))}</details>' if market not in ('ultralights', 'paramotors') else '') +
         f'<details><summary>Authorization &amp; limits</summary><p>{E(e.get("limits", ""))}</p>{links_html}</details>'
         f'</div></div></section>'
     )
