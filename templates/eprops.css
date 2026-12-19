@@ -410,3 +410,7 @@
 
 .ep3-warranty-journey > .ep3-wrap { display:block; }
 @media(max-width:359px){.ep3-nav a {white-space:normal;text-align:center;line-height:1.15;}}
+
+/* P11 release qualification: 8 markets fit from 320px through tablet widths. */
+.ep3-nav li { min-width:0; flex:1 1 0; }
+.ep3-nav a { white-space:normal; text-align:center; line-height:1.15; padding-inline:clamp(2px,.8vw,18px); }
