@@ -17,7 +17,7 @@ FAMILIES = {
         'image': 'eprops-durandal',
         'blurb': 'Set the pitch on the ground, then go fly. Two to five blades for geared engines from 68 to 156 hp: DURANDAL turns clockwise, EXCALIBUR counterclockwise.',
         'facts': ['Published TBO up to 4,000 h by model', 'Three-blade ground-adjustable ≈2 kg (4.4 lb)', 'Carbon blades with titanium leading edge'],
-        'credit': 'Product image · Manufacturer image — E-PROPS',
+        'credit': 'E-PROPS · DURANDAL',
         'link': '/e-props-light-sport',
         'link_label': 'Light-sport fitment',
     },
@@ -27,7 +27,7 @@ FAMILIES = {
         'image': 'eprops-factory-marco',
         'blurb': 'Counter-clockwise ground-adjustable carbon propeller for geared engines, 120–194 cm, two to five blades. Published TBO up to 4,000 h by model.',
         'facts': ['CCW rotation; tractor listings in published E-PROPS material; pusher fitment needs review', 'Published TBO up to 4,000 h by model', 'Configuration review required'],
-        'credit': 'Application photo · Manufacturer image — E-PROPS; model not stated',
+        'credit': 'E-PROPS · Aircraft application',
         'link': '/e-props-light-sport',
         'link_label': 'Market fitment',
     },
@@ -37,7 +37,7 @@ FAMILIES = {
         'image': 'eprops-glorieuse-912',
         'blurb': 'Pitch that moves in flight, so climb and cruise stop fighting over one setting. Three-blade constant-speed propeller for geared ROTAX 9-series engines up to 160 hp.',
         'facts': ['Three-blade constant-speed ≈4 kg (8.8 lb)', 'Published TBO 2,000 h', 'EASA CS-P certification in progress; pusher variant under development'],
-        'credit': 'Product image · Manufacturer image — E-PROPS',
+        'credit': 'E-PROPS · GLORIEUSE',
         'link': '/e-props-light-sport',
         'link_label': 'Light-sport fitment',
     },
@@ -47,7 +47,7 @@ FAMILIES = {
         'image': 'eprops-factory-pena-ascalon',
         'blurb': 'Swept carbon-titanium propeller for direct-drive Lycoming and Continental engines from 100 to 270 hp, on the engine models E-PROPS lists. E-PROPS states EASA certification is in progress, with FAA certification to follow; not issued.',
         'facts': ['Diameters 183, 188 and 193 cm', 'Two or three blades', 'Outside FAA TCDS P00126IB scope'],
-        'credit': 'PENA Bilouis with ASCALON · Manufacturer image — E-PROPS',
+        'credit': 'E-PROPS · PENA Bilouis, ASCALON',
         'link': '/e-props-experimental',
         'link_label': 'Experimental & direct-drive',
     },
@@ -150,11 +150,11 @@ P3_MARKETS = {
         'h1_accent': 'are propeller decisions.',
         'lead': 'Match a carbon-titanium E-PROPS propeller to your light-sport airframe, engine and mission — with the fitment, documentation and approval path reviewed before you order.',
         'hero': 'eprops-factory-bristell',
-        'hero_credit': 'Manufacturer image — E-PROPS · factory application aircraft, model not stated',
+        'hero_credit': 'E-PROPS · Light-sport aircraft',
         'hero_alt': 'White and red light-sport aircraft with an E-PROPS propeller, photographed over the nose',
         'section_image': 'eprops-factory-skyleader2',
         'section_alt': 'Orange light aircraft with a three-blade E-PROPS propeller parked on grass',
-        'section_caption': 'E-PROPS application aircraft · Manufacturer image — E-PROPS; model not stated',
+        'section_caption': 'E-PROPS · Light-sport application',
         'why_h2': 'Three things that change how a light sport flies.',
         'range_h2': 'Ground-adjustable, or constant-speed?',
         'range_lead': 'Start with your engine and gearbox. Then choose how much control you want over pitch — and let the paperwork follow the airframe, not the other way round.',
@@ -169,18 +169,18 @@ P3_MARKETS = {
         'h1_accent': 'every inch matters.',
         'lead': 'On a gyroplane the propeller shares space with the rotor, mast, keel, tail and the ground at flare. Clearance, rotation direction and vibration get reviewed before diameter or pitch.',
         'hero': 'eprops-factory-calidus',
-        'hero_credit': 'Manufacturer catalog/gallery image — E-PROPS · AutoGyro Calidus gyroplane; not an LCA installation or fitment claim',
+        'hero_credit': 'E-PROPS · AutoGyro Calidus',
         'hero_alt': 'AutoGyro Calidus gyroplane in flight over a mountain valley with an E-PROPS propeller',
         'section_image': 'eprops-factory-terminator',
         'section_alt': 'E-PROPS Terminator laser-scanning inspection in the factory',
-        'section_caption': 'E-PROPS factory inspection · Manufacturer image — E-PROPS',
+        'section_caption': 'E-PROPS · Factory inspection',
         'why_h2': 'What a gyroplane asks of its propeller.',
         'range_h2': 'Start with clearance, rotation and loading.',
         'range_lead': 'Gyroplane configurations are reviewed individually. E-PROPS lists DURANDAL and EXCALIBUR for geared applications; both are tractor listings in published E-PROPS material, so pusher fitment needs separate review. Direct-drive pusher options such as CLARENT/BELISANDRE are under development, not released.',
         'family_images': {'durandal': 'eprops-factory-magni-m16', 'excalibur': 'eprops-factory-cavalon'},
         'family_credits': {
-            'durandal': 'Gyroplane application context · Manufacturer gallery image — E-PROPS; Magni M16 shown, not a DURANDAL installation or fitment claim',
-            'excalibur': 'Gyroplane application context · Manufacturer gallery image — E-PROPS; Cavalon shown, not an EXCALIBUR installation or fitment claim',
+            'durandal': 'E-PROPS · Magni M16 gyroplane',
+            'excalibur': 'E-PROPS · AutoGyro Cavalon',
         },
         'final_h2': 'Tell us about your gyroplane.',
         'final_p': 'Send the model, engine, gearbox, propeller diameter and clearance photos. We will tell you what needs checking before a quote.',
@@ -192,11 +192,11 @@ P3_MARKETS = {
         'h1_accent': 'Every ounce counts.',
         'lead': 'Lightweight carbon propellers for single-seat trikes and ultralight aircraft. Find a factory-listed option for your exact engine, reduction drive and airframe.',
         'hero': 'eprops-factory-revx-582',
-        'hero_credit': 'Evolution REV-X · Rotax 582 and E-PROPS, as pictured in the factory gallery. Manufacturer image, not an LCA installation.',
+        'hero_credit': 'E-PROPS · Evolution REV-X, Rotax 582',
         'hero_alt': 'Blue-wing Evolution REV-X single-seat weight-shift trike parked on grass',
         'section_image': 'eprops-factory-badland-f3',
         'section_alt': 'White high-wing Badland F3 single-seat aircraft in flight',
-        'section_caption': 'Badland F3 · Polini Thor 250 and two-blade E-PROPS, as pictured in the factory gallery. Manufacturer image, not an LCA installation.',
+        'section_caption': 'E-PROPS · Badland F3, Polini Thor 250',
         'why_h2': 'Made for light flying.',
         'range_h2': 'Small-engine propellers, matched to your aircraft.',
         'range_lead': 'The factory paramotor catalog includes lightweight PLUG’n’FLY options. The 68–156 hp Durandal/Excalibur aircraft range is listed separately. We check fitment by engine, drive and airframe before quoting.',
@@ -212,11 +212,11 @@ P3_MARKETS = {
         'h1_accent': 'More reason to fly.',
         'lead': 'PLUG’n’FLY carbon propellers for foot-launch paramotors and wheeled paratrikes. Start with your exact engine, frame and reduction drive.',
         'hero': 'eprops-ppg-beach',
-        'hero_credit': 'Manufacturer photograph — E-PROPS · paramotor equipment',
+        'hero_credit': 'E-PROPS · Foot-launch paramotor',
         'hero_alt': 'Orange-caged backpack paramotor with carbon propeller on a beach',
         'section_image': 'eprops-ppg-wheel',
         'section_alt': 'Orange-caged wheeled paramotor on a grass field',
-        'section_caption': 'Manufacturer photograph — E-PROPS · wheeled-launch equipment.',
+        'section_caption': 'E-PROPS · Wheeled-launch paramotor',
         'why_h2': 'Made to go light.',
         'range_h2': 'PLUG’n’FLY carbon propellers.',
         'range_lead': 'Fixed-pitch, factory-configured propellers. The right model depends on your engine, drive and frame clearance.',
@@ -224,7 +224,7 @@ P3_MARKETS = {
         'family_credits': {},
         'final_h2': 'Tell us what you fly.',
         'final_p': 'Send the engine, frame, reduction ratio and current propeller. We will check the exact configuration and supply terms before quoting.',
-        'evidence_feature': {'image':'eprops-ppg-carbon','h2':'Carbon, where weight matters.','eyebrow':'From the factory','alt':'Close-up of a black carbon propeller blade above sunflowers','caption':'Manufacturer photograph — E-PROPS · carbon propeller detail.'},
+        'evidence_feature': {'image':'eprops-ppg-carbon','h2':'Carbon, where weight matters.','eyebrow':'From the factory','alt':'Close-up of a black carbon propeller blade above sunflowers','caption':'E-PROPS · Carbon propeller detail'},
         'proof_extra': [],
     },
     'experimental': {
@@ -233,11 +233,11 @@ P3_MARKETS = {
         'h1_accent': 'The propeller still has to match.',
         'lead': 'Geared or direct-drive, ground-adjustable or constant-speed: E-PROPS covers the range, and the configuration review makes sure the propeller suits the engine, airframe and operating limitations.',
         'hero': 'eprops-factory-pena-ascalon',
-        'hero_credit': 'Manufacturer image — E-PROPS · PENA Bilouis with ASCALON, not an LCA installation',
+        'hero_credit': 'E-PROPS · PENA Bilouis, ASCALON',
         'hero_alt': 'PENA Bilouis aerobatic aircraft with an E-PROPS ASCALON direct-drive carbon propeller',
         'section_image': 'eprops-factory-luky',
         'section_alt': 'LUKY software stress-analysis visualisation of carbon plies in a propeller blade section',
-        'section_caption': 'LUKY stress analysis · Manufacturer image — E-PROPS',
+        'section_caption': 'E-PROPS · LUKY stress analysis',
         'why_h2': 'Experimental means choices. These are the ones that matter.',
         'range_h2': 'From geared aerobatic to big direct drive.',
         'range_lead': 'E-PROPS lists ASCALON for direct-drive Lycoming and Continental engines 100–270 hp, plus DURANDAL, EXCALIBUR and GLORIEUSE for geared ROTAX applications.',
@@ -250,27 +250,27 @@ P3_MARKETS = {
             'h2': 'Factory flight-test aircraft.',
             'image': 'eprops-factory-pitts-elias',
             'alt': 'Pitts aerobatic aircraft instrumented with the E-PROPS ELIAS flight-test system',
-            'caption': 'Experimental — Pitts aircraft, manufacturer image — E-PROPS',
+            'caption': 'E-PROPS · Pitts flight-test aircraft',
         },
     },
     'specialized': {
         'kicker': 'E-PROPS for gliders, motorgliders & special missions',
         'h1': 'Special missions need a propeller',
         'h1_accent': 'matched to the mission.',
-        'lead': 'A glider or motorglider, an ICON amphibious light aircraft and a weight-shift trike can share an engine and need very different propellers. Factory application images here show a glider/motorglider and an ICON A5 in context — not LCA installations, endorsements or fitment claims. We review the mission, clearance and approval path before quoting.',
+        'lead': 'Gliders, motorgliders, glider tugs and ICON amphibious aircraft each fly a different mission. We match the propeller to the aircraft, engine, clearance and approval path before quoting.',
         'hero': 'eprops-factory-icon-a5',
-        'hero_credit': 'Manufacturer gallery image — E-PROPS · ICON A5 (912S) shown with an E-PROPS propeller on the water; aircraft application context, not an LCA installation, endorsement or fitment claim',
+        'hero_credit': 'E-PROPS · ICON A5, Rotax 912S',
         'hero_alt': 'ICON A5 amphibious light aircraft on the water with an E-PROPS propeller',
         'section_image': 'eprops-factory-taurus',
         'section_alt': 'Pipistrel Taurus motorglider on grass with its E-PROPS propeller extended',
-        'section_caption': 'Glider/motorglider application context · Manufacturer gallery image — E-PROPS · Pipistrel Taurus (Rotax 503) with E-PROPS propeller; not an LCA installation, endorsement or fitment claim',
+        'section_caption': 'E-PROPS · Pipistrel Taurus motorglider, Rotax 503',
         'why_h2': 'One engine, three different propeller problems.',
         'range_h2': 'Two families, reviewed configuration by configuration.',
         'range_lead': 'DURANDAL and EXCALIBUR cover geared applications across the specialized fleet; direct-drive options depend on the engine and E-PROPS’s current list.',
         'family_images': {'durandal': 'eprops-durandal', 'excalibur': 'eprops-factory-icon'},
         'family_credits': {
-            'durandal': 'Product image · Manufacturer image — E-PROPS; DURANDAL product view, not a specialized-aircraft installation or fitment claim',
-            'excalibur': 'ICON application context · Manufacturer image — E-PROPS; ICON banner aircraft shown, not an EXCALIBUR installation, endorsement or fitment claim',
+            'durandal': 'E-PROPS · DURANDAL',
+            'excalibur': 'E-PROPS · ICON amphibious aircraft',
         },
         'final_h2': 'Describe the mission.',
         'final_p': 'Send the aircraft, engine, typical power setting, propeller clearance and the approvals you work under. We will map the fitment path.',
@@ -336,19 +336,29 @@ def warranty_page(key, p, pages, site, images, cases, notices):
         '<p>After the appropriate approved repair or installation, LCA can separately offer DynaVibe dynamic balancing and measurement to document the installed result. This is an independent measurement service, separate from the factory warranty decision and not a guaranteed outcome.</p></div>'
         '</div></section>'
     )
-    # Evidence gallery (warranty proof assets, excluding the hero)
+    # Evidence: real return photographs first, then existing redacted technical records.
     used = {cfg.get('hero'), 'eprops-blade-damage-closeup-800'}
-    ev = ''
+    shipping_ids = {'eprops-customs-spinner-documents', 'eprops-return-tracker-blades', 'eprops-spinner-return-paperwork'}
+    shipping, documents = '', ''
     for item in p.get('proof', []):
         pid = item['proof_id']
         if pid in used or pid not in images.registry:
             continue
         used.add(pid)
-        ev += proof_figure(images, pid, item.get('caption'), 'ep3-doc')
-    if ev:
+        figure = proof_figure(images, pid, item.get('caption'), 'ep3-doc')
+        if pid in shipping_ids:
+            shipping += figure
+        else:
+            documents += figure
+    if shipping or documents:
         out += (
-            f'<section class="ep3-sand ep3-pad"><div class="ep3-wrap"><p class="ep3-eyebrow">{E(cfg["evidence_eyebrow"])}</p>'
-            f'<h2>{E(cfg["evidence_h2"])}</h2><div class="ep3-docs">{ev}</div></div></section>'
+            f'<section class="ep3-sand ep3-pad" id="return-evidence"><div class="ep3-wrap"><p class="ep3-eyebrow">{E(cfg["evidence_eyebrow"])}</p>'
+            f'<h2>{E(cfg["evidence_h2"])}</h2>'
+            f'<div class="ep3-return-photos">{shipping}</div>'
+            '<div class="ep3-eng-callout ep3-tracking-note"><p class="ep3-eyebrow">Two ways to follow your shipment</p>'
+            '<h3>Carrier tracking + Apple AirTag.</h3>'
+            '<p>We include an Apple AirTag in outbound propeller shipments. In addition to your carrier tracking number, we can share the AirTag’s location through Apple Find My with your agreement. A compatible Apple Account and device are required; updates depend on the Find My network and are not continuous GPS tracking.</p></div>'
+            f'<div class="ep3-return-documents">{documents}</div></div></section>'
         )
     # Limits / honesty — factory decision authority
     out += (
@@ -432,7 +442,7 @@ def engineering_page(key, p, pages, site, images, cases, notices):
         f'<h1>Engineering you can <em>follow from model to flight.</em></h1>'
         f'<p class="ep3-lead">A cleaner look at how E-PROPS designs, tests and compares propellers — what LUKY models, what the factory benches measure, and what a manufacturer claim can and cannot tell you about your aircraft.</p>'
         f'{cta("engineering", site, secondary=("#compare", "Compare your propeller"))}'
-        f'<p class="ep3-credit">Factory image — E-PROPS · RESONATOR torsional test bench, E-PROPS work (not LCA work)</p>'
+        f'<p class="ep3-credit">E-PROPS · RESONATOR torsional test bench</p>'
         f'</div></section>'
     )
     out += market_nav('')
@@ -470,7 +480,7 @@ def engineering_page(key, p, pages, site, images, cases, notices):
         f'{eng_fig(images, "eprops-factory-terminator", "E-PROPS Terminator laser-scanning system inspecting a carbon propeller component", "Terminator: point-by-point 3D inspection before and after mechanical testing · E-PROPS")}'
         f'{eng_fig(images, "eprops-factory-traction", "E-PROPS traction test bench applying a static load to a propeller", "Traction bench: static thrust validation around a 40-tonne hydraulic cylinder · E-PROPS")}'
         f'{eng_fig(images, "eprops-factory-elias", "ELIAS data-acquisition electronics installed in an instrumented propeller hub", "ELIAS: thrust, torque, pressures, RPM, angles and blade strain recorded in flight · E-PROPS")}'
-        f'{eng_fig(images, "eprops-factory-bilouis", "PENA Bilouis aerobatic flight-test aircraft with an E-PROPS propeller", "PENA Bilouis: E-PROPS aerobatic test aircraft · Manufacturer image")}'
+        f'{eng_fig(images, "eprops-factory-bilouis", "PENA Bilouis aerobatic flight-test aircraft with an E-PROPS propeller", "E-PROPS · PENA Bilouis aerobatic test aircraft")}'
         '</div>'
         '<details class="ep3-eng-details ep3-eng-details-dark"><summary>Deeper detail: benches, fleet and the measured-data loop</summary>'
         '<h3>Ground capability</h3>'
@@ -484,7 +494,7 @@ def engineering_page(key, p, pages, site, images, cases, notices):
         '</ul>'
         '<h3>Flight-test fleet</h3>'
         '<p>E-PROPS publishes three company aircraft for propeller flight-test campaigns from Sisteron–Vaumeilh (LFNS): a two-seat SkyRanger ultralight for low-speed work (published range 30–190 km/h), a two-seat PENA Bilouis aerobatic aircraft (published VNE 370 km/h / 200 kt) and a four-seat JODEL DR1054 cruise aircraft (published VNE 270 km/h / 146 kt). These are E-PROPS flight-test platforms, not LCA installations or recommendations for your aircraft.</p>'
-        f'<div class="ep3-eng-grid ep3-eng-grid-2">{eng_fig(images, "eprops-factory-skyranger-flight", "E-PROPS SkyRanger flight-test ultralight aircraft", "SkyRanger: E-PROPS low-speed flight-test aircraft · Manufacturer image")}'
+        f'<div class="ep3-eng-grid ep3-eng-grid-2">{eng_fig(images, "eprops-factory-skyranger-flight", "E-PROPS SkyRanger flight-test ultralight aircraft", "E-PROPS · SkyRanger low-speed flight-test aircraft")}'
         f'{eng_fig(images, "eprops-factory-pitts-elias", "Pitts aircraft with E-PROPS ELIAS instrumentation", "Pitts aircraft instrumented with ELIAS · E-PROPS flight-test image")}</div>'
         '<h3>What ELIAS measures</h3>'
         '<p>The onboard data-acquisition system records thrust and torque, temperatures, static and dynamic pressures, engine RPM, engine temperature and manifold pressure, angle of attack and sideslip, and vibratory loads and blade strain at the hub and blade roots. E-PROPS reports thousands of synchronized measurements streamed to an onboard computer and cockpit display, then processed in LUKY. That closes the loop from calculation to installed, flying hardware.</p>'
@@ -539,7 +549,7 @@ def engineering_page(key, p, pages, site, images, cases, notices):
         '<p>E-PROPS’s efficiency note treats propulsive efficiency as the ideal limit set by diameter and engine power, then explains friction and induced drag along a blade whose speed varies from root to tip; low Reynolds number near the root and high Mach number near the tip both degrade airfoil behaviour. Its light-propellers note argues for low mass and inertia but also states that exceeding the engine manufacturer’s MOI limit can shorten life. Its noise note reports concept-specific comparisons against standard propellers (for example, QD2, H2D and scimitar geometries) under stated test conditions; those are factory test claims for those configurations, not universal numbers for your aircraft.</p>'
         '<p>Where factory documents conflict with general marketing wording, use the more specific controlled document and current authority record, and ask before treating any figure as applicable to your installation. This page does not issue operating limits, a service-life determination, a fitment approval or a noise/fuel guarantee.</p>'
         f'<p>Sources: {_eng_link(pdf + "Eprops-light-EN.pdf", "Light propellers (PDF)")} · {_eng_link(pdf + "Eprops-noise-EN.pdf", "Noise note (PDF)")} · {_eng_link(pdf + "Eprops-efficiency-EN.pdf", "Efficiency note (PDF)")} · {_eng_link(pdf + "Eprops-why-EN.pdf", "Why change a propeller (PDF)")} · {_eng_link(base + "/EP_EASA.php?language=en", "Certifications and service bulletins")}</p></details>'
-        '</div><div>' + eng_fig(images, 'eprops-factory-glorieuse-blades', 'E-PROPS GLORIEUSE carbon-titanium propeller blades shown in three views on grass', 'Carbon-titanium blades · Manufacturer image — E-PROPS', 'ep3-eng-fig-tall') + '</div></div></section>'
+        '</div><div>' + eng_fig(images, 'eprops-factory-glorieuse-blades', 'E-PROPS GLORIEUSE carbon-titanium propeller blades shown in three views on grass', 'E-PROPS · Carbon-titanium blades', 'ep3-eng-fig-tall') + '</div></div></section>'
     )
     # 6 Compare section
     model_opts = ''.join(f'<option value="{k}">{E(label)}</option>' for k, label in ENG_MODELS)
@@ -598,7 +608,7 @@ def engineering_page(key, p, pages, site, images, cases, notices):
         f'<li>{_eng_link(pdf + "Eprops-MOI-EN.pdf", "Propellers and moment of inertia, August 2026 (PDF)")} · {_eng_link(pdf + "Eprops-light-EN.pdf", "Light propellers note (PDF)")}</li>'
         f'<li>{_eng_link(pdf + "Eprops-noise-EN.pdf", "Noise note (PDF)")} · {_eng_link(pdf + "Eprops-why-EN.pdf", "Why change a propeller (PDF)")} · {_eng_link(base + "/EP_EASA.php?language=en", "Certifications and service bulletins")}</li>'
         '</ul><p class="ep3-credit">Accessed 18 December 2026. This page is original LCA technical writing and does not copy factory layouts or run proprietary calculator code. E-PROPS technical documents are manufacturer publications; this summary does not replace them, a current data sheet, OEM instructions or a qualification review.</p></details>'
-        f'<p class="ep3-credit">Background: Manufacturer image — E-PROPS</p></div></section>'
+        f'<p class="ep3-credit">E-PROPS · Factory photography</p></div></section>'
     )
     return out + '</div>'
 
@@ -713,7 +723,7 @@ def hub_page(key, p, pages, site, images, cases, notices):
         f'<h1>{E(h["h1"])} <em>{E(h["h1_accent"])}</em></h1>'
         f'<p class="ep3-lead">{E(h["hero_lead"])}</p>'
         f'{cta("overview", site, secondary=(h["hero_secondary"][0], h["hero_secondary"][1]))}'
-        f'<p class="ep3-credit">Manufacturer image — E-PROPS</p>'
+        f'<p class="ep3-credit">E-PROPS</p>'
         f'</div></section>'
     )
     out += market_nav('overview')
@@ -738,7 +748,7 @@ def hub_page(key, p, pages, site, images, cases, notices):
         f'<section class="ep3-test" id="factory"><figure class="ep3-test-media">{fimg(images, h["test"], alt=h["test_alt"], cls="ep3-test-img", sizes="100vw")}</figure>'
         f'<div class="ep3-wrap"><div class="ep3-test-top"><div><p class="ep3-eyebrow">{E(h["test_eyebrow"])}</p><h2>{E(h["test_h2"])}</h2></div>'
         f'<p>{E(h["test_intro"])}</p></div><div class="ep3-reel">{reel}</div>'
-        f'<p class="ep3-credit">Manufacturer images — E-PROPS. Factory testing is E-PROPS work, not LCA work.</p>'
+        f'<p class="ep3-credit">E-PROPS · Factory test facilities</p>'
         f'<div class="ep3-eng-topics" aria-label="Engineering &amp; Technology topics"><p class="ep3-eyebrow">Engineering &amp; Technology · five direct paths</p>'
         f'<div class="ep3-topic-grid">{topic_cards}</div>'
         f'<p class="ep3-acts"><a class="ep3-btn ep3-btn-ghost" href="/e-props-engineering">Open Engineering &amp; Technology</a></p></div>'
@@ -754,7 +764,7 @@ def hub_page(key, p, pages, site, images, cases, notices):
         f'<p class="ep3-eyebrow">{E(h["markets_eyebrow"])}</p><h2>{E(h["markets_h2"])}</h2>'
         f'<div class="ep3-mosaic">{tiles}</div>'
         f'<p class="ep3-warranty-cta"><a href="{safe_link("/e-props-warranty")}">Propeller damage, a return or a warranty question? Follow the Warranty work page &rarr;</a></p>'
-        f'<p class="ep3-credit">Manufacturer images — E-PROPS. Market names help you navigate; they do not state any aircraft&rsquo;s category or eligibility.</p>'
+        f'<p class="ep3-credit">Explore the aircraft configurations; fitment and approval are reviewed individually.</p>'
         f'</div></section>'
     )
     # Compact range — concise grouping after the market mosaic (P6 owner flow)
@@ -830,7 +840,7 @@ def hub_page(key, p, pages, site, images, cases, notices):
         f'<section class="ep3-cta"><figure class="ep3-cta-media">{fimg(images, h["final"], alt=h["final_alt"], cls="ep3-cta-img", sizes="100vw")}</figure>'
         f'<div class="ep3-wrap"><h2>{E(h["final_h2"])}</h2><p>{E(h["final_p"])}</p>'
         f'{cta("overview", site, secondary=("/contact", "Contact the shop"))}'
-        f'<p class="ep3-credit">Background: Manufacturer image — E-PROPS</p></div></section>'
+        f'<p class="ep3-credit">E-PROPS · Factory photography</p></div></section>'
     )
     return out + '</div>'
 
@@ -903,12 +913,14 @@ def market_page(key, p, pages, site, images, cases, notices):
         f'<h1>{E(cfg["h1"])} <em>{E(cfg["h1_accent"])}</em></h1>'
         f'<p class="ep3-lead">{E(cfg["lead"])}</p>'
         f'{cta(market, site, secondary=("#range", "See the propellers"))}'
-        f'<p class="ep3-credit">{E(cfg.get("hero_credit", "Manufacturer image — E-PROPS"))}</p>'
+        f'<p class="ep3-credit">{E(cfg.get("hero_credit", "E-PROPS"))}</p>'
         f'</div></section>'
     )
     out += market_nav(market)
     # Product choice first, then market-specific benefit lenses and fitment scope.
-    out += market_families(e, cfg, images)
+    range_section = market_families(e, cfg, images)
+    if market != "specialized":
+        out += range_section
     # Audience scope
     aud = e['audience']
     scope_section = (
@@ -934,7 +946,10 @@ def market_page(key, p, pages, site, images, cases, notices):
         f'<p class="ep3-eyebrow">What matters on this aircraft</p><h2>{E(cfg["why_h2"])}</h2>{section_fig}</div>'
         f'<div class="ep3-lenses">{why_cards}</div></div></section>'
     )
-    out += why_section + scope_section if market in ('ultralights', 'paramotors') else scope_section + why_section
+    if market == 'specialized':
+        out += why_section + range_section + scope_section
+    else:
+        out += why_section + scope_section if market in ('ultralights', 'paramotors') else scope_section + why_section
     # Authorization
     out += (
         f'<section class="ep3-auth" id="approval"><div class="ep3-wrap"><p class="ep3-eyebrow">Approval path</p>'
@@ -944,7 +959,9 @@ def market_page(key, p, pages, site, images, cases, notices):
     )
     # Evidence / proof — or a clean factory feature when configured (Experimental)
     feat = cfg.get('evidence_feature')
-    if feat and feat.get('image') in images.registry:
+    if market == 'specialized':
+        pass  # Owner request: no empty work-evidence section on market sales page.
+    elif feat and feat.get('image') in images.registry:
         feat_fig = (f'<figure class="ep3-section-fig">{fimg(images, feat["image"], alt=feat.get("alt", ""), cls="ep3-section-img", sizes="(max-width:760px) 100vw, 40vw")}'
                     f'<figcaption>{E(feat.get("caption", ""))}</figcaption></figure>')
         out += (

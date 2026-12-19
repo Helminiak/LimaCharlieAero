@@ -1117,5 +1117,44 @@
   "provenance": "Official E-PROPS paramotor homepage https://ppg.e-props.fr/ original image https://ppg.e-props.fr/images/banners/PARAM-PROPS-03, accessed Dec 18 2026 ET; original SHA-256 78bc9bc323f78c205852141400d841f046a7706094c1f5eeddcc7cba163790f7. Owner-stated factory website content permission for private draft; verify PPG image publication rights and product dealer scope before public release; no third-party reuse assumed.",
   "disposition": "Owner-stated factory website content permission for private draft; verify PPG image publication rights and product dealer scope before public release; no third-party reuse assumed.",
   "focal": "50% 50%"
+ },
+ {
+  "id": "eprops-customs-spinner-documents",
+  "source": "assets/images/lca-proof/v28/eprops-customs-spinner-documents-1200.webp",
+  "asset": "assets/images/proof/eprops-customs-spinner-documents.webp",
+  "alt": "Propeller hub beside customs documents, private details masked",
+  "caption": "Hub and customs paperwork (details redacted).",
+  "redaction": "Permanent opaque redaction over paperwork and any visible labels; metadata stripped; spinner image cropped. Tracker itself retained.",
+  "permission": "CLEARED",
+  "provenance": "Existing rollback photographic pool origin/bootstrap/import-live-v100.2.5F: assets/images/lca-proof/v28/eprops-customs-spinner-documents-1200.webp; owner P10 direction and rights attestation PR #2 comments 6019001980/6019369438.",
+  "disposition": "Owner-directed use of existing documented return photos, redacted derivative only.",
+  "chronology": "Shipping and documentation context only; no order or outcome claimed.",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "eprops-return-tracker-blades",
+  "source": "assets/images/lca-proof/v28/eprops-return-tracker-blades-1200.webp",
+  "asset": "assets/images/proof/eprops-return-tracker-blades.webp",
+  "alt": "Apple AirTag in a carton beside a sleeved propeller blade, return label details redacted",
+  "caption": "Apple AirTag packed with sleeved blades.",
+  "redaction": "Permanent opaque redaction over paperwork and any visible labels; metadata stripped; spinner image cropped. Tracker itself retained.",
+  "permission": "CLEARED",
+  "provenance": "Existing rollback photographic pool origin/bootstrap/import-live-v100.2.5F: assets/images/lca-proof/v28/eprops-return-tracker-blades-1200.webp; owner P10 direction and rights attestation PR #2 comments 6019001980/6019369438.",
+  "disposition": "Owner-directed use of existing documented return photos, redacted derivative only.",
+  "chronology": "Shipping and documentation context only; no order or outcome claimed.",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "eprops-spinner-return-paperwork",
+  "source": "assets/images/lca-proof/v28/eprops-spinner-return-paperwork-1200.webp",
+  "asset": "assets/images/proof/eprops-spinner-return-paperwork.webp",
+  "alt": "Carbon spinner and carton, with private paperwork details masked",
+  "caption": "Carbon spinner, carton and return paperwork.",
+  "redaction": "Permanent opaque redaction over paperwork and any visible labels; metadata stripped; spinner image cropped. Tracker itself retained.",
+  "permission": "CLEARED",
+  "provenance": "Existing rollback photographic pool origin/bootstrap/import-live-v100.2.5F: assets/images/lca-proof/v28/eprops-spinner-return-paperwork-1200.webp; owner P10 direction and rights attestation PR #2 comments 6019001980/6019369438.",
+  "disposition": "Owner-directed use of existing documented return photos, redacted derivative only.",
+  "chronology": "Shipping and documentation context only; no order or outcome claimed.",
+  "focal": "50% 50%"
  }
 ]

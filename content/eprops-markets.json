@@ -130,7 +130,7 @@
     "proof_id": "eprops-durandal",
     "src": "assets/images/proof/eprops-durandal.webp",
     "alt": "Three-blade DURANDAL propeller product view",
-    "caption": "E-PROPS product image · DURANDAL three-blade product view. E-PROPS lists DURANDAL for tractor applications on geared engines; pusher fitment needs separate review. Manufacturer product context; not a gyroplane installation and not LCA work."
+    "caption": "E-PROPS · DURANDAL three-blade propeller."
    }
   ],
   "eprops": {
@@ -229,7 +229,7 @@
   "topic": "eprops",
   "last_modified": "2026-12-18",
   "hero_id": "eprops-factory-revx-582",
-  "hero_caption": "Evolution REV-X · Rotax 582 and E-PROPS, as pictured in the factory gallery.",
+  "hero_caption": "E-PROPS · Evolution REV-X, Rotax 582.",
   "hero_alt": "Blue-wing Evolution REV-X single-seat weight-shift trike parked on grass",
   "proof": [],
   "eprops": {
@@ -374,7 +374,7 @@
   "topic": "eprops",
   "last_modified": "2026-12-18",
   "hero_id": "eprops-ppg-beach",
-  "hero_caption": "E-PROPS paramotor factory photograph — beach, foot-launch equipment.",
+  "hero_caption": "E-PROPS · Foot-launch paramotor.",
   "hero_alt": "Orange-caged backpack paramotor with carbon propeller on a beach",
   "proof": [],
   "eprops": {
@@ -571,8 +571,8 @@
  "e-props-specialized": {
   "title": "E-PROPS Propellers for Gliders, Motorgliders, ICON and Special Missions",
   "heading": "E-PROPS for gliders, motorgliders and special missions",
-  "description": "Gliders, motorgliders, ICON aircraft and special-mission aircraft ask different things of a propeller. Factory application images show glider/motorglider and ICON context; request a fitment review.",
-  "intro": "A glider or motorglider, an ICON amphibious light aircraft and a weight-shift trike can carry similar engines and still need very different propellers. Factory application images here show a glider/motorglider and an ICON A5 in context — not LCA installations, endorsements or fitment claims. The tug spends much of each flight at high power and low airspeed; the motorglider often flies at cruise power or with the engine shut down; the trike runs a pusher propeller close to the wing keel and cart. We start with what the aircraft actually does, then look for a configuration E-PROPS lists for that job.",
+  "description": "E-PROPS propeller fitment for gliders, motorgliders, glider tugs, ICON aircraft and specialized missions.",
+  "intro": "Glider tugs, motorgliders and ICON aircraft have very different flight profiles. We start with the mission, the engine and the aircraft-specific approval path before recommending a configuration.",
   "topic": "eprops",
   "last_modified": "2026-12-18",
   "hero_id": null,
@@ -624,8 +624,8 @@
    ],
    "authorization_heading": "Approval paths differ by aircraft",
    "authorization": "Tugs, motorgliders and trikes may be type-certificated, light-sport or experimental, depending on the aircraft. The approval path follows the aircraft, not its mission, so we confirm it before quoting. For a type-certificated aircraft, the certified-aircraft path on our E-PROPS overview page applies, and approval of a propeller design is not approval of its installation on a particular aircraft. Where the aircraft's approval path requires it, we coordinate with the airframe manufacturer, a Designated Airworthiness Representative or the FAA, within Lima Charlie Aero's qualified scope. Those parties make the approval decisions, and the aircraft's operating limitations set any flight-test requirement.",
-   "evidence_heading": "Specialized work evidence",
-   "evidence_none": "We have not yet published a glider, motorglider or specialized installation by Lima Charlie Aero here. The ICON A5 and Pipistrel Taurus motorglider photographs are E-PROPS manufacturer gallery/application images shown in context; they are not LCA installations, endorsements or fitment claims.",
+   "evidence_heading": "",
+   "evidence_none": null,
    "questions": [
     "What is the aircraft's main job: towing, soaring, touring or training?",
     "For a tug, what glider weights and tow speeds do you fly, and how do engine temperatures behave in a tow climb now?",
@@ -682,6 +682,24 @@
     "src": "assets/images/proof/eprops-blade-damage-closeup-800.webp",
     "alt": "Close view of visible propeller blade surface damage",
     "caption": "LCA work record · The close view shows the damaged surface at the blade edge, the kind of condition intake starts from."
+   },
+   {
+    "proof_id": "eprops-customs-spinner-documents",
+    "src": "assets/images/proof/eprops-customs-spinner-documents.webp",
+    "alt": "Propeller hub beside customs documents, private details masked",
+    "caption": "Hub and customs paperwork (details redacted)."
+   },
+   {
+    "proof_id": "eprops-return-tracker-blades",
+    "src": "assets/images/proof/eprops-return-tracker-blades.webp",
+    "alt": "Apple AirTag in a carton beside a sleeved propeller blade, return label details redacted",
+    "caption": "Apple AirTag packed with sleeved blades."
+   },
+   {
+    "proof_id": "eprops-spinner-return-paperwork",
+    "src": "assets/images/proof/eprops-spinner-return-paperwork.webp",
+    "alt": "Carbon spinner and carton, with private paperwork details masked",
+    "caption": "Carbon spinner, carton and return paperwork."
    },
    {
     "proof_id": "eprops-engineering-packet-fanout-1200-clean",

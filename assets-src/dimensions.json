@@ -658,5 +658,17 @@
  "images/eprops/factory/eprops-ppg-carbon.webp": [
   1200,
   800
+ ],
+ "images/proof/eprops-customs-spinner-documents.webp": [
+  900,
+  1200
+ ],
+ "images/proof/eprops-return-tracker-blades.webp": [
+  900,
+  1200
+ ],
+ "images/proof/eprops-spinner-return-paperwork.webp": [
+  900,
+  900
  ]
 }
