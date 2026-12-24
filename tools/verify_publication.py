@@ -13,7 +13,7 @@ from build_common import ROOT
 from cases import select_cases
 from editorial import select_editorial
 from datetime import date
-from notice_checks import check_notices, GEARBOX, SUPERSEDED, TURBO, SOURCE, CORRECTION
+from notice_checks import check_notices, GEARBOX, GEARBOX_SEARCH, SUPERSEDED, TURBO, SOURCE, CORRECTION
 from html import escape
 from publication import publication_errors
 
@@ -158,8 +158,8 @@ def notice_faults(root):
         for slug in ('rotax-gearbox-notice', 'owner-notices', 'updates'):
             fault('A1-01', slug+'.html', '>'+escape(GEARBOX)+'</p>', '>Wrong.</p>', 'missing Amendment 1a')
         for attr in ('name="description"', 'property="og:description"'):
-            start = attr + ' content="' + escape(GEARBOX)
-            fault('A1-01', 'rotax-gearbox-notice.html', start, attr+' content="Wrong', 'missing Amendment 1a')
+            start = attr + ' content="' + escape(GEARBOX_SEARCH)
+            fault('A1-01', 'rotax-gearbox-notice.html', start, attr+' content="Wrong', 'unexpected gearbox search description')
         for value, diagnostic in [(TURBO, 'A1-02 regulatory sentence'), (SOURCE, 'A1-02 source line'),
                                   (CORRECTION, 'adjacent A1-02 correction link')]:
             fault('A1-02', 'rotax-turbocharger-notice.html', value, 'Wrong', diagnostic)

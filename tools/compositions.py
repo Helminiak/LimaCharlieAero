@@ -1,6 +1,6 @@
 """Owner journeys, shared service composition, and proof placements."""
 from build_common import ROOT, E, safe_link
-from cases import STAGES, case_stories
+from cases import case_stories
 from intake import form
 
 def band(content, style=''):
@@ -49,6 +49,31 @@ def hero(p, key, images, actions):
     photo = images.figure(p['hero_id'],'hero',caption=p.get('hero_caption'),alt=p.get('hero_alt')) if p.get('hero_id') else ''
     return f'<section class="interior {("intake-hero" if key=="support-request" else "")}"><div class="container split"><div>{text}</div>{photo}</div></section>'
 
+def reviews(site):
+    """Real customer reviews only. Nothing renders until content/reviews.json has entries."""
+    rows = site.get('reviews', [])
+    if not rows:
+        if site.get('preview'):
+            return band('<h2>What owners say</h2><p class="review-slot">Space for real customer reviews. None are on file yet, so the live site shows nothing here.</p>')
+        return ''
+    items = ''.join(f'<blockquote class="review"><p>{E(r["text"])}</p><footer>{E(r["name"])}'
+                    + (f', {E(r["aircraft"])}' if r.get('aircraft') else '') + '</footer></blockquote>' for r in rows)
+    return band('<h2>What owners say</h2><div class="reviews">' + items + '</div>')
+
+def job_groups(groups, img):
+    rows = ''
+    for g in groups:
+        items = ''.join(f'<li>{E(i)}</li>' for i in g['items'])
+        rows += (f'<article class="job">{img.image(g["image"], "evidence")}<div><h3>{E(g["title"])}</h3><p>{E(g["text"])}</p>'
+                 f'<ul>{items}</ul>{links(g["links"])}</div></article>')
+    return '<div class="jobs">' + rows + '</div>'
+
+def photo_groups(groups, img):
+    out = ''
+    for title, subjects, captions in groups:
+        out += f'<h3>{E(title)}</h3><div class="proof-grid shop-photos">' + ''.join(img.figure(i, 'photo', caption=captions.get(i)) for i in subjects) + '</div>'
+    return out
+
 def home(p,site,img,actions,cases,notices):
     begin,end=p['heading'].split(', ',1)
     first=f'<div class="container hero-copy"><p class="eyebrow">KAKH · Gastonia, North Carolina</p><h1>{E(begin)}, <em>{E(end)}</em></h1><p class="lead">{E(p["intro"])}</p><div class="actions"><a class="button" href="/support-request">Request Service</a><a class="button secondary" href="tel:{site["phone"]}">Call {site["display_phone"]}</a></div></div>'
@@ -70,15 +95,20 @@ def home(p,site,img,actions,cases,notices):
     title,intro=p['problem'][:2]
     result+=band(f'<div class="intro"><h2>{E(title)}</h2><p>{E(intro)} <a href="/start-with-the-symptom">Start with the symptom</a></p></div><div class="tiles">{tiles}</div>')
     label,title,body=p['system']
-    result+='<section class="system-band">'+img.figure('aircraft-open-cowling-under-canopy-800','band')+f'<div><p class="eyebrow">{E(label)}</p><h2>{E(title)}</h2><p>{E(body)}</p>{chips(site["systems"])}<a href="/the-lima-charlie-aero-standard">How we work →</a></div></section>'
+    result+='<section class="system-band">'+img.figure('aircraft-open-cowling-under-canopy-800','band')+f'<div><p class="eyebrow">{E(label)}</p><h2>{E(title)}</h2><p>{E(body)}</p><a href="/the-lima-charlie-aero-standard">More on how we work</a></div></section>'
     title,intro=p['stories'] if cases else p['empty_stories']
-    work_link='Explore our work' if cases else 'See more of our work'
-    stories=case_stories(cases[:2],img.figure,True) if cases else gallery(p['proof'][:4],img)
-    result+=band(f'<div class="intro"><h2>{E(title)}</h2><p>{E(intro)}</p></div>{stories}<a href="/our-work">{work_link}</a>','sand')
+    work_link='See all our work' if cases else 'See more of our work'
+    chosen=[c for slug in p['story_slugs'] for c in cases if c['slug']==slug] or cases[:2]
+    vib=p['vibration']
+    pair=''.join(img.figure(i,'photo',caption=cap) for i,cap in vib['images'])
+    vibration=f'<article class="case-story"><div class="story"><div class="pair">{pair}</div><div><h3>{E(vib["title"])}</h3><p>{E(vib["text"])}</p><a href="/rotax-gearbox-propeller-vibration">Balancing and vibration</a></div></div></article>'
+    stories=case_stories(chosen[:1],img.figure,True)+vibration+case_stories(chosen[1:],img.figure,True) if cases else gallery(p['proof'][:4],img)
+    result+=band(f'<div class="intro"><h2>{E(title)}</h2><p>{E(intro)}</p></div>{stories}<h3 class="strip-title">From the shop</h3><div class="proof-grid shop-photos">'+''.join(img.figure(i,'photo') for i in p['shop_photos'])+f'</div><a class="button secondary" href="/our-work">{work_link}</a>','sand')
+    result+=reviews(site)
     result+=band('<h2>'+E(p['method'])+'</h2>'+step_list(p['steps']))
     if notices:result+=band(notices,'notice-section sand')
     label,title,body=p['founder']
-    result+=band('<div class="split">'+img.figure('proof-owner-joe-airfield','founder')+f'<div><p class="eyebrow">{E(label)}</p><h2>{E(title)}</h2><p>{E(body)}</p><a href="/the-lima-charlie-aero-standard">About the shop →</a></div></div>','sand')
+    result+=band('<div class="split">'+img.figure('proof-owner-joe-airfield','founder')+f'<div><p class="eyebrow">{E(label)}</p><h2>{E(title)}</h2><p>{E(body)}</p><a href="/the-lima-charlie-aero-standard">About the shop</a></div></div>','sand')
     title,line=p['final'];return result+band(f'<h2>{E(title)}</h2><p>{E(line)}</p>'+actions(),'final')
 
 def gallery(items,img):
@@ -112,14 +142,12 @@ def service_page(key,p,pages,site,img,actions,cases,notices,table):
             figs += (f'<figure class="evidence-figure"><figcaption><span class="fig-label">{sequence_labels[pid]}</span> '
                      f'{E(item.get("caption", ""))}</figcaption>{markup}</figure>')
         result += band(
-            '<h2>Documented gearbox inspection sequence</h2>'
-            '<p>The observed 912-series geared-engine chatter and dog-gear ramp contact/pocket wear are shown first: '
-            'FIG. 05 (the hero image above) and FIG. 04 document wear at the pocket/ramp edge; FIG. 03 preserves the '
-            'surrounding dog-gear condition for comparison; FIG. 06 shows measurement equipment, not damage. '
-            'This is a mechanism of concern where an equivalent dog-gear/ramp configuration is documented — not a '
-            'blanket 900-series diagnosis, compatibility statement or operating limit. Use the exact OEM documentation '
-            'for any maintenance or operating decision. The DynaVibe measurement example below is a separate '
-            'owner-attested record, not presented as the same event as these gearbox photographs.</p>'
+            '<h2>What gearbox wear looks like</h2>'
+            '<p>These photos are from one 912-series engine. FIG. 05 (above) and FIG. 04 show chatter wear at the edge of '
+            'the dog-gear pocket. FIG. 03 shows the surrounding gear for comparison. FIG. 06 is our balancing equipment. '
+            'Wear like this is worth looking for on engines with the same kind of gearbox, but one engine does not tell you '
+            'the condition of yours, and the manufacturer’s instructions set the limits. The balancing readings further '
+            'down are from a separate job.</p>'
             f'<div class="proof-grid">{figs}</div>')
         # Do not render the same sequence or hero image again in the later "From the work" gallery.
         p = {**p, 'proof': [i for i in p.get('proof', []) if i['proof_id'] not in sequence_ids and i['proof_id'] != p.get('hero_id')]}
@@ -132,7 +160,7 @@ def service_page(key,p,pages,site,img,actions,cases,notices,table):
     plan=model['layout']
     used={plan['situation'],plan['systems']}
     situation=sections[plan['situation']];systems=sections[plan['systems']]
-    result+=band('<div class="split text-split"><div><h2>Is this you?</h2>'+paragraph(situation,site)+'</div><div><h2>Aircraft &amp; systems involved</h2>'+chips(model['systems'])+paragraph(systems,site)+'</div></div>')
+    result+=band('<div class="split text-split"><div><h2>Is this you?</h2>'+paragraph(situation,site)+'</div><div><h2>What can be involved</h2>'+chips(model['systems'])+paragraph(systems,site)+'</div></div>')
     checklist=plan['checklist']
     if isinstance(checklist,int):
         check_section=sections[checklist]
@@ -147,7 +175,7 @@ def service_page(key,p,pages,site,img,actions,cases,notices,table):
     proof=p['proof']
     if key=='rotax-gearbox-propeller-vibration':
         pair=[i for i in proof if 'dynavibe-' in i['proof_id'] and ('good-' in i['proof_id'] or 'bad-' in i['proof_id'])]
-        result+=band('<h2>Measured, not guessed</h2><div class="pair">'+''.join(img.figure(i['proof_id'],caption=i['caption']) for i in pair)+'</div>')
+        result+=band('<h2>Measured before and after</h2><p>'+E(p['vibration_note'])+'</p><div class="pair">'+''.join(img.figure(i['proof_id'],caption=i['caption']) for i in pair)+'</div>')
         proof=[i for i in proof if i not in pair]
     if proof:
         result+=band('<h2>From the work</h2>'+gallery(proof[:4],img))
@@ -167,12 +195,13 @@ def showcase(key,p,pages,site,img,actions,cases,notices,table):
     if 'service' in p:return service_page(key,p,pages,site,img,actions,cases,notices,table)
     result=hero(p,key,img,actions)
     if key=='our-work':
-        legend='<ol class="legend">'+''.join(f'<li><b>{name}</b> {text}</li>' for name,text in STAGES.items())+'</ol>'
-        limits_title = 'What these cases do and don’t show' if cases else 'What these photographs show'
-        return result+band('<h2>How we document the work</h2>'+legend)+band(case_stories(cases,img.figure)+links([('/rotax-gearbox-propeller-vibration','Gearbox vibration measurements')]) if cases else '<h2>Evidence from the work</h2>'+gallery(pages['index']['proof'][:4],img)+links([('/rotax-installation-review','Installation review'),('/rotax-gearbox-propeller-vibration','Vibration measurements')]),'sand')+band('<aside class="limits"><h2>'+limits_title+'</h2><p>'+E(p['limits'])+'</p></aside>'+actions())
+        limits_title = 'Every aircraft is different' if cases else 'What these photographs show'
+        return result+band(case_stories(cases,img.figure)+links([('/rotax-gearbox-propeller-vibration','Gearbox vibration measurements')]) if cases else '<h2>Evidence from the work</h2>'+gallery(pages['index']['proof'][:4],img)+links([('/rotax-installation-review','Installation review'),('/rotax-gearbox-propeller-vibration','Vibration measurements')]),'sand')+band('<h2>More from the shop</h2>'+photo_groups(p['photo_groups'],img))+reviews(site)+band('<aside class="limits"><h2>'+limits_title+'</h2><p>'+E(p['limits'])+'</p></aside>'+actions())
     if key=='services':
-        rows=[(t['destination'],t['title'],t.get('index_image',t['image']),t['line']) for t in pages['index']['tiles']]
-        result+=band('<h2>Aircraft systems and service paths</h2>'+system_map(site))+band('<h2>Choose a starting point</h2>'+service_index(rows,img),'sand')
+        cost=p['cost']
+        result+=band('<h2>Jobs we do</h2>'+job_groups(p['groups'],img))
+        result+=band('<div class="split text-split"><div><h2>'+E(cost['title'])+'</h2></div><div>'+''.join(f'<p>{E(t)}</p>' for t in cost['paragraphs'])+links(cost['links'])+'</div></div>','sand')
+        result+=band('<h2>From the shop</h2>'+gallery(p['proof'],img))
     if key=='the-lima-charlie-aero-standard':
         result+=band('<h2>One aircraft, ten connected systems</h2>'+system_map(site))
         method=[(s['heading'][3:].capitalize(),s['text']) for s in p['sections'] if s['heading'][:1].isdigit()]
@@ -192,6 +221,6 @@ def showcase(key,p,pages,site,img,actions,cases,notices,table):
         elif len(p['sections'])>5:substantive.append(details(s,site,ident))
         else:substantive.append(f'<section id="{ident}"><h2>{E(s["heading"])}</h2>'+paragraph(s,site)+'</section>')
     if substantive:result+=band('<div class="prose">'+''.join(substantive)+'</div>')
-    if p.get('proof') and key!='the-lima-charlie-aero-standard':result+=band('<h2>From the work</h2>'+gallery(p['proof'],img),'sand')
+    if p.get('proof') and key not in ('the-lima-charlie-aero-standard','services'):result+=band('<h2>From the work</h2>'+gallery(p['proof'],img),'sand')
     if key in ['services','the-lima-charlie-aero-standard','contact']:result+=band(actions(p['topic']),'final')
     return result

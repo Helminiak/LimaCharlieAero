@@ -5,9 +5,9 @@
     "title": "ROTAX gearbox notice: check engine and gearbox identification",
     "summary": "FAA AD 2026-16-11 (effective August 28, 2026) applies to certified ROTAX 912 F2/F3/F4, 912 S2/S3/S4, 912 iSc2/iSc3 Sport and 914 F2/F3/F4 engines, and to 912 A1/A2/A3 engines installed on the aircraft models paired with them in the AD's Table 1 where the engine was part of that aircraft's type certification. In both cases it applies only if the installed propeller gearbox has a serial number listed in ROTAX ASB-2026-001R00. It does not apply to ASTM-standard 912 UL, ULS or iS Sport engines. Owners of those engines should check ROTAX ASB_A-2026-001R01 and the aircraft manufacturer's instructions for applicability. Check your engine model, gearbox serial number and aircraft against the official documents linked below.",
     "body": [
-      "The manufacturer document identifies suspect gearbox and engine serial numbers. Gearbox replacement history matters as well as the original engine identity.",
-      "Use the manufacturer document and its referenced certified-engine instructions to establish the action and timing for your installation. Contact Lima Charlie Aero with engine and gearbox identification if known, and relevant service history. Do not treat a website summary as a compliance determination.",
-      "Regulatory documents are separate from the ASTM/non-certified bulletin. FAA AD 2026-16-11 has specific certified-engine, aircraft and installed-gearbox criteria. EASA AD 2026-0170 identifies specified aircraft types. Use the applicable rule and aircraft records; these links do not establish a blanket obligation for every U.S. aircraft."
+      "Check the serial number on the gearbox that is fitted now, not just the engine. A gearbox may have been replaced since the engine was new.",
+      "If your engine is not a certified model, the FAA directive does not apply to it, but ROTAX ASB_A-2026-001R01 may. The aircraft manufacturer may have its own instructions as well.",
+      "Not sure? Send us the engine model, the engine and gearbox serial numbers and any gearbox history, and we will check them against the documents with you."
     ],
     "document": "ASB_A-2026-001R01",
     "issue_date": "2026-07-02",
@@ -24,7 +24,7 @@
     "last_modified": "2026-11-21",
     "last_review": "2026-11-21",
     "next_review": "2026-12-20",
-    "reviewer": "Codex: source document/content review; not an aircraft compliance or human maintenance signoff",
+    "reviewer": "",
     "owner_question": "Does the gearbox notice affect my aircraft?",
     "subject": "gearbox",
     "documents": [
@@ -75,6 +75,18 @@
       "not_verified": [
         "Restricted/subscription ROTAX documents and separate FAA/EASA authority indexes; check official sources before relying on this summary."
       ]
+    },
+    "source_note": "Checked against FAA AD 2026-16-11 and the ROTAX bulletins linked below on {last_review}.",
+    "search_description": "FAA AD 2026-16-11 requires a gearbox inspection on certain certified ROTAX 912 and 914 engines. Check which engines and serial numbers, and the deadline.",
+    "deadline": {
+      "title": "What the FAA directive requires, and by when",
+      "text": "A one-time visual inspection of the propeller gearbox on the engines it covers. The clock started on August 28, 2026:",
+      "items": [
+        "Engines with less than 25 hours time in service: before further flight.",
+        "Engines with 25 hours or more: within 5 hours time in service.",
+        "If the oil spray nozzle assembly or the M7X16 hexagon screws are missing, the gearbox must be replaced before further flight."
+      ],
+      "after": "If your engine is covered and your logbook doesn't show this inspection, call us or your mechanic before you fly."
     }
   },
   {

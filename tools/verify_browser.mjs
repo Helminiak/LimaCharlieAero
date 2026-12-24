@@ -48,18 +48,12 @@ try{
     check(await records.evaluateAll(all=>all.every(el=>!el.open)),'Mobile records collapsed');
     await page.setViewportSize({width:1024,height:900});
     await page.waitForFunction(()=>[...document.querySelectorAll('.case-record')].every(el=>el.open));
-    for (const route of ['/our-work','/']) {
-     await page.goto(server.url+route);
-     const rails=await page.locator('.stage-rail').evaluateAll(list=>list.map(rail=>{
-      const panel=rail.closest('.case-panel');
-      return [...rail.children].every(step=>{
-       const style=getComputedStyle(step);
-       if (panel) return style.backgroundColor===(step.matches('.done')?'rgb(255, 255, 255)':'rgba(0, 0, 0, 0)');
-       return step.matches('.done')?style.backgroundColor!== 'rgb(255, 255, 255)':style.backgroundColor==='rgb(255, 255, 255)';
-      });
-     }));
-     check(rails.length && rails.every(Boolean),'Stage fills on '+route);
-    }
+    // The numbered progress dots were replaced by plain wording. Unfinished work must still say so.
+    const shown=models.filter(c=>root==='dist-preview'||c.state==='published');
+    const open=c=>c.stages.filter(stage=>stage.status==='pending').length;
+    await page.goto(server.url+'/our-work');
+    check(await page.locator('.case-intro .pill.pending').count()===shown.filter(open).length,'Every unfinished job is marked unfinished');
+    check(await page.locator('.case-stages h3',{hasText:'(still open)'}).count()===shown.reduce((sum,c)=>sum+c.stages.slice(1).filter(stage=>stage.status==='pending').length,0),'Every open step is labelled');
     await page.goto(server.url+'/our-work');
     await records.first().locator('summary').focus();
     await page.keyboard.press('Enter');
