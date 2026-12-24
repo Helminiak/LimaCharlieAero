@@ -8,6 +8,8 @@ from lxml import html
 ADDENDUM = (Path(__file__).resolve().parents[1] / 'docs/redesign/REVIEW_RESOLUTION_ADDENDUM_1.md').read_text()
 AMENDMENT = ADDENDUM.split('## Amendment 1a')[1]
 GEARBOX = re.search(r'^"(FAA AD .+)"$', AMENDMENT, re.M)[1]
+GEARBOX_SEARCH = ('FAA AD 2026-16-11 requires a gearbox inspection on certain certified ROTAX 912 and 914 engines. '
+                  'Check which engines and serial numbers, and the deadline.')
 SUPERSEDED = re.findall(r'phrase "([^"]+)"', AMENDMENT)
 TURBO = re.search(r'Regulatory sentence: "(.*)"', ADDENDUM)[1]
 SOURCE = re.search(r'Source line: "(.*)"', ADDENDUM)[1]
@@ -28,8 +30,10 @@ def check_notices(root):
     for slug in ('rotax-gearbox-notice', 'owner-notices', 'updates'):
         doc = html.parse(root / (slug + '.html'))
         if slug == 'rotax-gearbox-notice':
-            selectors = ['//main//p[@class="lead"]', '//meta[@name="description"]/@content',
-                         '//meta[@property="og:description"]/@content']
+            selectors = ['//main//p[@class="lead"]']
+            for selector in ('//meta[@name="description"]/@content', '//meta[@property="og:description"]/@content'):
+                if doc.xpath(f'string({selector})') != GEARBOX_SEARCH:
+                    raise ValueError(f'{slug}: unexpected gearbox search description in {selector}')
         else:
             selectors = ['//article[.//a[@href="/rotax-gearbox-notice"]]/p[2]']
         for selector in selectors:

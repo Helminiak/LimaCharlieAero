@@ -18,10 +18,12 @@ if(form){
  const query=new URLSearchParams(location.search),requested=query.get('topic')||query.get('need')||query.get('need_type')||(query.get('request')==='rotax-asb-review'?'notice':'');
  const market=form.elements.namedItem('eprops_market'),info=document.querySelector('#topic-prefill');
  const marketLabels={'overview':'E-PROPS overview','light-sport':'Light Sport','gyroplanes':'Gyroplanes','ultralights':'Ultralights','paramotors':'Paramotors / Powered paragliding','experimental':'Experimental','specialized':'Specialized','warranty':'Warranty work','engineering':'Engineering & Technology'};
+ const marketField=market&&market.closest('.field');
  const renderContext=()=>{
+  if(marketField)marketField.hidden=topic.value!=='eprops';
   const parts=[];
   if(topic.value)parts.push('Selected topic: '+topic.selectedOptions[0].textContent+'. You can change it below.');
-  if(topic.value==='eprops' && market && market.value && Object.hasOwn(marketLabels,market.value))parts.push('Market context: '+marketLabels[market.value]+'. You can change it below.');
+  if(topic.value==='eprops' && market && market.value && Object.hasOwn(marketLabels,market.value))parts.push('Flying: '+marketLabels[market.value]+'. You can change it below.');
   info.hidden=!parts.length;info.textContent=parts.join(' ');
  };
  if(requested){const value=topics.has(requested)?requested:(Object.hasOwn(legacy,requested)?legacy[requested]:null);if(topics.has(value))topic.value=value;}

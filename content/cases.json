@@ -1,7 +1,7 @@
 [
   {
     "slug": "sting-mount",
-    "title": "TL-2000 Sting Sport: engine-mount crack, repair or replace",
+    "title": "TL-2000 Sting: a cracked engine mount",
     "state": "published",
     "status": "Completed · repair inspected and confirmed by the aircraft designer",
     "sources": [
@@ -13,7 +13,7 @@
       {
         "name": "Problem",
         "status": "done",
-        "text": "A crack was found at a joint of the steel-tube engine mount.",
+        "text": "A crack turned up at a joint in the steel-tube engine mount.",
         "evidence": []
       },
       {
@@ -65,11 +65,12 @@
       }
     ],
     "limits": "Repair data and acceptance are specific to this aircraft and this finding.",
-    "owner_confirmation": true
+    "owner_confirmation": true,
+    "status_label": "Finished. Repair inspected, and confirmed by the aircraft designer."
   },
   {
     "slug": "sling-propeller",
-    "title": "Sling 2 / ROTAX 912 iS: qualifying an E-PROPS propeller with the airframe manufacturer",
+    "title": "Sling 2: asking the factory to approve a different propeller",
     "state": "published",
     "status": "Engineering and manufacturer coordination substantially complete · awaiting Sling Aircraft manufacturer testing in South Africa · final approval pending",
     "sources": [
@@ -80,7 +81,7 @@
       {
         "name": "Problem",
         "status": "done",
-        "text": "An owner wants an E-PROPS propeller on a Sling 2 with a ROTAX 912 iS. The airframe manufacturer's position decides whether that is an approved configuration.",
+        "text": "An owner wants an E-PROPS propeller on a Sling 2 with a ROTAX 912 iS. Whether that is allowed is up to Sling, so we took the question to them.",
         "evidence": []
       },
       {
@@ -120,11 +121,12 @@
         "evidence": []
       }
     ],
-    "owner_confirmation": true
+    "owner_confirmation": true,
+    "status_label": "Waiting on factory testing in South Africa. Not approved yet."
   },
   {
     "slug": "sting-propeller",
-    "title": "TL-2000 Sting Sport / ROTAX 912: E-PROPS DURANDAL-3 engineering and installation control",
+    "title": "TL-2000 Sting: planning an E-PROPS propeller installation",
     "state": "published",
     "status": "Propeller-manufacturer engineering complete · installation and verification controlled by checklist",
     "sources": [
@@ -135,7 +137,7 @@
       {
         "name": "Problem",
         "status": "done",
-        "text": "Fit an E-PROPS DURANDAL-3 to a specific TL-2000 / ROTAX 912 configuration with a controlled, documented process.",
+        "text": "Fitting an E-PROPS DURANDAL-3 to a TL-2000 with a ROTAX 912, with every step planned and written down.",
         "evidence": []
       },
       {
@@ -179,11 +181,12 @@
         "evidence": []
       }
     ],
-    "owner_confirmation": true
+    "owner_confirmation": true,
+    "status_label": "Engineering finished. Installation and checks still open."
   },
   {
     "slug": "ranger-fuel",
-    "title": "Vashon Ranger R7 / Continental O-200-D: manufacturer-coordinated fuel evaluation",
+    "title": "Vashon Ranger: can it use automotive fuel?",
     "state": "published",
     "status": "Evaluation submitted September 2026 · manufacturer disposition pending",
     "sources": [
@@ -194,7 +197,7 @@
       {
         "name": "Problem",
         "status": "done",
-        "text": "An owner asked whether a controlled-specification automotive gasoline could be used in a Vashon Ranger R7 with a Continental O-200-D.",
+        "text": "An owner asked whether a Vashon Ranger R7 with a Continental O-200-D could use a specific grade of automotive gasoline.",
         "evidence": []
       },
       {
@@ -234,11 +237,12 @@
         "evidence": []
       }
     ],
-    "owner_confirmation": true
+    "owner_confirmation": true,
+    "status_label": "Waiting on an answer from the manufacturers."
   },
   {
     "slug": "searey-evaluation",
-    "title": "SeaRey (2002): return-to-service systems evaluation",
+    "title": "SeaRey amphibian: back to service after years on the ground",
     "state": "published",
     "status": "Evaluation plan complete · inspection findings not yet reported",
     "sources": [
@@ -249,7 +253,7 @@
       {
         "name": "Problem",
         "status": "done",
-        "text": "An amphibian returning to service after downtime: more than a routine annual or an engine-only check.",
+        "text": "This SeaRey had been sitting since 2020. Bringing an amphibian back takes more than a routine annual or an engine check.",
         "evidence": []
       },
       {
@@ -289,7 +293,8 @@
         "evidence": []
       }
     ],
-    "owner_confirmation": true
+    "owner_confirmation": true,
+    "status_label": "Plan finished. Inspection findings not reported yet."
   },
   {
     "slug": "ctsw-forensic",
@@ -301,7 +306,7 @@
         "name": "Problem",
         "evidence": [],
         "status": "done",
-        "text": "An aircraft whose maintenance claims could not be taken at face value: records had to be reconciled with the aircraft before any release decision."
+        "text": "The maintenance claims for this aircraft couldn't be taken at face value. The logbooks had to be checked against the airplane before anyone could decide whether to return it to service."
       },
       {
         "name": "Configuration",
@@ -343,6 +348,7 @@
     "state": "published",
     "status": "Records audit and return-to-service plan complete · physical inspection gates pending",
     "owner_confirmation": true,
-    "title": "Flight Design CTSW / ROTAX 912: forensic records audit against as-found condition"
+    "title": "Flight Design CTSW: when the logbooks don't match the airplane",
+    "status_label": "Records audit finished. Physical inspection still open."
   }
 ]

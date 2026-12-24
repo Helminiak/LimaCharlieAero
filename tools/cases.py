@@ -13,6 +13,17 @@ STAGES = {
     'Documentation': 'The record retained for the aircraft.',
 }
 
+# Headings an owner reads; the stage names above stay the validated data model.
+STAGE_LABELS = {
+    'Problem': 'The problem',
+    'Configuration': 'The aircraft',
+    'Evidence': 'What we had to go on',
+    'Evaluation': 'How we looked at it',
+    'Action': 'What we did',
+    'Verification': 'How it gets checked',
+    'Documentation': 'What goes in the records',
+}
+
 def select_cases(records, subjects, preview):
     selected, slugs = [], set()
     for case in records:
@@ -58,7 +69,7 @@ def ribbon(case):
 
 def pill(case):
     pending = any(s['status']=='pending' for s in case['stages'])
-    return f'<span class="pill {"pending" if pending else "done"}">{E(case["status"])}</span>'
+    return f'<span class="pill {"pending" if pending else "done"}">{E(case.get("status_label") or case["status"])}</span>'
 
 def stage_rail(stages):
     dots = []
@@ -85,12 +96,12 @@ def case_stories(cases, figure, compact=False):
             mosaic = ''.join(figure(i, 'mosaic') for i in photos)
             if mosaic:
                 visual = f'<div class="pics">{mosaic}</div>'
-                summary = head + rail
+                summary = head
             else:
-                visual = f'<div class="case-panel">{pill(case)}{rail}</div>'
-                summary = ribbon(case) + heading
-            link = f'<a href="/our-work#{slug}">Read the case</a>'
-            body = f'<div class="story">{visual}<div>{summary}{problem}{link}</div></div>'
+                visual = ''
+                summary = head
+            link = f'<a href="/our-work#{slug}">Read what happened</a>'
+            body = f'<div class="story{"" if visual else " text-only"}">{visual}<div>{summary}{problem}{link}</div></div>'
         else:
             strip_ids = images[:2]
             strip = ''.join(figure(i, 'case') for i in strip_ids)
@@ -98,18 +109,18 @@ def case_stories(cases, figure, compact=False):
             evidence = []
             for n, stage in enumerate(stages[1:], 1):
                 stage_id = f'{slug}-{n}'
-                sections.append(f'<section id="{stage_id}"><h3>{stage["name"]} · {stage["status"]}</h3>'
+                sections.append(f'<section id="{stage_id}"><h3>{STAGE_LABELS[stage["name"]]}{" (still open)" if stage["status"] == "pending" else ""}</h3>'
                                 f'<p>{E(stage["text"])}</p></section>')
             for stage in stages:
                 for subject in stage['evidence']:
                     if subject not in strip_ids:
-                        evidence.append(figure(subject, 'case', stage_label=stage['name']))
+                        evidence.append(figure(subject, 'case', stage_label=STAGE_LABELS[stage['name']]))
             limits = ''
             if case.get('limits'):
-                limits = f'<aside class="limits"><b>What this does and does not show</b><p>{E(case["limits"])}</p></aside>'
-            body = (f'<div class="case-intro"><div>{head}</div><div>{rail}<h3>Problem</h3>{problem}</div></div>'
+                limits = f'<aside class="limits"><b>Good to know</b><p>{E(case["limits"])}</p></aside>'
+            body = (f'<div class="case-intro"><div>{head}</div><div><h3>The problem</h3>{problem}</div></div>'
                     + f'<div class="case-strip">{strip}</div>'
-                    + '<details class="case-record"><summary>Full case record</summary>'
+                    + '<details class="case-record"><summary>Read the full job</summary>'
                     + '<div class="case-stages">' + ''.join(sections) + '</div>'
                     + '<div class="case-evidence">' + ''.join(evidence) + '</div>' + limits + '</details>')
         blocks.append(f'<article id="{slug}" class="case-story">{body}</article>')

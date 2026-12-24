@@ -334,3 +334,15 @@ textarea { min-height: 100px; }
 @media(min-width:900px) {
  .update-card:has(figure) { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 28px; }
 }
+
+/* Owner-first pages: jobs, shop photos, reviews and notice deadlines */
+.jobs { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,340px),1fr)); gap: 40px 32px; margin-top: 32px; }
+.job img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: var(--radius); margin-bottom: 16px; }
+.job ul { margin: 0 0 12px; }
+.shop-photos img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; }
+.shop-photos + h3,.strip-title { margin-top: 40px; }
+.pair .photo-figure img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; }
+.story.text-only { grid-template-columns: minmax(0,68ch); }
+.deadline { margin-bottom: 32px; padding: 24px; background: #fff3d7; border-radius: var(--radius); }
+.deadline h2 { font-size: 1.6rem; }
+.notice-hub .cards + h3 { margin-top: 32px; }

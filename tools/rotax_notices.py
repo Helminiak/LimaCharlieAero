@@ -6,7 +6,7 @@ from build_common import E, safe_link
 
 IRMT = 'https://rotaxirmt.com/irmt-place/7534'
 LIBRARY = 'https://rotax.my.salesforce-sites.com/DocumentsSearch'
-CTA = '<a class="button" href="/support-request?topic=notice">Request Applicability Review</a>'
+CTA = '<a class="button" href="/support-request?topic=notice">Ask us to check yours</a>'
 SEVERITIES = ('safety','routine','optional')
 OFFICIAL = {'rotax.my.salesforce-sites.com','www.flyrotax.com','www.govinfo.gov','www.federalregister.gov'}
 
@@ -56,7 +56,7 @@ def cards(records, images):
         category=r['rotax_category'].title()+' (ROTAX)'
         labels=[*r['engine_families'],category,('FAA AD '+ad['number']+' · certified engines') if ad else 'No FAA AD']
         badges=''.join('<span>'+E(v)+'</span>' for v in labels)
-        photo=images.figure(r['photo'],'notice',caption='Oil type is one of the records this bulletin depends on.') if r.get('photo') else ''
+        photo=images.figure(r['photo'],'notice',caption='Oil history is one of the things this bulletin depends on.') if r.get('photo') else ''
         flag='<b class="safety-label">Safety · FAA AD in effect</b>' if ad else ''
         parts.append(f'<article class="update-card" data-featured="{E(r["subject"])}">{photo}<div>{flag}'
                      f'<p class="meta"><time datetime="{r["issue_date"]}">{date_label(r["issue_date"])}</time></p>'
@@ -78,7 +78,7 @@ def home_module(records,images):
 def hub(records,images,card,references=None):
     active=[r for r in records if r['status']=='ad_in_effect']
     body=cards(records,images)+'<section id="in-effect"><h2>Airworthiness directives in effect</h2><div class="cards">'
-    body+=''.join(card(r,'FAA AD '+r['faa_ad']['number']+' · AD in effect') for r in active)+'</div></section><section><h2>Reference archive</h2>'
+    body+=''.join(card(r,'FAA AD '+r['faa_ad']['number']+' · AD in effect') for r in active)+'</div><h3>Also check</h3><p><a href="https://www.federalregister.gov/documents/2025/07/22/2025-13796/airworthiness-directives-brp-rotax-gmbh-and-co-kg-formerly-brp-powertrain-gmbh-and-co-kg-and">FAA AD 2025-15-03</a> (effective August 6, 2025) covers certified 912 iSc2 Sport, 912 iSc3 Sport, 915 iSc2 C24 and 915 iSc3 C24 engines. It calls for a battery-backup check before each flight and a one-time oil spray nozzle inspection.</p><p>Older directives still apply too. You can <a href="https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=rotax&amp;order=newest">search the Federal Register for ROTAX rules</a>, newest first.</p></section><section><h2>Reference archive</h2>'
     body+='<div class="table-wrap" tabindex="0" role="region" aria-label="ROTAX bulletin archive"><table><thead><tr>'
     body+=''.join('<th scope="col">'+label+'</th>' for label in ('Document','Rev/issued','Engines','Category','Status','Source checked'))+'</tr></thead><tbody>'
     for r in sorted(records,key=lambda x:x['issue_date'],reverse=True):
@@ -86,22 +86,15 @@ def hub(records,images,card,references=None):
         for d in r['documents']:
             ad=r['faa_ad'] if d['variant']=='certified' else None
             status=('AD in effect · FAA AD '+ad['number']+' (certified)') if ad and r['status']=='ad_in_effect' else r['state'].title() if r['state']!='published' else 'Current bulletin'
-            if sc:
-                checked=('<strong>'+E(date_label(sc['checked_on']))+' check · partial</strong>'
-                         '<br>Linked official documents retrieved/compared; public all-document English index enumerated separately; restricted/authority sources not checked.'
-                         '<br><small>Prior review '+E(date_label(r['source_verified']))+' retained (original issue date preserved)</small>')
-            else:
-                checked=E(r['source_verified'])
+            checked=E(date_label(sc['checked_on'] if sc else r['source_verified']))
             body+='<tr><th scope="row">'+doc_link(d)+f'<br><a href="/{E(r["slug"])}">Owner notice</a></th>'
             body+=''.join('<td>'+E(v)+'</td>' for v in (d['revision']+' · '+date_label(d['issue_date']),d['engines'],r['rotax_category'].title(),status))+ '<td>'+checked+'</td></tr>'
     for ref in references or []:
-        ref_checked=('<strong>'+E(date_label(ref['checked_on']))+' check</strong>'
-                     '<br>'+E(ref['source_check'])
-                     +'<br><small>'+E(ref['source_check_note'])+' · PDF '+format(ref['bytes'],',')+' bytes · SHA-256 <code>'+E(ref['sha256'])+'</code></small>')
+        ref_checked=E(date_label(ref['checked_on']))
         ref_rev=E(ref['revision'])+'<br>Document dated '+E(date_label(ref['document_date']))+'<br>Catalog listed '+E(date_label(ref['catalog_date']))
         body+='<tr><th scope="row"><a href="'+safe_link(ref['url'])+'">'+E(ref['document'])+' (PDF)</a><br><small>'+E(ref['kind'])+'</small></th>'
         body+=''.join('<td>'+v+'</td>' for v in (ref_rev,E(ref['engines'])+' · part '+E(ref['part_number'])+' · '+str(ref['pages'])+' pp','Manual revision (not AD/SB)','Manual reference — link only'))+'<td>'+ref_checked+'</td></tr>'
-    return body+'</tbody></table></div><p class="source-note">Per-source check 18 December 2026: the directly linked ROTAX PDFs and FAA/EASA records listed on each notice were retrieved and compared; those notice checks remain partial for restricted (for example subscription/Veryon) documents and separate FAA/EASA authority indexes. The complete public ROTAX all-engine/all-document English result index was enumerated on 18 December 2026: 626 primary records plus 11 related dated rows; the only entry after 10 November 2026 was MML-916 i A/C24 Edition 0 Rev 3 (catalog listed 16 December 2026; document dated 1 December 2026). A separate ASB/SB/SI/SL public result returned 494 records (216 SB-only) with no post-10 November service bulletin in that catalog; no new FAA or EASA airworthiness directive is asserted because authority indexes were not queried. Original revision/issue dates and the prior 21 November 2026 review dates are retained. This is not an aircraft compliance determination. Search the <a href="'+LIBRARY+'">ROTAX publication library</a> for other bulletins.</p></section>'
+    return body+'</tbody></table></div><p class="source-note">“Checked” is the day we last compared the linked documents. Restricted ROTAX documents are not included, so check with ROTAX and the FAA before relying on this list. You can search the <a href="'+LIBRARY+'">ROTAX publication library</a> yourself.</p></section>'
 
 def detail(r,meta,review):
     ad=r['faa_ad']; regulatory=''.join('<p>'+E(v)+'</p>' for v in r['body'])
