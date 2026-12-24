@@ -14,12 +14,20 @@ def check_engine_family_photos(root):
             if any(subject in ref for ref in references):
                 raise ValueError(f'Wrong engine family photo on {page}: {subject}')
 
+HOME_CROPS = [(640, '(max-width:640px)'), (1024, '(640px < width <= 1024px)'), (1600, '(width > 1024px)')]
+
+def home_preloads(assets):
+    return ''.join(f'<link rel="preload" as="image" type="image/avif" media="{E(media)}" '
+                   f'href="{assets[f"hero-{width}.avif"]}" fetchpriority="high">'
+                   for width, media in HOME_CROPS)
+
 class Images:
     def __init__(self, registry, assets, dimensions, asset_bytes):
         self.registry = registry
         self.assets = assets
         self.dimensions = dimensions
         self.asset_bytes = asset_bytes
+        self.number = 0
 
     def image(self, subject, role, alt=None, eager=False, caption=None):
         record = self.registry[subject]
@@ -36,10 +44,10 @@ class Images:
             mobile = [item for item in candidates if self.asset_bytes[item[1]] <= 75_000]
             if not mobile:
                 raise ValueError('Missing mobile hero within 75 KB: ' + subject)
-        sizes = {'thumbnail':'76px','tile':'(max-width:560px) 46vw, (max-width:1020px) 50vw, 620px','mosaic':'(max-width:760px) 65vw, 420px','lead':'(max-width:759px) 100vw, 56vw','photo':'(max-width:760px) 46vw, 380px','wide':'(max-width:760px) 94vw, 33vw','hero':'(max-width:759px) calc(100vw - 2 * clamp(16px, 4vw, 48px)), (max-width:1240px) 44vw, 536px'}.get(role,'(max-width:760px) 94vw, 460px')
+        sizes = {'thumbnail':'76px','tile':'(max-width:560px) 46vw, (max-width:1020px) 50vw, 620px','mosaic':'(max-width:760px) 65vw, 420px','hero':'(max-width:759px) calc(100vw - 2 * clamp(16px, 4vw, 48px)), (max-width:1240px) 44vw, 536px'}.get(role,'(max-width:760px) 94vw, 460px')
         if role == 'evidence':
             sizes = '(max-width:560px) 46vw, (max-width:760px) 94vw, 460px'
-        if role not in {'hero', 'thumbnail', 'lead'}:
+        if role not in {'hero', 'thumbnail'}:
             sizes = 'auto, ' + sizes
         priority = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
         alt = record['alt'] if alt is None else alt
@@ -53,6 +61,9 @@ class Images:
         caption = caption or self.registry[subject]['caption']
         img = self.image(subject,role,alt,role=='hero',caption)
         label = ''
+        if role in {'case', 'evidence'}:
+            self.number += 1
+            label = f'<span class="fig-label">FIG. {self.number:02d}</span> '
         if stage_label:
             label += E(stage_label) + ' · '
         natural = ' natural' if self.registry[subject].get('natural_hero') else ''
@@ -62,3 +73,10 @@ class Images:
             source_width = self.dimensions[self.registry[subject]['asset'].removeprefix('assets/')][0]
             img = f'<a class="document-link" style="max-width:{source_width}px" href="{original}" aria-label="Open full size: {E(caption)}">{img}<span>Open full size</span></a>'
         return f'<figure class="{role}-figure{natural}">{img}<figcaption>{label}{E(caption)}</figcaption></figure>'
+
+    def home_picture(self, subject):
+        sources = []
+        for width, media in HOME_CROPS:
+            for fmt in ['avif','webp']:
+                sources.append(f'<source media="{E(media)}" type="image/{fmt}" srcset="{self.assets[f"hero-{width}.{fmt}"]}">')
+        return '<picture class="backdrop">'+''.join(sources)+f'<img src="{self.assets["hero-1600.webp"]}" width="1600" height="900" data-subject="{subject}" data-purpose="backdrop" data-caption="ROTAX engine photograph behind the shop introduction." fetchpriority="high" alt=""></picture>'

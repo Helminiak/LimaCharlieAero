@@ -1,6 +1,6 @@
 from build_common import *
 from compositions import showcase
-from image_layouts import Images
+from image_layouts import Images, home_preloads
 from build_assets import SOCIAL
 import rotax_notices
 from metadata import page_schema
@@ -65,7 +65,7 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
         if any(r.get('status')=='ad_in_effect' for r in published):
             notice = '<div class="notice-bar"><div class="container">'+E(site['notice_bar'])+' <a href="/owner-notices#in-effect">Check applicability</a></div></div>'
         case_styles = '<style>' + (ROOT/'templates/case-records.css').read_text() + '</style>' if key=='our-work' else ''
-        font_preload = ''.join(f'<link rel="preload" as="font" type="font/woff2" href="{E(amap[f"assets/fonts/{face}.woff2"])}" crossorigin>' for face in ('barlow-semi-condensed-700', 'barlow-400'))
+        font_preload = '<link rel="preload" as="font" type="font/woff2" href="' + E(amap['assets/fonts/archivo-latin.woff2']) + '" crossorigin>'
         if key in ('index', 'e-props-dealer-support'):
             built_css = (out / amap['css'].lstrip('/')).read_text(encoding='utf-8').replace('url("fonts/', 'url("/assets/fonts/')
             css_tag = '<style>' + built_css + '</style>'
@@ -77,7 +77,7 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
         if key == 'e-props-engineering':
             page_script = '<script>' + (ROOT/'templates/eprops-compare.js').read_text(encoding='utf-8') + '</script>'
             case_styles += '<style>' + (ROOT/'templates/eprops-engineering.css').read_text(encoding='utf-8') + '</style>'
-        markup = template.substitute(font_preload=font_preload, css_tag=css_tag, case_styles=case_styles, page_script=page_script, image_preload=(eprops_hub_preload() if key=='e-props-dealer-support' else ''), menu_js=(ROOT/'templates/menu.js').read_text(), title=E(p['title']),
+        markup = template.substitute(font_preload=font_preload, css_tag=css_tag, case_styles=case_styles, page_script=page_script, image_preload=home_preloads(amap) if key=='index' else (eprops_hub_preload() if key=='e-props-dealer-support' else ''), menu_js=(ROOT/'templates/menu.js').read_text(), title=E(p['title']),
                     description=E(p['description']), canonical=E(canonical), robots=robots, ogtype=kind,
                     social=social, social_alt=E(registry[SOCIAL[family]]['alt']), css=amap['css'], js=amap['js'],
                     schema=json.dumps(data,ensure_ascii=False).replace('<',r'\u003c'), wordmark=amap['header-wordmark'],
@@ -125,7 +125,7 @@ def render_site(out, site, pages, public, published, amap, metadata, registry, c
             dl = r['deadline']
             deadline = f'<section class="deadline"><h2>{E(dl["title"])}</h2><p>{E(dl["text"])}</p><ul>' + ''.join(f'<li>{E(x)}</li>' for x in dl['items']) + f'</ul><p><strong>{E(dl["after"])}</strong></p></section>'
         sources = '<h2>Official source documents</h2><ul class="source-list">' + ''.join((f'''<li><a href="{safe_link(u)}">{('Manufacturer document: ' + E(r.get('document', '')) if i == 0 else 'ROTAX technical documentation portal' if 'technical-documentation' in u else ('FAA AD 2026-22-03 — official rule' if '2026-22307' in u else 'FAA AD 2026-16-11 — official rule') if 'govinfo.gov' in u else 'FAA AD 2026-04-02 — official rule' if '2026-04280' in u else 'ROTAX bulletin for non-certified engines: ASB-915 i-021iS / ASB-916 i-009iS' if '068Mm00000QNpR6IAL' in u else 'Federal Register correction to FAA AD 2026-22-03' if '/C1-2026-22307/' in u else 'EASA AD 2026-0170 — official record' if 'ad.easa.europa.eu' in u else 'Swiss FOCA advisory (English)' if '/en/update-zu-stoerungen' in u else 'Swiss FOCA SAND 2024-003 (German page)' if 'foca-sand-2024-003' in u else urlparse(u).netloc)}</a></li>''' for i, u in enumerate(r['sources']))) + '</ul>' if r['sources'] else ''
-        body = '<section class="hero"><div class="container"><p class="kicker">' + ('Owner notice' if r['type'] == 'notice' else 'External safety advisory' if r['type'] == 'advisory' else 'Owner answer') + '</p><h1>' + E(r['title']) + '</h1><p class="lead">' + E(r['summary']) + '</p></div></section><section class="section"><div class="container prose">' + state + deadline + meta + doc + ''.join(('<p>' + E(t) + '</p>' for t in r['body'])) + sources + actions(r.get('topic', 'unsure')) + '<a href="/updates">All owner answers and updates</a></div></section>'
+        body = '<section class="hero"><div class="container"><p class="eyebrow">' + ('Owner notice' if r['type'] == 'notice' else 'External safety advisory' if r['type'] == 'advisory' else 'Owner answer') + '</p><h1>' + E(r['title']) + '</h1><p class="lead">' + E(r['summary']) + '</p></div></section><section class="section"><div class="container prose">' + state + deadline + meta + doc + ''.join(('<p>' + E(t) + '</p>' for t in r['body'])) + sources + actions(r.get('topic', 'unsure')) + '<a href="/updates">All owner answers and updates</a></div></section>'
         if r.get('change'):
             hero = body.split('</section>',1)[0]+'</section>'
             body = hero+'<section class="section"><div class="container prose">'+state+rotax_notices.detail(r,meta,review)+'<p><a href="/owner-notices">All ROTAX notices</a></p></div></section>'

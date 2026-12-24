@@ -417,9 +417,3 @@
 
 /* P11 accessibility: amber labels belong on dark panels; use a darker brand accent on white cards. */
 .ep3-sand .ep3-range-card .ep3-kind { color:#8b4308; }
-
-/* Match the plainer site style */
-.ep3 h1 em { color: inherit; }
-.ep3-eyebrow { letter-spacing: 0; text-transform: none; font-size: 1rem; font-weight: 600; }
-.ep3-btn { border-radius: 3px; }
-.ep3-btn-hot { box-shadow: none; }

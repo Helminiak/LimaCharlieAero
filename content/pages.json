@@ -2048,9 +2048,9 @@
   },
   "index": {
     "title": "Light-Sport Aircraft Maintenance & ROTAX Service, Gastonia NC",
-    "heading": "Light-sport aircraft maintenance in Gastonia, NC",
+    "heading": "Light-sport & experimental aircraft, worked as a complete system.",
     "description": "Light-sport and experimental aircraft maintenance at Gastonia (KAKH), near Charlotte. ROTAX service, inspections, prebuys, E-PROPS propellers and avionics.",
-    "intro": "ROTAX service, inspections, propeller balancing, prebuys and electrical work, at Gastonia Municipal Airport (KAKH), just west of Charlotte.",
+    "intro": "Inspections, ROTAX service, propellers, prebuys and electrical work at Gastonia Municipal Airport, just west of Charlotte.",
     "sections": [],
     "images": [
       {
@@ -2105,7 +2105,7 @@
         "title": "ROTAX service & troubleshooting",
         "line": "912, 914, 915 and 916: rough running, fuel pressure, cooling, ignition, five-year rubber.",
         "destination": "/rotax-engine-systems-support",
-        "image": "rotax-rubber-hose-routing-overview-1000",
+        "image": "rotax-installed-hoses-overview",
         "index_image": "rotax-engine-installed-green-covers"
       },
       {
@@ -2140,14 +2140,15 @@
       }
     ],
     "trust": [
-      "ROTAX: 912, 914, 915 and 916",
-      "ROTAX iRMT: 9 Series Service listing",
+      "ROTAX 9-Series: 912 · 914 · 915 · 916",
+      "ROTAX iRMT: 9 Series service & maintenance",
+      "E-PROPS dealer: Fitment, installation, balance",
       "FAA LSRM-A: Light-sport repairman, maintenance",
-      "E-PROPS: Dealer"
+      "By appointment: Gastonia & the Charlotte region"
     ],
     "problem": [
-      "What do you need?",
-      "If you're not sure, tell us what changed or what's due. You don't need a diagnosis."
+      "Something wrong, or something due?",
+      "Call, text or send a note. You don't need a diagnosis, an engine model or a tail number to start."
     ],
     "system": [
       "How we work",
@@ -2161,36 +2162,34 @@
     "method": "How it works",
     "steps": [
       [
-        "Tell us what is going on",
+        "Tell us what's going on.",
         "The aircraft, where it is, and what changed or what's due. We answer as fast as we can."
       ],
       [
-        "We agree on the job",
+        "We agree on the job.",
         "We look at the records, then agree on the work, the estimate and a date with you before we start."
       ],
       [
-        "You get it in writing",
+        "You get it in writing.",
         "Findings, measurements and a logbook entry the next mechanic can follow."
       ]
     ],
     "founder": [
-      "",
-      "Started by an owner who got a surprise",
+      "Who does the work",
+      "Started by an owner who got a surprise.",
       "Joseph Helminiak bought an airplane, went through the normal prebuy, and still had a problem turn up afterward. Sorting it out led him into ROTAX training and his FAA repairman certificate. He served 23 years in the U.S. Army before starting Lima Charlie Aero, and holds a light-sport repairman certificate with a maintenance rating (LSRM-A) and ROTAX iRMT 9 Series credentials."
     ],
     "final": [
-      "Call or text the shop",
-      "Or send a request and tell us what the airplane is doing."
+      "Tell us what your aircraft is doing.",
+      "Call, text or send a request, and we'll take it from there."
     ],
-    "hero_id": "rotax-installed-hoses-overview",
+    "hero_id": "rotax-support-hero-original-photo",
     "empty_stories": [
       "From the hangar floor.",
       "Readings, findings and records from real aircraft."
     ],
     "vibration": {
-      "title": "Propeller balancing, measured",
-      "before": "1.27",
-      "after": "0.04",
+      "title": "Propeller balancing: from 1.27 to 0.04 IPS",
       "text": "Three engine run-ups with the DynaVibe on board, adjusting the balance weights from its readings. Lower is smoother.",
       "images": [
         [
@@ -2212,26 +2211,7 @@
     "story_slugs": [
       "sting-mount",
       "ctsw-forensic"
-    ],
-    "job": {
-      "slug": "sting-mount",
-      "title": "A cracked engine mount, start to finish",
-      "text": "A crack turned up at a joint in this TL-2000 Sting's engine mount. It was welded, checked for cracks by an outside inspection shop, and confirmed in writing by the aircraft's designer before it went back on.",
-      "images": [
-        [
-          "engine-cage-crack-closeup-before-repair-800",
-          "Found"
-        ],
-        [
-          "engine-cage-weld-repair-detail-800",
-          "Welded"
-        ],
-        [
-          "engine-cage-painted-finished-800",
-          "Refinished"
-        ]
-      ]
-    }
+    ]
   },
   "rotax-915-916-turbo-ems-support": {
     "title": "ROTAX 914 / 915 / 916 Turbo & Engine Warnings",
