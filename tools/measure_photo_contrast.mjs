@@ -11,7 +11,7 @@ try {
     await page.setViewportSize({width,height:width < 768 ? 844 : 900});
     await page.goto(server.url);
     await prepareCapture(page);
-    const selector = '.hero-copy p,.hero-copy h1,.hero-copy a,.tile h3,.tile p';
+    const selector = '.ep3-hero-copy p,.ep3-hero-copy h1,.ep3-hero-copy a';
     const boxes = await page.locator(selector).evaluateAll(elements => {
       const results = [];
       for (const el of elements) {
@@ -32,7 +32,7 @@ try {
       return results;
     });
     // Glyph paint only. Preserve backgrounds, layout, scrims, borders and foreground-derived colors.
-    const screenshot = await page.screenshot({fullPage:true,style:'.hero-copy *, .tile * { -webkit-text-fill-color: transparent; }'});
+    const screenshot = await page.screenshot({fullPage:true,style:'.ep3-hero-copy * { -webkit-text-fill-color: transparent; }'});
     const samples = await page.evaluate(async ({boxes,png}) => {
       const image = new Image();
       image.src = 'data:image/png;base64,' + png;

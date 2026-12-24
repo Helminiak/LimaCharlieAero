@@ -23,7 +23,7 @@
     "published": "2026-10-04",
     "last_modified": "2026-11-21",
     "last_review": "2026-11-21",
-    "next_review": "2026-12-20",
+    "next_review": "2027-01-22",
     "reviewer": "",
     "owner_question": "Does the gearbox notice affect my aircraft?",
     "subject": "gearbox",
@@ -64,16 +64,16 @@
       "corrections": []
     },
     "source_check": {
-      "checked_on": "2026-12-18",
-      "status": "partial — linked official documents verified; restricted and authority sources not checked",
+      "checked_on": "2026-12-23",
+      "status": "dates and revisions rechecked",
       "verified": [
-        "ROTAX ASB-2026-001R00 and ASB_A-2026-001R01 direct document URLs retrieved; headers match recorded revision and issue dates (22 Jun 2026 and 2 Jul 2026).",
-        "FAA AD 2026-16-11 Federal Register document 2026-16512 checked via official Federal Register API: published 13 Aug 2026, effective 28 Aug 2026.",
-        "EASA AD 2026-0170 page checked: issue 1 Sep 2026, effective 8 Sep 2026, revision/correction not applicable, supersedure none.",
-        "Complete public all-document English ROTAX result index enumerated 18 Dec 2026 (see owner-notices manual reference); restricted/subscription documents and separate FAA/EASA authority indexes not queried. Original review/history dates retained."
+        "ROTAX public library, alert and service bulletins sorted by date (252 results): number, revision and date match this record; newest entry is 10 November 2026.",
+        "Federal Register search for ROTAX, newest first: no rule after the 18 November 2026 correction to AD 2026-22-03.",
+        "EASA page for the matching directive: no revision, correction or supersedure."
       ],
       "not_verified": [
-        "Restricted/subscription ROTAX documents and separate FAA/EASA authority indexes; check official sources before relying on this summary."
+        "The full text of the ROTAX PDFs was not reread on this date.",
+        "Restricted or subscription ROTAX documents."
       ]
     },
     "source_note": "Checked against FAA AD 2026-16-11 and the ROTAX bulletins linked below on {last_review}.",
@@ -112,7 +112,7 @@
     "published": "2026-10-04",
     "last_modified": "2026-11-21",
     "last_review": "2026-11-21",
-    "next_review": "2026-12-20",
+    "next_review": "2027-01-22",
     "reviewer": "",
     "owner_question": "Does the turbocharger notice affect my aircraft?",
     "source_note": "Prepared from the FAA AD, its November 18, 2026 Federal Register correction and the ROTAX bulletin linked below; dates and engine scope checked against those documents on {last_review}.",
@@ -163,16 +163,16 @@
     "next_step": "ROTAX §1.5 calls for action on affected installed engines before next flight and at the latest one year from the Initial Issue. Use the applicable bulletin and directive to establish the action for the installed equipment.",
     "approval": "DOA EASA.21J.048 (certified bulletin)",
     "source_check": {
-      "checked_on": "2026-12-18",
-      "status": "partial — linked official documents verified; restricted and authority sources not checked",
+      "checked_on": "2026-12-23",
+      "status": "dates and revisions rechecked",
       "verified": [
-        "ROTAX ASB-2026-002R01 and ASB_A-2026-002R01 direct document URLs retrieved; headers state they supersede the 3 Sep 2026 initial issue and match Revision 01 dated 11 Sep 2026.",
-        "FAA AD 2026-22-03 official Federal Register document 2026-22307 checked via API: published 2 Nov 2026, effective 4 Nov 2026; correction C1-2026-22307 published 18 Nov 2026.",
-        "EASA AD 2026-0178-E page checked: issue 14 Sep 2026, effective 16 Sep 2026, revision/correction not applicable, supersedure none; later approved revision of ASB-2026-002 permitted for compliance.",
-        "Complete public all-document English ROTAX result index enumerated 18 Dec 2026 (see owner-notices manual reference); restricted/subscription documents and separate FAA/EASA authority indexes not queried. Original review/history dates retained."
+        "ROTAX public library, alert and service bulletins sorted by date (252 results): number, revision and date match this record; newest entry is 10 November 2026.",
+        "Federal Register search for ROTAX, newest first: no rule after the 18 November 2026 correction to AD 2026-22-03.",
+        "EASA page for the matching directive: no revision, correction or supersedure."
       ],
       "not_verified": [
-        "Restricted/subscription ROTAX documents and separate FAA/EASA authority indexes; check official sources before relying on this summary."
+        "The full text of the ROTAX PDFs was not reread on this date.",
+        "Restricted or subscription ROTAX documents."
       ]
     }
   },
@@ -218,7 +218,7 @@
     "last_modified": "2026-11-21",
     "last_review": "2026-11-21",
     "source_verified": "2026-11-21",
-    "next_review": "2026-12-20",
+    "next_review": "2027-01-22",
     "reviewer": "",
     "source_note": "Prepared from the ROTAX bulletins linked above. Published November 21, 2026 · Source checked {last_review}.",
     "owner_question": "Can the 2,000-hour TBO be considered for my 915?",
@@ -257,14 +257,15 @@
     "next_step": "Check the serial range and the complete operating history with the applicable instructions. Section 3.3 adds gearbox and rocker-arm-bushing items for 2,000-hour engines. Section 3.4 requires confirmation in the logbook. Section 3 restricts execution to authorized persons, including appropriately rated iRMT Line/Heavy personnel, distributors and service centres, or authority-approved persons.",
     "approval": "DOA EASA.21J.048 (certified); BRP-Rotax QMS (ASTM)",
     "source_check": {
-      "checked_on": "2026-12-18",
-      "status": "partial — linked ROTAX PDFs verified; restricted and authority sources not checked",
+      "checked_on": "2026-12-23",
+      "status": "dates and revisions rechecked",
       "verified": [
-        "ROTAX SB-2026-003 and SB_A-2026-003 direct document URLs retrieved; headers match Initial Issue and describe optional extension from 1,200 h to 2,000 h for 915 iSc / 915 iS series.",
-        "Complete public all-document English ROTAX result index enumerated 18 Dec 2026 (see owner-notices manual reference); restricted/subscription documents and separate FAA/EASA authority indexes not queried. Original review/history dates retained."
+        "ROTAX public library, alert and service bulletins sorted by date (252 results): number, revision and date match this record; newest entry is 10 November 2026.",
+        "Federal Register search for ROTAX, newest first: no rule after the 18 November 2026 correction to AD 2026-22-03."
       ],
       "not_verified": [
-        "Restricted/subscription ROTAX documents and separate FAA/EASA authority indexes; check official sources before relying on this summary."
+        "The full text of the ROTAX PDFs was not reread on this date.",
+        "Restricted or subscription ROTAX documents."
       ]
     }
   },
@@ -356,19 +357,18 @@
     "published": "2026-12-18",
     "last_modified": "2026-12-18",
     "last_review": "2026-12-18",
-    "next_review": "2026-12-25",
+    "next_review": "2027-01-22",
     "source_verified": "2026-12-18",
     "reviewer": "LCA source check; not an FAA AD, ROTAX bulletin, airworthiness finding or operational sign-off",
     "source_note": "Fetched and read the FOCA English page on 18 December 2026; companion German SAND 2024-003 page retrieved. No English SAND page was available at the attempted URL (404); no root-cause conclusion is asserted.",
     "archive_check": {
-      "checked_on": "2026-12-18",
-      "status": "verified for linked pages — FOCA English update and German SAND 2024-003 page retrieved; attempted English SAND URL returned 404 (inaccessible, disclosed)",
+      "checked_on": "2026-12-23",
+      "status": "page rechecked",
       "verified": [
-        "FOCA English update on engine faults with ROTAX carburetor engines, published 9 December 2026; page fetched and read 18 December 2026.",
-        "Companion German SAND 2024-003 page retrieved from bazl.admin.ch on 18 December 2026."
+        "FOCA English page still dated 9 December 2026, with no confirmed cause and no new document."
       ],
       "not_verified": [
-        "English-language SAND page: the attempted URL returned 404; only the accessible German SAND page is linked and labelled."
+        "The German SAND 2024-003 page was not reread."
       ]
     },
     "severity": "advisory",
@@ -381,5 +381,82 @@
       "914"
     ],
     "subject": "carbureted ROTAX 912 S/ULS and 914 power-loss advisory"
+  },
+  {
+    "slug": "rotax-915-gearbox-collar-nut-notice",
+    "type": "notice",
+    "title": "ROTAX 915 / 916 gearbox: check for a missing collar nut",
+    "card_title": "915 / 916 gearbox collar nut",
+    "summary": "Some gearboxes may have been built without the collar nut on the propeller shaft. FAA AD 2026-04-02 (effective March 19, 2026) requires an inspection on certified 915 iSc2 C24 and 915 iSc3 C24 engines. ROTAX bulletins cover other 915 and 916 models.",
+    "search_description": "FAA AD 2026-04-02 requires a gearbox inspection on certified ROTAX 915 iSc2 C24 and iSc3 C24 engines. ROTAX bulletins cover other 915 and 916 engines.",
+    "deadline": {
+      "title": "What the FAA directive requires, and by when",
+      "text": "On 915 iSc2 C24 and 915 iSc3 C24 engines, from March 19, 2026:",
+      "items": [
+        "Look for the collar nut on the propeller shaft before further flight.",
+        "If the nut is missing, replace the gearbox with a serviceable one and do the test run in the bulletin.",
+        "If an affected gearbox is fitted later, inspect it before further flight."
+      ],
+      "after": "If your engine is covered and your logbook doesn't show this inspection, call us or your mechanic before you fly."
+    },
+    "body": [
+      "The ROTAX bulletin has a list of affected gearbox serial numbers. Check the gearbox that is fitted now, because it may have been replaced since the engine was new.",
+      "The FAA directive covers only the two certified models above. If you have another 915 or 916, check the ROTAX bulletin for your model and any instructions from the aircraft manufacturer.",
+      "Not sure? Send us the engine model, the engine and gearbox serial numbers and any gearbox history, and we will check them against the documents with you."
+    ],
+    "document": "ASB-915 i-021 / ASB-916 i-009",
+    "issue_date": "2025-11-27",
+    "supersedes": "",
+    "sources": [
+      "https://rotax.my.salesforce-sites.com/DocumentsSearch/sfc/servlet.shepherd/version/download/068Mm00000QNeHAIA1?asPdf=false",
+      "https://rotax.my.salesforce-sites.com/DocumentsSearch/sfc/servlet.shepherd/version/download/068Mm00000QNpR6IAL?asPdf=false",
+      "https://www.federalregister.gov/documents/2026/03/04/2026-04280/airworthiness-directives-brp-rotax-gmbh-and-co-kg-formerly-brp-powertrain-gmbh-and-co-kg-and"
+    ],
+    "topic": "notice",
+    "state": "published",
+    "published": "2026-12-23",
+    "last_modified": "2026-12-23",
+    "last_review": "2026-12-23",
+    "next_review": "2027-01-22",
+    "reviewer": "",
+    "source_note": "Prepared from FAA AD 2026-04-02 and the bulletin listing in the ROTAX library on {last_review}. The serial number list is in the bulletin itself.",
+    "owner_question": "Does the 915 gearbox collar nut directive affect my engine?",
+    "subject": "915 / 916 gearbox",
+    "documents": [
+      {
+        "number": "ASB-915 i-021 / ASB-916 i-009",
+        "variant": "certified",
+        "revision": "R1",
+        "issue_date": "2025-11-27",
+        "library_file": "d07234.pdf",
+        "url": "https://rotax.my.salesforce-sites.com/DocumentsSearch/sfc/servlet.shepherd/version/download/068Mm00000QNeHAIA1?asPdf=false",
+        "engines": "Certified 915 iSc and 916 iSc; see bulletin"
+      },
+      {
+        "number": "ASB-915 i-021iS / ASB-916 i-009iS",
+        "variant": "astm",
+        "revision": "R1",
+        "issue_date": "2025-11-27",
+        "library_file": "d07235.pdf",
+        "url": "https://rotax.my.salesforce-sites.com/DocumentsSearch/sfc/servlet.shepherd/version/download/068Mm00000QNpR6IAL?asPdf=false",
+        "engines": "915 iS A and 916 iS A; see bulletin"
+      }
+    ],
+    "engine_families": [
+      "915",
+      "916"
+    ],
+    "rotax_category": "mandatory",
+    "severity": "safety",
+    "status": "ad_in_effect",
+    "prominence": "safety",
+    "source_verified": "2026-12-23",
+    "faa_ad": {
+      "number": "2026-04-02",
+      "effective_date": "2026-03-19",
+      "applicability_note": "915 iSc2 C24 and 915 iSc3 C24",
+      "url": "https://www.federalregister.gov/documents/2026/03/04/2026-04280/airworthiness-directives-brp-rotax-gmbh-and-co-kg-formerly-brp-powertrain-gmbh-and-co-kg-and",
+      "corrections": []
+    }
   }
 ]

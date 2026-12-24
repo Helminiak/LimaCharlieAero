@@ -89,8 +89,8 @@ MEASURE_AFTER_ID = 'dynavibe-good-0-04-ips-800'
 MEASURE_BEFORE_CAPTION = 'DynaVibe reading before the work: 1.27 IPS.'
 MEASURE_AFTER_CAPTION = (
     'After the same work: 0.04 IPS, an approximately 97% reduction in the measured '
-    'IPS reading. The sequence is owner-attested. The aircraft, measurement conditions '
-    'and the work between readings are not published here. This is one measured '
+    'IPS reading. The sequence is owner-attested: three engine run-ups, with the balance weights '
+    'adjusted from the DynaVibe readings. This is one measured '
     'example, not a promised result, a safety approval or proof of a single cause. '
     'This example is not attributed to a propeller change.'
 )
@@ -797,7 +797,7 @@ def hub_page(key, p, pages, site, images, cases, notices):
         f'<h2>We measure, then we write it down.</h2>'
         f'<p><strong>1.27 IPS before the work. 0.04 IPS after the same work &mdash; an approximately 97% reduction in the measured IPS reading.</strong> '
         f'This is an LCA balancing and measurement service, separate from E-PROPS product performance; it is not presented as an E-PROPS propeller comparison. '
-        f'The sequence is owner-attested. The aircraft, measurement conditions and the work between readings are not published here. '
+        f'The sequence is owner-attested: three engine run-ups, with the balance weights adjusted from the DynaVibe readings. '
         f'This is one measured example, not a promised result, a safety approval or proof of a single cause, and it is not attributed to a propeller change.</p></div></div></section>'
     )
     # Why LCA

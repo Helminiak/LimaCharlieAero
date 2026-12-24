@@ -7,7 +7,7 @@
   "display_phone": "980.382.1344",
   "email": "support@limacharlieaero.com",
   "form_action": "https://formspree.io/f/xojzzovz",
-  "date": "2026-12-18",
+  "date": "2026-12-23",
   "rfsc": "https://rotaxirmt.com/irmt-place/7534",
   "workflow": "Tell us about the aircraft and what's going on. We look at the records, then agree on the work, the estimate and a date with you before we start. If we find something else, we talk to you before going any further.",
   "nav": [
@@ -48,5 +48,5 @@
     "Records",
     "Approvals"
   ],
-  "notice_bar": "Two FAA airworthiness directives are in effect for certain certified ROTAX engines."
+  "notice_bar": "FAA airworthiness directives are in effect for certain certified ROTAX engines."
 }

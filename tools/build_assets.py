@@ -65,7 +65,8 @@ def build_assets(out, eligible, registry):
     for f, key in [('site.css', 'css'), ('site.js', 'js')]:
         d = (ROOT / 'templates' / f).read_bytes()
         if key=='css':
-            d = d.replace(b'ARCHIVO_LOCAL',amap['assets/fonts/archivo-latin.woff2'].removeprefix('/assets/').encode())
+            for face in ('barlow-400', 'barlow-600', 'barlow-semi-condensed-700'):
+                d = d.replace(('FONT:' + face).encode(), amap[f'assets/fonts/{face}.woff2'].removeprefix('/assets/').encode())
         name = 'assets/' + Path(f).stem + '.' + digest(d)[:12] + Path(f).suffix
         (out / name).write_bytes(d)
         amap[key] = '/' + name
@@ -86,22 +87,17 @@ def presentation_assets(out, amap, registry):
         if subject not in registry:
             raise ValueError('Ineligible presentation subject: ' + subject)
         return Image.open(ROOT/'assets-src'/registry[subject]['asset'].removeprefix('assets/')).convert('RGB')
-    engine = source('rotax-support-hero-original-photo')
-    for width,height in [(640,760),(1024,720),(1600,900)]:
-        crop = ImageOps.fit(engine,(width,height),centering=(0.8,0.5))
-        for fmt,quality in [('WEBP',78),('AVIF',48 if width == 640 else 63)]:
-            save(f'hero-{width}.{fmt.lower()}',crop,fmt,quality)
     for family, subject in SOCIAL.items():
         photo = source(subject)
         # Keep the complete subject on a navy field when an enlargement would be needed.
         if photo.width>=1200 and photo.height>=630:
             card = ImageOps.fit(photo,(1200,630))
         else:
-            card = Image.new('RGB',(1200,630),'#08182a')
+            card = Image.new('RGB',(1200,630),'#0e2a47')
             photo.thumbnail(card.size)
             card.paste(photo,((1200-photo.width)//2,(630-photo.height)//2))
         save(f'social-{family}.jpg',card,'JPEG',83)
 
-SOCIAL = {'shop':'rotax-support-hero-original-photo','rotax':'rotax-installed-hoses-overview',
+SOCIAL = {'shop':'rotax-installed-hoses-overview','rotax':'rotax-rubber-hose-routing-overview-1000',
           'propeller':'eprops-aircraft-closeup-sky-ranger-1200','records':'aircraft-open-cowling-under-canopy-800',
           'avionics':'garmin-g5-installed-panel-wide','work':'engine-cage-weld-repair-detail-800'}

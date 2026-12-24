@@ -171,7 +171,7 @@ def owner_faults(root):
     from rotax_notices import validate, check_surfaces, IRMT
     from image_layouts import check_engine_family_photos
     notices = [r for r in read(root/'content/updates.json') if r['type']=='notice']
-    day = date(2026,11,21)
+    day = max(date.fromisoformat(r['source_verified']) for r in notices)
     validate(notices, day)
 
     # Mutate one independently valid record at a time.

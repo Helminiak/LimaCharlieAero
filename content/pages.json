@@ -780,7 +780,7 @@
       },
       {
         "heading": "Service history and package scope",
-        "text": "Planning context: This is commonly a multi-thousand-dollar planning item and can approach or exceed about $4,000 on some installations depending on access, routing, parts, fluids, clamps, carburetor parts, fuel-pump requirements, and documentation needs. Final scope is determined after aircraft, engine, installation, and records review.",
+        "text": "A five-year rubber replacement is one of the bigger scheduled jobs on a ROTAX. Access, hose routing, clamps, fluids, carburetor parts and the fuel pump all affect the estimate, so we look at the aircraft and the records first.",
         "theme": "Service packages & notices"
       },
       {
@@ -1231,7 +1231,7 @@
       },
       {
         "heading": "Preserve the conditions attached to the reading",
-        "text": "Preserve the conditions attached to the reading. A measured vibration value needs more than a photograph of the display. The record should connect the aircraft configuration, measurement setup, operating condition and the relevant work history. The two display photographs shown here record the same work before and after, according to the owner's attestation; the aircraft, measurement conditions and the work between readings are not published here. The sequence is a single measured example, not a guarantee, a safety or airworthiness approval, or proof of a single cause, and it is not attributed to a propeller change.",
+        "text": "Preserve the conditions attached to the reading. A measured vibration value needs more than a photograph of the display. The record should connect the aircraft configuration, measurement setup, operating condition and the relevant work history. The two display photographs shown here record the same work before and after, over three engine run-ups, with the balance weights adjusted from the DynaVibe readings. The sequence is a single measured example, not a guarantee, a safety or airworthiness approval, or proof of a single cause, and it is not attributed to a propeller change.",
         "theme": "Comparable measurements"
       },
       {
@@ -1329,7 +1329,7 @@
       "Comparable measurements",
       "Mechanical evidence"
     ],
-    "vibration_note": "DynaVibe readings from before and after one job. It is a real example, not a promise of what yours will measure, and it does not prove any single cause."
+    "vibration_note": "Three engine run-ups with the DynaVibe on board, adjusting the balance weights from its readings. That took this aircraft from 1.27 IPS down to 0.04. Yours will depend on the airplane and on what is causing the vibration."
   },
   "support-request": {
     "title": "Request Service",
@@ -1345,7 +1345,7 @@
       },
       {
         "heading": "What happens next",
-        "text": "We read it and get back to you to talk through the job. Nothing is booked until we've agreed on the work, the estimate and a date with you. If you're not sure your request went through, call or text.",
+        "text": "We read it and reply as fast as we can to talk through the job. Nothing is booked until we've agreed on the work, the estimate and a date with you. If you're in a hurry, or not sure your request went through, call or text.",
         "items": [],
         "links": []
       }
@@ -1772,8 +1772,8 @@
   "faq": {
     "title": "Light-Sport & ROTAX Maintenance FAQ",
     "heading": "Questions owners ask",
-    "description": "Answers for light-sport and ROTAX owners: cost, timing, condition inspections, prebuys, travel and what a light-sport repairman can sign for.",
-    "intro": "Straight answers on cost, timing, inspections and what we can sign for. If yours isn't here, call or text.",
+    "description": "Answers for light-sport and ROTAX owners: estimates, timing, condition inspections, prebuys, travel and what a light-sport repairman can sign for.",
+    "intro": "Straight answers on timing, inspections and what we can sign for. If yours isn't here, call or text.",
     "sections": [
       {
         "heading": "Do I need to know my engine model?",
@@ -1795,7 +1795,7 @@
       },
       {
         "heading": "How are cost and downtime established?",
-        "text": "We look at the job, then agree on an estimate and a date with you before work starts. Parts, access and what we find all move the price. One example: a ROTAX five-year rubber replacement usually runs into the thousands, and can reach or pass $4,000 on some aircraft.",
+        "text": "We look at the job, then agree on an estimate and a date with you before work starts. Parts, access and what we find all move the price. Call or text and we'll talk it through.",
         "items": [],
         "links": [
           [
@@ -1887,7 +1887,7 @@
       },
       {
         "heading": "Can you perform E-LSA condition inspections?",
-        "text": "Yes. Send us the operating limitations and the last inspection entry. We confirm the aircraft is one we can sign for, then set a date.",
+        "text": "Yes. Send us the operating limitations and the last inspection entry, and we will set a date with you.",
         "items": [],
         "links": [
           [
@@ -1993,7 +1993,7 @@
       },
       {
         "heading": "How do I contact Lima Charlie Aero?",
-        "text": "Call or text 980.382.1344, email support@limacharlieaero.com, or send a request from this site.",
+        "text": "Call or text 980.382.1344, email support@limacharlieaero.com, or send a request from this site. We answer as fast as we can. A call or text is quickest.",
         "items": [],
         "links": [
           [
@@ -2048,9 +2048,9 @@
   },
   "index": {
     "title": "Light-Sport Aircraft Maintenance & ROTAX Service, Gastonia NC",
-    "heading": "Light-sport & experimental aircraft, worked as a complete system.",
+    "heading": "Light-sport aircraft maintenance in Gastonia, NC",
     "description": "Light-sport and experimental aircraft maintenance at Gastonia (KAKH), near Charlotte. ROTAX service, inspections, prebuys, E-PROPS propellers and avionics.",
-    "intro": "Inspections, ROTAX service, propellers, prebuys and electrical work at Gastonia Municipal Airport, just west of Charlotte.",
+    "intro": "ROTAX service, inspections, propeller balancing, prebuys and electrical work, at Gastonia Municipal Airport (KAKH), just west of Charlotte.",
     "sections": [],
     "images": [
       {
@@ -2105,7 +2105,7 @@
         "title": "ROTAX service & troubleshooting",
         "line": "912, 914, 915 and 916: rough running, fuel pressure, cooling, ignition, five-year rubber.",
         "destination": "/rotax-engine-systems-support",
-        "image": "rotax-installed-hoses-overview",
+        "image": "rotax-rubber-hose-routing-overview-1000",
         "index_image": "rotax-engine-installed-green-covers"
       },
       {
@@ -2140,15 +2140,14 @@
       }
     ],
     "trust": [
-      "ROTAX 9-Series: 912 · 914 · 915 · 916",
-      "ROTAX iRMT: 9 Series service & maintenance",
-      "E-PROPS dealer: Fitment, installation, balance",
+      "ROTAX: 912, 914, 915 and 916",
+      "ROTAX iRMT: 9 Series Service listing",
       "FAA LSRM-A: Light-sport repairman, maintenance",
-      "By appointment: Gastonia & the Charlotte region"
+      "E-PROPS: Dealer"
     ],
     "problem": [
-      "Something wrong, or something due?",
-      "Call, text or send a note. You don't need a diagnosis, an engine model or a tail number to start."
+      "What do you need?",
+      "If you're not sure, tell us what changed or what's due. You don't need a diagnosis."
     ],
     "system": [
       "How we work",
@@ -2162,35 +2161,37 @@
     "method": "How it works",
     "steps": [
       [
-        "Tell us what's going on.",
-        "The aircraft, where it is, and what changed or what's due."
+        "Tell us what is going on",
+        "The aircraft, where it is, and what changed or what's due. We answer as fast as we can."
       ],
       [
-        "We agree on the job.",
+        "We agree on the job",
         "We look at the records, then agree on the work, the estimate and a date with you before we start."
       ],
       [
-        "You get it in writing.",
+        "You get it in writing",
         "Findings, measurements and a logbook entry the next mechanic can follow."
       ]
     ],
     "founder": [
-      "Who does the work",
-      "Started by an owner who got a surprise.",
+      "",
+      "Started by an owner who got a surprise",
       "Joseph Helminiak bought an airplane, went through the normal prebuy, and still had a problem turn up afterward. Sorting it out led him into ROTAX training and his FAA repairman certificate. He served 23 years in the U.S. Army before starting Lima Charlie Aero, and holds a light-sport repairman certificate with a maintenance rating (LSRM-A) and ROTAX iRMT 9 Series credentials."
     ],
     "final": [
-      "Tell us what your aircraft is doing.",
-      "Call, text or send a request, and we'll take it from there."
+      "Call or text the shop",
+      "Or send a request and tell us what the airplane is doing."
     ],
-    "hero_id": "rotax-support-hero-original-photo",
+    "hero_id": "rotax-installed-hoses-overview",
     "empty_stories": [
       "From the hangar floor.",
       "Readings, findings and records from real aircraft."
     ],
     "vibration": {
-      "title": "Vibration: from 1.27 to 0.04 IPS",
-      "text": "DynaVibe readings from before and after the same job. Lower is smoother. One real example, not a promise for yours.",
+      "title": "Propeller balancing, measured",
+      "before": "1.27",
+      "after": "0.04",
+      "text": "Three engine run-ups with the DynaVibe on board, adjusting the balance weights from its readings. Lower is smoother.",
       "images": [
         [
           "dynavibe-bad-1-27-ips-800",
@@ -2211,7 +2212,26 @@
     "story_slugs": [
       "sting-mount",
       "ctsw-forensic"
-    ]
+    ],
+    "job": {
+      "slug": "sting-mount",
+      "title": "A cracked engine mount, start to finish",
+      "text": "A crack turned up at a joint in this TL-2000 Sting's engine mount. It was welded, checked for cracks by an outside inspection shop, and confirmed in writing by the aircraft's designer before it went back on.",
+      "images": [
+        [
+          "engine-cage-crack-closeup-before-repair-800",
+          "Found"
+        ],
+        [
+          "engine-cage-weld-repair-detail-800",
+          "Welded"
+        ],
+        [
+          "engine-cage-painted-finished-800",
+          "Refinished"
+        ]
+      ]
+    }
   },
   "rotax-915-916-turbo-ems-support": {
     "title": "ROTAX 914 / 915 / 916 Turbo & Engine Warnings",
@@ -2807,7 +2827,7 @@
         "proof_id": "dynavibe-good-0-04-ips-800",
         "src": "assets/images/proof/dynavibe-good-0-04-ips-800.webp",
         "alt": "DynaVibe instrument showing the after-work reading of 0.04 IPS",
-        "caption": "After the same work: 0.04 IPS, an approximately 97% reduction in the measured IPS reading. The sequence is owner-attested. The aircraft, measurement conditions and the work between readings are not published here. This is one measured example, not a promised result, a safety approval or proof of a single cause. This example is not attributed to a propeller change."
+        "caption": "After the same work: 0.04 IPS, an approximately 97% reduction in the measured IPS reading. The sequence is owner-attested: three engine run-ups, with the balance weights adjusted from the DynaVibe readings. This is one measured example, not a promised result, a safety approval or proof of a single cause. This example is not attributed to a propeller change."
       }
     ],
     "hero_id": "eprops-aircraft-closeup-sky-ranger-1200",
@@ -3010,7 +3030,7 @@
     "title": "Contact the Shop: Gastonia (KAKH)",
     "heading": "Contact Lima Charlie Aero",
     "description": "Call, text or send a short inquiry. Aircraft details help if known, but you can start by explaining what is happening.",
-    "intro": "Call, text or send a request. You don't need a diagnosis to get started.",
+    "intro": "Call, text or send a request. We answer as fast as we can, and you don't need a diagnosis to get started.",
     "sections": [
       {
         "heading": "What to tell us",
@@ -3206,8 +3226,8 @@
   "rotax-rubber-hose-replacement-fluid-leaks": {
     "title": "ROTAX Five-Year Rubber Replacement & Hose Leaks",
     "heading": "ROTAX five-year rubber and hose leaks",
-    "description": "What a five-year rubber replacement covers, what it can cost, and how we track down a leak.",
-    "intro": "What a five-year rubber replacement covers, what it can cost, and how we track down a leak.",
+    "description": "What a five-year rubber replacement covers, what affects the estimate, and how we track down a leak.",
+    "intro": "What a five-year rubber replacement covers, what affects the estimate, and how we track down a leak.",
     "sections": [
       {
         "heading": "Understanding the concern",
@@ -3299,7 +3319,7 @@
       },
       {
         "heading": "Service history and package scope",
-        "text": "Planning context: This is commonly a multi-thousand-dollar planning item and can approach or exceed about $4,000 on some installations depending on access, hose routing, parts, fluids, clamps, carburetor parts, fuel-pump requirements, and documentation needs. Final scope is determined after aircraft, engine, installation, and records review.",
+        "text": "A five-year rubber replacement is one of the bigger scheduled jobs on a ROTAX. Access, hose routing, clamps, fluids, carburetor parts and the fuel pump all affect the estimate, so we look at the aircraft and the records first.",
         "theme": "Replacement scope & records"
       },
       {
@@ -4030,16 +4050,16 @@
       }
     ],
     "cost": {
-      "title": "Cost and timing",
+      "title": "Estimates and timing",
       "paragraphs": [
-        "You get an estimate before any work starts. Parts, access, the logbooks and what we find are what move the price.",
-        "One example: a ROTAX five-year rubber replacement usually runs into the thousands, and can reach or pass $4,000 on some aircraft.",
+        "Tell us about the job and we'll talk it through. You get an estimate before any work starts.",
+        "Parts, access, what the logbooks show and what we find are what move the price and the time.",
         "If a job is outside what we can sign for, or needs the manufacturer, we tell you before work starts."
       ],
       "links": [
         [
           "/planning-service-downtime",
-          "What affects cost and downtime"
+          "What affects the estimate and downtime"
         ],
         [
           "/about-credentials",
@@ -4089,15 +4109,16 @@
         {}
       ],
       [
-        "Vibration readings",
+        "Propeller balancing",
         [
           "dynavibe-kit-secured-seat-800",
           "dynavibe-bad-1-27-ips-800",
           "dynavibe-good-0-04-ips-800"
         ],
         {
-          "dynavibe-bad-1-27-ips-800": "Before: 1.27 IPS.",
-          "dynavibe-good-0-04-ips-800": "After the same job: 0.04 IPS."
+          "dynavibe-kit-secured-seat-800": "The DynaVibe, strapped in for a run-up.",
+          "dynavibe-bad-1-27-ips-800": "Where it started: 1.27 IPS.",
+          "dynavibe-good-0-04-ips-800": "After three run-ups and weight changes: 0.04 IPS."
         }
       ],
       [

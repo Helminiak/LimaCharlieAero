@@ -42,29 +42,18 @@ def system_map(site):
 
 def hero(p, key, images, actions):
     crumb=f'<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / {E(p["heading"])}</nav>'
-    text=f'{crumb}<p class="eyebrow">KAKH · Gastonia, NC</p><h1>{E(p["heading"])}</h1><p class="lead">{E(p["intro"])}</p>'
+    text=f'{crumb}<h1>{E(p["heading"])}</h1><p class="lead">{E(p["intro"])}</p>'
     if key not in ['thank-you','404','about-credentials','privacy','image-credits','security-disclosure','support-request','contact']:
         text+=actions(p['topic'])
     if key=='contact':text+=actions(p['topic'])
     photo = images.figure(p['hero_id'],'hero',caption=p.get('hero_caption'),alt=p.get('hero_alt')) if p.get('hero_id') else ''
     return f'<section class="interior {("intake-hero" if key=="support-request" else "")}"><div class="container split"><div>{text}</div>{photo}</div></section>'
 
-def reviews(site):
-    """Real customer reviews only. Nothing renders until content/reviews.json has entries."""
-    rows = site.get('reviews', [])
-    if not rows:
-        if site.get('preview'):
-            return band('<h2>What owners say</h2><p class="review-slot">Space for real customer reviews. None are on file yet, so the live site shows nothing here.</p>')
-        return ''
-    items = ''.join(f'<blockquote class="review"><p>{E(r["text"])}</p><footer>{E(r["name"])}'
-                    + (f', {E(r["aircraft"])}' if r.get('aircraft') else '') + '</footer></blockquote>' for r in rows)
-    return band('<h2>What owners say</h2><div class="reviews">' + items + '</div>')
-
 def job_groups(groups, img):
     rows = ''
     for g in groups:
         items = ''.join(f'<li>{E(i)}</li>' for i in g['items'])
-        rows += (f'<article class="job">{img.image(g["image"], "evidence")}<div><h3>{E(g["title"])}</h3><p>{E(g["text"])}</p>'
+        rows += (f'<article class="job">{img.image(g["image"], "photo")}<div><h3>{E(g["title"])}</h3><p>{E(g["text"])}</p>'
                  f'<ul>{items}</ul>{links(g["links"])}</div></article>')
     return '<div class="jobs">' + rows + '</div>'
 
@@ -75,41 +64,38 @@ def photo_groups(groups, img):
     return out
 
 def home(p,site,img,actions,cases,notices):
-    begin,end=p['heading'].split(', ',1)
-    first=f'<div class="container hero-copy"><p class="eyebrow">KAKH · Gastonia, North Carolina</p><h1>{E(begin)}, <em>{E(end)}</em></h1><p class="lead">{E(p["intro"])}</p><div class="actions"><a class="button" href="/support-request">Request Service</a><a class="button secondary" href="tel:{site["phone"]}">Call {site["display_phone"]}</a></div></div>'
-    result=f'<section class="flight-hero">{img.home_picture(p["hero_id"])}{first}</section>'
-    trust = []
+    phone=f'<a class="button" href="tel:{site["phone"]}">Call {site["display_phone"]}</a>'
+    text=f'<a class="button secondary" href="sms:{site["phone"]}">Text the shop</a>'
+    ask='<a class="button secondary" href="/support-request">Request service</a>'
+    result=(f'<section class="lead-hero"><div class="lead-copy"><h1>{E(p["heading"])}</h1><p class="lead">{E(p["intro"])}</p>'
+            f'<div class="actions">{phone}{ask}</div></div>{img.image(p["hero_id"],"lead",eager=True)}</section>')
+    trust=''
     for item in p['trust']:
-        title, _, detail = item.partition(': ')
-        label = f'<b>{E(title)}</b>{E(detail)}'
-        if title == 'ROTAX iRMT':
-            label = ('<a href="https://rotaxirmt.com/irmt-place/7534" rel="noopener" '
-                     'aria-label="ROTAX iRMT listing (opens rotaxirmt.com)">' + label + '</a>')
-        trust.append('<li>' + label + '</li>')
-    trust = ''.join(trust)
+        title,_,detail=item.partition(': ')
+        label=f'<b>{E(title)}</b> {E(detail)}'
+        if title=='ROTAX iRMT':
+            label=('<a href="https://rotaxirmt.com/irmt-place/7534" rel="noopener" '
+                   'aria-label="ROTAX iRMT listing (opens rotaxirmt.com)">'+label+'</a>')
+        trust+='<li>'+label+'</li>'
     result+=f'<div class="trust"><ul class="container">{trust}</ul></div>'
-    tiles=''
-    for tile in p['tiles']:
-        picture=img.image(tile['image'],'tile',caption=tile['line'])
-        tiles+=f'<a class="tile" href="{tile["destination"]}">{picture}<div><h3>{E(tile["title"])}</h3><p>{E(tile["line"])}</p></div></a>'
-    title,intro=p['problem'][:2]
-    result+=band(f'<div class="intro"><h2>{E(title)}</h2><p>{E(intro)} <a href="/start-with-the-symptom">Start with the symptom</a></p></div><div class="tiles">{tiles}</div>')
-    label,title,body=p['system']
-    result+='<section class="system-band">'+img.figure('aircraft-open-cowling-under-canopy-800','band')+f'<div><p class="eyebrow">{E(label)}</p><h2>{E(title)}</h2><p>{E(body)}</p><a href="/the-lima-charlie-aero-standard">More on how we work</a></div></section>'
-    title,intro=p['stories'] if cases else p['empty_stories']
-    work_link='See all our work' if cases else 'See more of our work'
-    chosen=[c for slug in p['story_slugs'] for c in cases if c['slug']==slug] or cases[:2]
+    tiles=''.join(f'<a class="tile" href="{t["destination"]}">{img.image(t["image"],"tile",caption=t["line"])}<h3>{E(t["title"])}</h3><p>{E(t["line"])}</p></a>' for t in p['tiles'])
+    title,intro=p['problem']
+    result+=band(f'<div class="intro"><h2>{E(title)}</h2><p>{E(intro)} <a href="/start-with-the-symptom">What to tell us about a symptom</a></p></div><div class="tiles">{tiles}</div>')
+    job=p['job']
+    if any(c['slug']==job['slug'] for c in cases):
+        shots=''.join(img.figure(i,'photo',caption=cap) for i,cap in job['images'])
+        result+=band(f'<div class="intro"><h2>{E(job["title"])}</h2><p>{E(job["text"])} <a href="/our-work#{job["slug"]}">Read the full job</a></p></div><div class="sequence">{shots}</div>','sand')
     vib=p['vibration']
     pair=''.join(img.figure(i,'photo',caption=cap) for i,cap in vib['images'])
-    vibration=f'<article class="case-story"><div class="story"><div class="pair">{pair}</div><div><h3>{E(vib["title"])}</h3><p>{E(vib["text"])}</p><a href="/rotax-gearbox-propeller-vibration">Balancing and vibration</a></div></div></article>'
-    stories=case_stories(chosen[:1],img.figure,True)+vibration+case_stories(chosen[1:],img.figure,True) if cases else gallery(p['proof'][:4],img)
-    result+=band(f'<div class="intro"><h2>{E(title)}</h2><p>{E(intro)}</p></div>{stories}<h3 class="strip-title">From the shop</h3><div class="proof-grid shop-photos">'+''.join(img.figure(i,'photo') for i in p['shop_photos'])+f'</div><a class="button secondary" href="/our-work">{work_link}</a>','sand')
-    result+=reviews(site)
+    result+=(f'<section class="reading"><div class="container"><div><h2>{E(vib["title"])}</h2><p class="figures"><span>{E(vib["before"])}</span> to <span>{E(vib["after"])}</span> IPS</p>'
+             f'<p>{E(vib["text"])}</p><a href="/rotax-gearbox-propeller-vibration">Propeller balancing</a></div><div class="pair">{pair}</div></div></section>')
     result+=band('<h2>'+E(p['method'])+'</h2>'+step_list(p['steps']))
-    if notices:result+=band(notices,'notice-section sand')
-    label,title,body=p['founder']
-    result+=band('<div class="split">'+img.figure('proof-owner-joe-airfield','founder')+f'<div><p class="eyebrow">{E(label)}</p><h2>{E(title)}</h2><p>{E(body)}</p><a href="/the-lima-charlie-aero-standard">About the shop</a></div></div>','sand')
-    title,line=p['final'];return result+band(f'<h2>{E(title)}</h2><p>{E(line)}</p>'+actions(),'final')
+    result+=band('<h2>From the shop</h2><div class="proof-grid shop-photos">'+''.join(img.figure(i,'photo') for i in p['shop_photos'])+'</div><a href="/our-work">See all our work</a>','sand')
+    _,title,body=p['founder']
+    result+=band('<div class="split owner">'+img.figure('proof-owner-joe-airfield','founder')+f'<div><h2>{E(title)}</h2><p>{E(body)}</p><a href="/joseph-helminiak-bio">More about Joseph</a></div></div>')
+    if notices:result+=band(notices,'notice-section')
+    title,line=p['final']
+    return result+band(f'<h2>{E(title)}</h2><p>{E(line)}</p><div class="actions">{phone}{text}{ask}</div>','final')
 
 def gallery(items,img):
     return '<div class="proof-grid">'+''.join(img.figure(i['proof_id'],caption=i['caption'],alt=i['alt']) for i in items)+'</div>'
@@ -171,7 +157,7 @@ def service_page(key,p,pages,site,img,actions,cases,notices,table):
     listing='<ul class="checklist">'+''.join('<li>'+E(i)+'</li>' for i in checklist)+'</ul>'
     steps=plan['steps']
     how='Authorization path' if key=='e-props-dealer-support' else 'How we approach it'
-    result+=band(f'<div class="split text-split"><div><h2>What to send us</h2>{context}{listing}</div><div><h2>How we approach it</h2>'+('<h3>Authorization path</h3>' if how=='Authorization path' else '')+'<ol class="rail vertical">'+''.join('<li>'+E(step)+'</li>' for step in steps)+'</ol></div></div>','sand')
+    result+=band(f'<div class="split text-split"><div><h2>What to send us</h2>{context}{listing}</div><div><h2>How it goes</h2>'+('<h3>Authorization path</h3>' if how=='Authorization path' else '')+'<ol class="rail vertical">'+''.join('<li>'+E(step)+'</li>' for step in steps)+'</ol></div></div>','sand')
     proof=p['proof']
     if key=='rotax-gearbox-propeller-vibration':
         pair=[i for i in proof if 'dynavibe-' in i['proof_id'] and ('good-' in i['proof_id'] or 'bad-' in i['proof_id'])]
@@ -196,7 +182,7 @@ def showcase(key,p,pages,site,img,actions,cases,notices,table):
     result=hero(p,key,img,actions)
     if key=='our-work':
         limits_title = 'Every aircraft is different' if cases else 'What these photographs show'
-        return result+band(case_stories(cases,img.figure)+links([('/rotax-gearbox-propeller-vibration','Gearbox vibration measurements')]) if cases else '<h2>Evidence from the work</h2>'+gallery(pages['index']['proof'][:4],img)+links([('/rotax-installation-review','Installation review'),('/rotax-gearbox-propeller-vibration','Vibration measurements')]),'sand')+band('<h2>More from the shop</h2>'+photo_groups(p['photo_groups'],img))+reviews(site)+band('<aside class="limits"><h2>'+limits_title+'</h2><p>'+E(p['limits'])+'</p></aside>'+actions())
+        return result+band(case_stories(cases,img.figure)+links([('/rotax-gearbox-propeller-vibration','Gearbox vibration measurements')]) if cases else '<h2>Evidence from the work</h2>'+gallery(pages['index']['proof'][:4],img)+links([('/rotax-installation-review','Installation review'),('/rotax-gearbox-propeller-vibration','Vibration measurements')]),'sand')+band('<h2>More from the shop</h2>'+photo_groups(p['photo_groups'],img))+band('<aside class="limits"><h2>'+limits_title+'</h2><p>'+E(p['limits'])+'</p></aside>'+actions())
     if key=='services':
         cost=p['cost']
         result+=band('<h2>Jobs we do</h2>'+job_groups(p['groups'],img))
